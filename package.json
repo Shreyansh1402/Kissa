@@ -6,7 +6,7 @@
   "scripts": {
     "build": "node tools/build.js",
     "build:map": "node tools/build-land.js",
-    "start": "npx --yes serve site"
+    "start": "npx --yes serve ."
   },
   "dependencies": {
     "topojson-client": "3.1.0",

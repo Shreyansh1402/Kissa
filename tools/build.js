@@ -134,7 +134,7 @@ warns.forEach((w) => console.log('warn  ' + w));
 if (errors.length) { errors.forEach((e) => console.error('ERROR ' + e)); process.exit(1); }
 
 const out = '[\n' + stories.map((s) => JSON.stringify(s)).join(',\n') + '\n]\n';
-fs.writeFileSync(path.join(__dirname, '..', 'site', 'stories.json'), out);
+fs.writeFileSync(path.join(__dirname, '..', 'stories.json'), out);
 const per = {}; stories.forEach((s) => { per[s.c] = (per[s.c] || 0) + 1; });
 const words = stories.reduce((a, s) => a + JSON.stringify(s).split(/\s+/).length, 0);
 const nf = stories.filter((x) => x.f).length;

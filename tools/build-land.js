@@ -50,5 +50,5 @@ for (let j = 0; j < H; j++) {
   }
 }
 const out = { w: W, h: H, top: TOP, step: STEP, b64: Buffer.from(bits).toString('base64') };
-fs.writeFileSync(path.join(__dirname, '..', 'site', 'land.json'), JSON.stringify(out));
+fs.writeFileSync(path.join(__dirname, '..', 'land.json'), JSON.stringify(out));
 console.log(`land.json: ${W}x${H}, ${n} land cells (${((100 * n) / (W * H)).toFixed(1)}%), ${(JSON.stringify(out).length / 1024).toFixed(1)} KB`);

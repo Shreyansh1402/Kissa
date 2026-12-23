@@ -4,10 +4,9 @@ Short, animated stories from history, culture, geography, money, science and the
 
 ## Run it
 
-The app is a static site in `site/`. Serve that folder with any web server:
+The app is a static site. Serve this folder with any web server:
 
 ```
-cd site
 python3 -m http.server 8000
 ```
 
@@ -17,12 +16,12 @@ Then open http://localhost:8000. Opening `index.html` straight from disk will no
 
 | Path | What it is |
 | --- | --- |
-| `site/index.html` | The whole app: layout, styles and script in one file |
-| `site/stories.json` | Every story, built from the files in `stories/` |
-| `site/land.json` | Dot grid of the world's land, used to draw the maps (no borders) |
+| `index.html` | The whole app: layout, styles and script in one file |
+| `stories.json` | Every story, built from the files in `stories/` |
+| `land.json` | Dot grid of the world's land, used to draw the maps (no borders) |
 | `stories/*.txt` | The story text, in a compact line format |
-| `tools/build.js` | Checks the story files and writes `site/stories.json` |
-| `tools/build-land.js` | Rebuilds `site/land.json` from Natural Earth data |
+| `tools/build.js` | Checks the story files and writes `stories.json` |
+| `tools/build-land.js` | Rebuilds `land.json` from Natural Earth data |
 
 ## Adding or editing stories
 
