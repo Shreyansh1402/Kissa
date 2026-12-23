@@ -1,0 +1,242 @@
+// Colonial India and the freedom struggle
+
+#plassey|Plassey: a battle bought, not fought|1757|IN|Palashi, West Bengal|23.8,88.25|💰|An empire's first step cost about 22 British soldiers.
+V|🎩 Robert Clive·East India Company|👑 Siraj-ud-Daulah·Nawab of Bengal|On 23 June 1757 about 3,000 Company troops face some 50,000 of the Nawab's men beside a mango grove.
+P|🗡️ Mir Jafar:the Nawab's commander, bribed;💰 Jagat Seth:banker who funded the plot;✍️ Omichand:go-between, cheated with a fake treaty|The battle was settled before it began.
+B|🌧️|Rain on the powder|A noon downpour soaks the Nawab's gunpowder. The Company had covered theirs with tarpaulins.
+B|🧍|An army that stood still|Mir Jafar's large division never moves. Siraj flees on a camel and is killed days later.
+N|22|Company soldiers killed|Against roughly 500 on the Nawab's side. Mir Jafar is made Nawab and pays the Company and Clive a fortune.
+C|Bengal's revenue in Company hands>Pays for bigger armies>Wins wars across India|The richest province funded everything that followed.
+W|Plassey turned a trading company into a political power and began the drain of Bengal's wealth.
+
+#buxar|Buxar and the Diwani|1764|IN|Buxar, Bihar|25.56,83.98|📜|Plassey was a plot. Buxar was the real military victory.
+P|👑 Mir Qasim:ousted Nawab of Bengal;🏰 Shuja-ud-Daulah:Nawab of Awadh;🦚 Shah Alam II:Mughal emperor|Three rulers join forces against the Company.
+V|🎩 Hector Munro·Company army|🤝 Three allies·Bengal, Awadh and the Mughal|On 22 October 1764 Munro's 7,000 men defeat a combined army of about 40,000.
+B|📜|Treaty of Allahabad, 1765|The emperor grants the Company the diwani: the right to collect revenue in Bengal, Bihar and Orissa.
+A|🧾 Company·collects the revenue|⚖️ Nawab·must keep law and order|Clive's Dual Government: power without responsibility on one side, responsibility without power on the other.
+N|1|crore dead in the 1770 famine, by estimate|About a third of Bengal's people. Revenue collection was barely relaxed.
+W|Buxar gave the Company legal control of India's richest revenues. From here on it rules, not just trades.
+
+#permanent-settlement|The day land got a landlord|1793|EC|Bengal|23.5,88.3,14|🧾|A tax fixed for ever creates a class that lasts 150 years.
+B|🎩|Cornwallis decides|In 1793 the Company fixes Bengal's land revenue permanently and makes the zamindars owners of the land.
+C|Zamindar must pay by sunset on the due date>He fails>The estate is auctioned|The sunset law made payment absolute. Many old families lost their lands within years.
+A|🌾 Peasant·once held customary rights|📜 Tenant·pays rent at the landlord's will|Rent could rise even though the state's share could not.
+R|Zamindari (Bengal, Bihar):19%;Ryotwari (Madras, Bombay):51%;Mahalwari (North, Punjab):30%|Rough share of British India's land under each system.
+B|🧑‍🌾|Three systems|Ryotwari taxed the cultivator directly. Mahalwari taxed the village as a unit.
+W|It created absentee landlordism and rural debt, and explains why zamindari abolition topped the agenda after 1947.
+
+#tipu-sultan|Tipu Sultan's rockets|1799|IN|Srirangapatna, Karnataka|12.42,76.69|🚀|The Tiger of Mysore dies sword in hand at his own gate.
+B|🚀|Iron-cased rockets|Mysore's rockets use iron tubes, not paper, and fly up to 2 km. They scatter British lines at Pollilur in 1780.
+R|First war, 1767 to 1769:2;Second, 1780 to 1784:4;Third, 1790 to 1792:2;Fourth, 1799:1|Four Anglo-Mysore wars, by length in years. Hyder Ali fights the first two, Tipu the rest.
+H|🐅 Tipu·seeks allies abroad|🇫🇷 France·Napoleon is in Egypt|He writes to the French and the Ottomans and plants a Tree of Liberty. The British decide to finish him.
+B|🗡️|4 May 1799|British troops storm a breach in the wall at midday. Tipu is found among the dead near the Water Gate.
+B|🔬|The rockets go to London|Captured Mysore rockets are studied at Woolwich. William Congreve's version is later fired at Napoleon's forces.
+W|Mysore was the Company's toughest Indian rival. Its fall, with the Subsidiary Alliance, opened the south to British control.
+
+#sati-abolition|Ram Mohan Roy and the end of sati|1829|IN|Calcutta|22.57,88.36|🔥|A reformer uses scripture, the press and a petition to stop a pyre.
+B|💔|A death in the family|Tradition says Ram Mohan Roy saw his brother's widow forced onto the pyre in 1811. He never forgot it.
+C|Tracts showing the texts do not require sati>Newspapers in Bengali and Persian>Petitions to government|He argued from inside the tradition, and in public.
+H|📜 Ram Mohan Roy·Brahmo Sabha, 1828|🎩 William Bentinck·Governor-General|On 4 December 1829 Regulation XVII makes sati illegal and punishable in Bengal.
+B|⚖️|Appeal dismissed|Orthodox groups petition London to restore the practice. Roy sails to England to oppose them. The Privy Council upholds the ban in 1832.
+R|Sati banned:1829;Widow remarriage legal:1856;Child marriage restrained:1929|A century of reform law, by year.
+W|It set the template for Indian social reform: Indian reformers build the case, the state legislates.
+
+#macaulay-minute|A memo that changed Indian classrooms|1835|IN|Calcutta|22.57,88.36|🎓|One minute decides the language of Indian education.
+V|📜 Orientalists·teach in Sanskrit, Arabic, Persian|🔤 Anglicists·teach Western learning in English|The Company's education committee is split down the middle.
+B|✒️|2 February 1835|Thomas Macaulay, the law member, writes his Minute backing English. Bentinck approves it within weeks.
+Q|Indian in blood and colour, but English in taste, in opinions, in morals and in intellect.|Macaulay, on the class he wanted to create|Interpreters between the rulers and the ruled.
+C|English-educated clerks and lawyers>They read Mill, Burke and Mazzini>They demand the same rights|The policy produced the nationalists who ended the empire.
+B|🏛️|Wood's Despatch, 1854|It adds a ladder from village schools to universities. Calcutta, Bombay and Madras get universities in 1857.
+W|It explains the place of English in Indian administration, and the downward filtration idea that neglected mass schooling.
+
+#savitribai-phule|India's first schoolmistress|1848|IN|Pune, Maharashtra|18.52,73.86|📚|She carried a spare sari because people threw mud at her.
+B|🏫|Bhide Wada, 1848|Jyotirao and Savitribai Phule open a school for girls in Pune. She is its teacher. She is 17.
+B|🥻|The second sari|Abuse, dung and stones greet her on the walk to school. She changes when she arrives, and teaches.
+P|📚 Savitribai Phule:teacher and poet;✊ Jyotirao Phule:reformer;📖 Fatima Sheikh:fellow teacher|Thrown out of the family home, the couple are sheltered by Fatima Sheikh's family.
+C|1848: first girls' school>1863: home for widows and infants>1873: Satyashodhak Samaj|They also opened their own well to those called untouchable.
+B|🩺|Died nursing others|In the 1897 plague she carries a sick child to the clinic on her back, catches the disease and dies.
+W|The Phules linked caste, gender and education decades before these became national questions.
+
+#first-railway|India's first train|1853|IN|Bombay to Thane|19.07,72.9,6|🚂|Thirty-four kilometres that redrew the map.
+M|~18.94,72.84,Bori Bunder;19.19,72.97,Thane|On 16 April 1853 at 3:35 in the afternoon a train leaves Bombay's Bori Bunder for Thane.
+N|34|kilometres in about 57 minutes|Fourteen carriages, 400 guests, three engines named Sahib, Sindh and Sultan, and a 21-gun salute.
+C|Cotton to the ports>Troops to trouble spots>British goods inland|Dalhousie pushed railways for trade and control. Investors got a guaranteed 5 per cent return.
+R|1853:34 km;1880:14,500 km;1900:40,000 km;1947:54,000 km|Route length, rounded.
+B|🧳|Third class, one nation|Trains mixed castes and regions in one coach and carried newspapers and leaders. Gandhi toured India third class.
+W|Built to serve the empire, the railways also knit a single market and a national consciousness.
+
+#santhal-hul|The Santhal Hul|1855|IN|Bhognadih, Jharkhand|24.76,87.6|🏹|Bows and arrows against the Company and the moneylender.
+C|Santhals clear forest in Damin-i-Koh>Moneylenders and zamindars move in>Debt bondage>Courts side with the lenders|Outsiders were called dikus.
+P|🏹 Sidhu Murmu:leader;🏹 Kanhu Murmu:leader;🌾 Phulo and Jhano:sisters who also fought|Siblings from Bhognadih village, joined by their brothers Chand and Bhairav.
+B|📣|30 June 1855|About 10,000 Santhals gather and declare their own rule. The word hul means rebellion.
+N|15000|Santhals killed, by estimate|Martial law is declared and villages are burned. The uprising is crushed by early 1856.
+B|🗺️|Santhal Parganas|The government carves out a separate district with special laws to protect tribal land.
+W|One of the largest tribal uprisings, two years before 1857. It shows how land, debt and forests drove resistance.
+
+#revolt-1857|1857: the great revolt|1857|IN|Meerut, Uttar Pradesh|28.98,77.71|🔥|A rifle cartridge lights a fire across north India.
+C|Doctrine of Lapse annexes states>Awadh taken, 1856>Heavy land revenue>Rumour of greased cartridges|The cartridge was the spark. The fuel had been piling up for decades.
+B|🔫|Mangal Pandey|On 29 March 1857 at Barrackpore a sepoy of the 34th Native Infantry attacks his officers. He is hanged on 8 April.
+M|~28.98,77.71,Meerut;28.65,77.23,Delhi|On 10 May sepoys at Meerut mutiny, ride through the night and proclaim the old emperor Bahadur Shah Zafar their leader.
+P|🗡️ Rani Lakshmibai:Jhansi;👑 Nana Sahib:Kanpur;🌙 Begum Hazrat Mahal:Lucknow;🧓 Kunwar Singh:Bihar, aged about 80|Hindu and Muslim leaders fought side by side.
+C|No single command>South and Punjab stay quiet>Telegraph and reinforcements>Delhi retaken in September|It was crushed by mid-1858, with savage reprisals.
+A|🏢 Company rule·ends in 1858|👑 Crown rule·Viceroy and Secretary of State|The Government of India Act 1858 transfers power to the British Crown. Zafar dies in exile in Rangoon.
+W|It ended Company rule, reshaped the army and British policy, and became the founding memory of Indian nationalism.
+
+#rani-lakshmibai|The Rani of Jhansi|1858|IN|Jhansi, Uttar Pradesh|25.45,78.57|🗡️|She was told her kingdom had lapsed. She refused.
+B|👶|An adopted heir|In 1853 the Raja of Jhansi dies after adopting a son. Dalhousie rejects the adoption and annexes the state.
+Q|I shall not surrender my Jhansi.|Attributed to Rani Lakshmibai|She is pensioned off and ordered out of the fort.
+B|🏰|The siege, 1858|When Hugh Rose's army breaches Jhansi in April she escapes by night on horseback, by legend with her son tied to her back.
+M|~25.45,78.57,Jhansi;26.13,79.73,Kalpi;26.22,78.18,Gwalior|She joins Tatya Tope at Kalpi. Together they seize the great fort of Gwalior.
+B|⚔️|17 June 1858|Dressed as a cavalry soldier, she is killed fighting at Kotah-ki-Serai near Gwalior. She is not yet thirty.
+W|She became the most enduring symbol of 1857. Hugh Rose himself rated her the bravest of the rebel leaders.
+
+#congress-1885|Seventy-two men in a Bombay hall|1885|IN|Bombay|18.95,72.82|🏛️|The party that led a freedom movement starts as a polite annual meeting.
+B|🎩|A retired officer's idea|Allan Octavian Hume, a former civil servant, helps organise a national gathering of educated Indians.
+N|72|delegates at the first session|They meet at Gokuldas Tejpal Sanskrit College from 28 December 1885. W. C. Bonnerjee presides.
+B|🙏|Prayer and petition|Early leaders ask for more Indians in the councils and the civil service, and for lower military spending.
+V|🕊️ Moderates·Gokhale, Naoroji|🔥 Extremists·Tilak, Lajpat Rai, Bipin Pal|By 1907 the two wings split at Surat over how hard to push.
+Q|Swaraj is my birthright, and I shall have it.|Bal Gangadhar Tilak|The mood had changed.
+W|The Congress gave India a single political platform. Its shift from petitions to mass politics is the story of the freedom struggle.
+
+#birsa-munda|Birsa Munda's Ulgulan|1899|IN|Khunti, Jharkhand|23.07,85.28|🌿|He died at 25 and is still called Dharti Aba, father of the earth.
+B|🌿|Khuntkatti lost|Munda families held land jointly as descendants of the first clearers. Landlords and contractors turn them into labourers.
+B|🙏|A prophet at twenty|Birsa preaches one god, clean living and no payment of rent. His followers are called Birsaits.
+B|🔥|Ulgulan, 1899|At Christmas his followers attack police stations and outposts across Ranchi and Singhbhum. Ulgulan means the great tumult.
+C|January 1900: firing at Dombari hill>February: Birsa captured>9 June: dies in Ranchi jail|He was 25.
+A|⚖️ Before·no record of Munda rights|📜 1908·Chotanagpur Tenancy Act|The Act restricts transfer of tribal land to non-tribals. It is still in force.
+W|His birthday, 15 November, is Janjatiya Gaurav Divas, and Jharkhand was created on that date in 2000.
+
+#drain-of-wealth|Dadabhai Naoroji counts the drain|1901|EC|Bombay and London|18.95,72.83|⚖️|The Grand Old Man does the empire's accounts.
+B|🧮|A professor's arithmetic|Naoroji, a mathematics teacher turned merchant, estimates India's income at about 20 rupees per head a year.
+C|India exports more than it imports>The surplus is never paid for>It leaves as salaries, pensions and Home Charges|He called it an unrequited export.
+N|30|million pounds a year, by his estimate|Money that would otherwise have become savings and industry in India.
+B|🏛️|Into Parliament|In 1892 he wins Finsbury Central by a handful of votes and becomes the first Indian elected to Britain's House of Commons.
+B|📕|Poverty and Un-British Rule|His 1901 book argues that draining India betrayed Britain's own principles.
+W|The drain theory gave nationalism its economic argument: poverty was not India's fate but a result of colonial policy.
+
+#bengal-1905|Bengal is split, Swadeshi is born|1905|IN|Calcutta|22.57,88.36|🧵|A line on a map sets off India's first mass boycott.
+B|✂️|Curzon's line|On 16 October 1905 Bengal is divided. The stated reason is efficiency. The effect is a Hindu-majority west and a Muslim-majority east.
+B|🧶|Rakhi day|Rabindranath Tagore asks Hindus and Muslims to tie rakhis on each other. Calcutta observes a day of fasting.
+C|Boycott British cloth>Bonfires of Manchester goods>Indian mills, soap and banks>National schools|Swadeshi means of one's own country.
+P|🔥 Lal:Lala Lajpat Rai, Punjab;🔥 Bal:Tilak, Maharashtra;🔥 Pal:Bipin Chandra Pal, Bengal|The trio who carried the movement beyond Bengal.
+A|✂️ 1905·Bengal partitioned|🧵 1911·partition annulled|The capital moves from Calcutta to Delhi in the same announcement. The Muslim League had been founded at Dhaka in 1906.
+W|Swadeshi invented the tools Gandhi later used at scale: boycott, self-reliance and mass participation.
+
+#komagata-maru|The Komagata Maru|1914|IN|Budge Budge, Bengal|22.48,88.18|🚢|376 passengers, two months at anchor, and almost no one allowed ashore.
+B|📜|A law built to exclude|Canada admits only immigrants who arrive by continuous journey from their country. No shipping line sails direct from India.
+B|🚢|Gurdit Singh's answer|A Sikh businessman charters a Japanese steamer in Hong Kong to carry 376 Indians, mostly Punjabi Sikhs, to Vancouver.
+M|~22.3,114.17,Hong Kong;35.44,139.64,Yokohama;49.29,-123.12,Vancouver|It anchors off Vancouver on 23 May 1914. Officials refuse to let the passengers land.
+N|2|months stuck in the harbour|Food and water run short. Only 24 are admitted. On 23 July a warship escorts the ship out.
+B|🔫|Budge Budge, 29 September|Back near Calcutta, police try to force the passengers onto a train to Punjab. Firing kills about 20.
+W|It fuelled the Ghadar movement abroad and exposed that subjects of the empire were not equal within it. Canada formally apologised in 2016.
+
+#champaran|Champaran: Gandhi's first satyagraha|1917|IN|Motihari, Bihar|26.65,84.92|🌱|A farmer follows Gandhi across India until he agrees to come.
+B|🌱|Tinkathia|Peasants must grow indigo on three kathas of every twenty and sell it cheap to European planters.
+B|🧑‍🌾|Raj Kumar Shukla|A Champaran farmer meets Gandhi at the 1916 Lucknow Congress and will not leave his side until he visits.
+B|✋|He will not leave|Ordered out of the district in April 1917, Gandhi refuses and pleads guilty in court. The case is dropped.
+C|8,000 peasant statements recorded>Government sets up an inquiry>Gandhi sits on it>Tinkathia abolished|Planters also refund a quarter of the illegal dues.
+P|📝 Rajendra Prasad:lawyer, later President;📝 J. B. Kripalani:teacher;📝 Brajkishore Prasad:lawyer|The team that took down the testimonies.
+W|It proved satyagraha could work in India and turned Gandhi into a national leader.
+
+#jallianwala-bagh|Jallianwala Bagh|1919|IN|Amritsar, Punjab|31.62,74.88|🕯️|Ten minutes that ended India's trust in British justice.
+C|Rowlatt Act: jail without trial>Hartals across India>Kitchlew and Satyapal arrested>Punjab under tight orders|April 1919.
+B|🚪|A walled garden|On Baisakhi, 13 April, thousands gather in a ground enclosed by walls, with only a few narrow exits.
+N|1650|rounds fired|General Dyer brings 50 riflemen, blocks the main entrance and fires without warning for about ten minutes.
+R|Official British count:379;Congress inquiry estimate:1,000|Killed. Many jumped into the well inside the garden.
+B|✍️|A knighthood returned|Rabindranath Tagore renounces his knighthood. The Hunter Commission censures Dyer, yet he is feted in Britain.
+B|🔫|Twenty-one years later|Udham Singh shoots Michael O'Dwyer, Punjab's governor in 1919, in London in 1940.
+W|The massacre turned loyalists into nationalists and led straight to the Non-Cooperation Movement.
+
+#chauri-chaura|Chauri Chaura stops a movement|1922|IN|Gorakhpur, Uttar Pradesh|26.65,83.58|🚫|At the peak of India's first mass movement, Gandhi calls it off.
+C|Anger over Punjab and the Khilafat>Non-Cooperation launched, 1920>Boycott of courts, schools, cloth and titles|Gandhi promises swaraj within a year.
+B|🧵|A nation spins|Lawyers quit practice, students leave colleges, foreign cloth burns. Khadi and the charkha become the uniform.
+B|🔥|4 February 1922|At Chauri Chaura police fire on a procession. The crowd sets the police station ablaze and 22 policemen die.
+B|✋|Gandhi halts|On 12 February he suspends the whole movement at Bardoli. Nehru and Bose are dismayed.
+B|⚖️|Six years|Gandhi is tried for sedition in March 1922 and sentenced to six years. He is released in 1924.
+W|It fixed non-violence as the non-negotiable core of the movement, and opened a lasting debate on whether the withdrawal was wise.
+
+#vaikom|Vaikom: the right to walk a road|1924|IN|Vaikom, Kerala|9.75,76.39|🚶|A 20-month protest over four public roads.
+B|🚫|Roads with a caste bar|Around the Vaikom temple in Travancore, people of the oppressed castes may not even use the public roads.
+B|🚶|30 March 1924|Three volunteers, a Pulaya, an Ezhava and a Nair, walk toward the barrier together and are arrested. Others follow daily.
+P|✊ T. K. Madhavan:organiser;✊ K. Kelappan:Congress leader;✊ Periyar:came from Madras, jailed twice;🙏 Narayana Guru:lent his ashram|Gandhi visits in 1925 to negotiate.
+B|🌊|Standing in floodwater|During the 1924 floods the satyagrahis keep their vigil at the barricades in waist-deep water.
+A|🛣️ 1925·three of the four roads opened|🛕 1936·Temple Entry Proclamation|From the road to the shrine in eleven years.
+W|The first organised movement for the civil rights of the oppressed castes, linking the freedom struggle to social reform.
+
+#dandi-march|The Salt March|1930|IN|Dandi, Gujarat|20.89,72.8|🧂|A fistful of salt against an empire.
+B|🧂|Why salt|The British taxed salt and banned making it. Everyone needed it, rich or poor, Hindu or Muslim.
+M|~23.06,72.58,Sabarmati;22.56,72.95,Anand;21.7,73.0,Bharuch;20.89,72.8,Dandi|On 12 March 1930 Gandhi, aged 61, sets out with 78 followers.
+N|385|kilometres in 24 days|Crowds grow at every village. Hundreds of village officials resign along the route.
+B|🤲|6 April 1930|On Dandi's shore he picks up a lump of natural salt. Across India millions begin making and selling it.
+B|🩸|Dharasana|Unarmed volunteers led by Sarojini Naidu walk up to the salt works and are beaten down row by row. The world reads the reports.
+N|60000|people jailed|Civil Disobedience fills the prisons. It leads to the Gandhi-Irwin Pact of 1931.
+W|It showed how a simple, shared symbol could mobilise an entire country and win world opinion.
+
+#bhagat-singh|Bhagat Singh|1931|IN|Lahore|31.55,74.34|✊|He threw a bomb designed to hurt no one, and stayed to be arrested.
+C|Simon Commission protest>Lala Lajpat Rai beaten, later dies>Saunders shot, December 1928|Bhagat Singh and Rajguru meant to kill police chief Scott and shot his deputy instead.
+B|💨|8 April 1929|With B. K. Dutt he throws two low-intensity bombs into the Central Assembly in Delhi, showers leaflets and waits.
+Q|It takes a loud voice to make the deaf hear.|Leaflet thrown in the Assembly|The line was borrowed from a French anarchist.
+B|🍽️|A hunger strike|In jail they fast for the rights of political prisoners. Jatin Das dies on the 63rd day.
+P|✊ Bhagat Singh:aged 23;✊ Sukhdev:aged 23;✊ Rajguru:aged 22|Hanged in Lahore on 23 March 1931.
+B|📖|Why I Am an Atheist|In his last months he reads and writes constantly. The slogan he made famous: Inquilab Zindabad.
+W|He gave the freedom struggle a socialist, secular revolutionary current that still shapes India's political imagination.
+
+#poona-pact|Ambedkar, Gandhi and the Poona Pact|1932|PO|Pune, Maharashtra|18.55,73.9|🤝|Two visions of justice collide over how the oppressed should vote.
+B|🗳️|The Communal Award|In August 1932 Britain grants the Depressed Classes separate electorates: their voters alone would choose their representatives.
+V|⚖️ Ambedkar·separate electorates give a real voice|🕯️ Gandhi·they will divide Hindu society for ever|Gandhi, in Yerwada jail, begins a fast unto death on 20 September.
+B|⏳|Six days|With Gandhi's life at stake, the pressure on Ambedkar is immense. He negotiates at the prison.
+H|⚖️ Ambedkar·gives up separate electorates|🕯️ Caste Hindu leaders·concede far more seats|Signed on 24 September 1932: reserved seats within joint electorates.
+R|Communal Award:71 seats;Poona Pact:148 seats|Seats reserved for the Depressed Classes in the provincial legislatures.
+W|The pact is the root of India's reserved constituencies. Whether it helped or hurt Dalit politics is still debated.
+
+#quit-india|Quit India|1942|IN|Bombay|18.96,72.82|📢|Do or die.
+C|Britain takes India into the war unasked>Cripps offers too little>Japan reaches India's door|By mid-1942 Gandhi decides Britain must leave now.
+Q|We shall either free India or die in the attempt.|Gandhi, 8 August 1942|The Congress passes the Quit India resolution at Gowalia Tank in Bombay.
+B|🚔|Before dawn|On 9 August the entire leadership is arrested. Aruna Asaf Ali hoists the flag at Gowalia Tank anyway.
+B|📻|A secret radio|Usha Mehta, 22, runs the underground Congress Radio from changing hideouts in Bombay.
+B|🏴|Parallel governments|In Satara, Ballia and Tamluk people run their own administrations for weeks or years.
+N|100000|arrests|Leaderless and partly violent, the revolt is crushed in months. But Britain now knows it cannot stay.
+W|The last great mass movement. It made independence after the war a question of when, not whether.
+
+#bengal-famine-1943|The Bengal famine of 1943|1943|EC|Bengal|23.4,89.5,14|🌾|There was food in Bengal. Millions starved anyway.
+N|3|million dead, by estimate|In about a year, in a province whose rice crop was not far below normal.
+C|Burma falls: rice imports stop>Boats and stocks removed from the coast>War spending drives prices up>Hoarding and panic|Rice prices rose several times over.
+B|🚢|Denial policy|Fearing a Japanese landing, officials removed boats and rice from coastal Bengal, wrecking local trade and fishing.
+B|🏙️|Calcutta fed first|Rations protect the city and its war industries. Landless labourers and fishermen walk to Calcutta and die on its pavements.
+B|📕|Amartya Sen's argument|He saw the famine as a boy. He later showed that famines come from losing the ability to buy food, not just from shortage.
+W|The standard case that famine is a failure of entitlement and policy. It shaped free India's rationing and procurement system.
+
+#ina-bose|Bose and the Indian National Army|1943|IN|Singapore to Imphal|14,98,44|🪖|Give me blood, and I will give you freedom.
+M|~22.57,88.36,Calcutta;34.52,69.17,Kabul;52.52,13.4,Berlin|In January 1941 Subhas Bose slips out of house arrest in Calcutta in disguise and reaches Berlin through Kabul.
+B|🌊|Ninety days under the sea|In 1943 he travels to Asia by German and then Japanese submarine, switching boats off Madagascar.
+B|🪖|Azad Hind|In Singapore he takes charge of the INA, built from Indian prisoners of war, and forms a provisional government in October 1943.
+B|👩|Rani of Jhansi Regiment|An all-women combat unit is raised under Captain Lakshmi Swaminathan.
+M|~1.35,103.82,Singapore;16.84,96.17,Rangoon;24.82,93.94,Imphal|In 1944 the INA marches with Japan's army into India and is thrown back at Imphal and Kohima.
+P|🎖️ Shah Nawaz Khan:a Muslim;🎖️ Prem Sahgal:a Hindu;🎖️ G. S. Dhillon:a Sikh|Tried together at the Red Fort in 1945. The country unites behind them.
+W|Defeated in battle, the INA won politically. Its trials and the 1946 naval mutiny shook British faith in the Indian forces.
+
+#navy-mutiny-1946|The naval mutiny of 1946|1946|IN|Bombay|18.93,72.84|⚓|Bad food starts a revolt on 78 ships.
+B|🍛|HMIS Talwar|On 18 February 1946 ratings at a signal school in Bombay refuse food, protesting rotten rations and racist abuse.
+N|20000|sailors join|Within two days the strike spreads to 78 ships and 20 shore stations, from Karachi to Calcutta.
+B|🚩|Three flags|The mutineers hoist Congress, Muslim League and Communist flags together on the masts.
+B|🏙️|Bombay rises|Mill workers strike in support. Troops fire on crowds and over 200 people are killed in the city.
+H|⚓ Strike committee·agrees to surrender|🕊️ Patel and Jinnah·promise no victimisation|It ends on 23 February. Many ratings are dismissed anyway.
+W|It told London that the armed forces could no longer be relied on to hold India. The Cabinet Mission arrived weeks later.
+
+#radcliffe-line|Five weeks to divide a subcontinent|1947|IN|Punjab|30.9,74.6,14|✂️|The man who drew the border had never been to India.
+B|🧳|Cyril Radcliffe arrives|A London lawyer lands on 8 July 1947 to chair two boundary commissions. He has outdated maps and census tables.
+N|5|weeks to draw two borders|About 450,000 square km and 88 million people to divide between two countries.
+B|🤫|Announced late|Independence comes on 15 August. The award is published on 17 August. People celebrate without knowing which country they are in.
+N|14|million people uprooted|One of the largest migrations in history. Estimates of the dead range from several lakh to two million.
+B|🚂|Trains of the dead|Refugee trains arrive at Amritsar and Lahore full of corpses. Punjab burns from both sides.
+B|🔥|He burned his papers|Radcliffe refuses his fee, destroys his notes and never returns.
+W|Partition's violence and displacement still shape India-Pakistan relations, citizenship debates and millions of family histories.
+
+#princely-states|562 states, one country|1947|PO|New Delhi|23.5,78.5,30|🧩|Patel and Menon assemble a jigsaw in a matter of months.
+N|562|princely states|Covering two-fifths of India's area. When Britain leaves, each ruler is technically free to choose.
+P|🧱 Sardar Patel:minister for the states;✒️ V. P. Menon:his secretary and draftsman;🎩 Mountbatten:persuader of princes|Carrot, stick and charm.
+B|📄|Instrument of Accession|Rulers hand over just three subjects: defence, foreign affairs and communications. Most sign before 15 August 1947.
+M|21.52,70.46,Junagadh;17.39,78.49,Hyderabad;34.08,74.8,Srinagar|Three hold out.
+C|October 1947: Kashmir accedes amid an invasion>February 1948: Junagadh votes for India>September 1948: Operation Polo in Hyderabad|One by one.
+B|💰|Privy purses|Rulers keep their titles and a pension. Both are abolished by the 26th Amendment in 1971.
+W|Without it India would have been a patchwork with hundreds of internal borders. It is the standard case study in nation-building.

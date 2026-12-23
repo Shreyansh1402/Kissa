@@ -1,0 +1,15 @@
+{
+  "name": "kissa",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Kissa: short animated stories from history, culture, geography and more",
+  "scripts": {
+    "build": "node tools/build.js",
+    "build:map": "node tools/build-land.js",
+    "start": "npx --yes serve site"
+  },
+  "dependencies": {
+    "topojson-client": "3.1.0",
+    "world-atlas": "2.0.2"
+  }
+}

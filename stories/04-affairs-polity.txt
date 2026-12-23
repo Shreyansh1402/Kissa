@@ -1,0 +1,158 @@
+// World affairs and Indian polity
+
+#russia-ukraine|Why Russia and Ukraine are at war|2022|IR|Ukraine|49,32,26|🌻|The roots run through 1991, 2008 and 2014.
+B|🧩 🗳️ 🌻|1991: Ukraine leaves|When the Soviet Union breaks up, over 90 per cent of Ukrainians vote for independence. Millions of Russian speakers live in its east and south, and Russia's Black Sea fleet sits in Crimea.
+H|☢️ Ukraine·gives up Soviet nuclear weapons|📝 Russia, US, UK·promise to respect its borders|The Budapest Memorandum, 1994::Ukraine hands over the world's third largest nuclear arsenal in return for assurances, not guarantees.
+C|NATO adds Poland, Hungary, Czechia, 1999>Baltic states join, 2004>NATO says Ukraine will join one day, 2008|The alliance moves east::Russia calls this a broken promise and a threat. NATO says every country may choose its own allies.
+C|President drops an EU deal, 2013>Mass protests in Kyiv>He flees to Russia>Russia annexes Crimea, 2014|The break::War begins in the eastern Donbas region. Peace deals signed at Minsk are never carried out.
+V|🐻 Russia says·NATO threatens it, Russian speakers need protection|🌻 Ukraine says·a sovereign state was invaded|On 24 February 2022 Russia launches a full-scale invasion. The UN General Assembly condemns it by 141 votes to 5. India abstains.
+B|🛢️ 🌾 🇮🇳|Why it reaches India|The war drives up oil, wheat and fertiliser prices worldwide. India buys discounted Russian oil while calling for dialogue. At the end of 2026 the fighting is still going on alongside peace talks.
+W|It is the largest war in Europe since 1945 and tests the rule that borders are not changed by force. Both sides tell the story of its causes very differently.
+
+#yugoslavia-breakup|Why Yugoslavia fell apart|1991|IR|The Balkans|44,18.5,14|🧩|One country, six republics, seven states today.
+B|🧩 ⛰️ 🕌|A crossroads|The Balkans sit where Catholic, Orthodox and Ottoman Muslim worlds met. Serbs, Croats and Bosniaks speak nearly the same language but hold different faiths and memories.
+P|🎖️ Tito:held it together from 1945 to 1980;📣 Milosevic:Serbian nationalist, rose in 1987;🧭 Tudjman:Croatian nationalist|After Tito::Yugoslavia had six republics. Its ruler suppressed every nationalism equally. When he died in 1980, debt and inflation followed, and politicians reached for old grievances.
+C|Slovenia and Croatia declare independence, 1991>War in Croatia>Bosnia votes to leave, 1992>Three-way war in Bosnia|It unravels::Each republic held minorities who feared being left on the wrong side of a new border.
+N|1425|days: the siege of Sarajevo|The longest siege of a capital city in modern war. At Srebrenica in July 1995 about 8,000 Bosniak men and boys were murdered, which courts ruled a genocide.
+B|✈️ 📝 🕊️|Dayton, 1995|NATO air strikes and American pressure produce a peace deal. Kosovo follows: NATO bombs Serbia for 78 days in 1999, and Kosovo declares independence in 2008.
+W|The breakup gave the world the word balkanisation and revived debates about humanitarian intervention, minority rights and when a region may secede.
+
+#israel-palestine-origins|How the Israel-Palestine conflict began|1948|IR|Jerusalem|31.78,35.22,10|🕊️|Two peoples, one small land, and promises that could not all be kept.
+B|🕌 🕍 ⛪|Before 1914|Palestine is an Ottoman province with an Arab majority and a small Jewish community. In Europe, Jews facing persecution build the Zionist movement to seek a homeland there.
+C|1915: Britain hints at Arab independence>1916: Britain and France split the region>1917: Britain backs a Jewish national home|Three wartime promises::The Balfour Declaration of 1917 is the one that reshapes Palestine, which Britain then rules from 1920.
+C|Jewish immigration rises>Nazi persecution multiplies it>Arab revolt, 1936 to 1939>Britain hands the problem to the UN|Under British rule::Both communities came to see the other's gain as their own loss.
+R|Proposed Jewish state:55%;Proposed Arab state:43%|The UN plan, 1947::The General Assembly votes 33 to 13 for partition, with Jerusalem under international control. Jewish leaders accept. Arab leaders reject it. India votes against.
+B|📜 ⚔️ 🧳|1948|Israel declares independence on 14 May and neighbouring Arab states attack. Israel ends the war holding about 77 per cent of the land. Some 700,000 Palestinians flee or are expelled, which they call the Nakba, the catastrophe.
+C|1967: Israel occupies the West Bank and Gaza>1993: Oslo Accords, mutual recognition>A final settlement never arrives|Afterwards::The core disputes remain borders, Jerusalem, refugees, settlements and security.
+W|It is among the world's longest-running conflicts. India recognised Israel in 1950, opened full relations in 1992, and has long supported a Palestinian state alongside it.
+
+#korea-divided|Why there are two Koreas|1950|IR|Korean peninsula|38,127,14|✂️|A line drawn in half an hour has lasted eighty years.
+B|🗺️ ✏️ ⏱️|Thirty minutes, 1945|Japan had ruled Korea since 1910. As Japan surrenders, two American officers with a magazine map pick the 38th parallel to split the occupation with the Soviets.
+V|⭐ North·Kim Il-sung, backed by USSR and China|🏛️ South·Syngman Rhee, backed by the USA|By 1948 each half has its own government and each claims the whole peninsula.
+M|~39.02,125.75,Pyongyang;37.57,126.98,Seoul;35.18,129.08,Busan|25 June 1950::The North invades and takes Seoul in three days. UN forces are pushed into a small corner around Busan.
+C|UN landing at Incheon>UN troops reach the Chinese border>China sends in hundreds of thousands>Front settles near the 38th parallel|The seesaw::Three years of war end almost exactly where they began.
+B|🩺 🇮🇳 🕊️|India's part|India sends a medical unit, not combat troops, and General Thimayya chairs the commission that handles prisoners of war after the fighting stops.
+N|250|km: the demilitarised zone|The armistice of 27 July 1953 stopped the shooting. No peace treaty has ever been signed, so the war is technically not over.
+W|The first hot war of the Cold War. It froze a border that is still the world's most heavily armed, with a nuclear-armed North Korea on one side.
+
+#india-china-1962|The 1962 war with China|1962|IR|The Himalaya|32,85,30|🏔️|A month-long war that still shapes the border.
+C|1914: McMahon Line drawn with Tibet>China never accepts it>1950: China takes control of Tibet>Now India and China share a border|An unsettled line::The frontier had never been jointly marked on the ground.
+M|35.2,79.5,Aksai Chin;27.6,91.9,Tawang|Two disputed sectors::In the west, China builds a road across Aksai Chin linking Xinjiang to Tibet, which India discovers in 1957. In the east, China claims what is now Arunachal Pradesh.
+B|🏃 🏔️ 🙏|1959|The Dalai Lama flees to India and is given asylum. Border patrols start to clash. India sets up small forward posts it cannot easily supply.
+B|❄️ 🪖 🎖️|20 October 1962|China attacks in both sectors. Indian troops in cotton uniforms fight at 4,500 metres with old rifles. At Rezang La, Major Shaitan Singh's company fights almost to the last man.
+C|Chinese troops reach the Assam foothills>21 November: China declares a ceasefire>Pulls back in the east>Keeps Aksai Chin|One month::China holds about 38,000 square km in the west to this day.
+W|The defeat ended India's trust in Panchsheel, forced a rebuilding of the army, and left the Line of Actual Control, which is still not agreed.
+
+#indus-waters-treaty|The Indus Waters Treaty|1960|IR|Indus basin|31.5,74.5,16|💧|Six rivers, two countries, and a deal that outlasted three wars.
+B|🚰 ✂️ 🌾|Partition cuts the canals|The 1947 border leaves the rivers' headwaters in India and most of the irrigated fields in Pakistan. In 1948 India briefly stops the canal water.
+H|🇮🇳 India·Ravi, Beas, Sutlej|🇵🇰 Pakistan·Indus, Jhelum, Chenab|19 September 1960::After nine years of talks brokered by the World Bank, Nehru and Ayub Khan sign in Karachi. India may still use the western rivers for run-of-river power.
+R|Eastern rivers, to India:20%;Western rivers, to Pakistan:80%|Share of the water::Roughly. India also paid toward new canals in Pakistan.
+B|🤝 📅 📏|A permanent commission|One commissioner from each side meets every year. The treaty keeps working through the wars of 1965 and 1971 and the Kargil conflict.
+C|April 2025: attack at Pahalgam>India holds the treaty in abeyance>Aug 2026: tribunal rules it is still in force>India rejects the ruling|Now::The two countries disagree on whether the treaty is operating at all.
+W|Long cited as the model of water sharing between rivals, it is now the main test of whether such treaties can survive a breakdown in wider relations.
+
+#bangladesh-1971|The birth of Bangladesh|1971|IR|Dhaka|23.8,90.4,14|🇧🇩|An election result is refused, and a new country is born in thirteen days of war.
+B|🗣️ 📚 🩸|Two wings, one country|Pakistan's east and west lie 1,600 km apart. The east has more people but less power, and in 1952 students die defending the Bengali language.
+R|Awami League, East Pakistan seats won:160;Total seats in the east:162|The 1970 election::Sheikh Mujibur Rahman's party wins an outright national majority. The rulers in the west refuse to hand over power.
+B|🌙 🪖 🔥|25 March 1971|The army launches Operation Searchlight in Dhaka against students, intellectuals and Hindus. Mujib is arrested and independence is declared.
+N|1|crore refugees cross into India|Ten million people, a burden India says it cannot carry. India trains the Mukti Bahini guerrillas and signs a treaty with the Soviet Union.
+C|3 December: Pakistan bombs Indian airfields>Indian forces race for Dhaka>US fleet enters the Bay of Bengal>16 December: surrender|Thirteen days::General Niazi surrenders to General Jagjit Singh Aurora with about 93,000 troops.
+W|India's most decisive military victory changed the map of South Asia and led to the Simla Agreement of 1972, which says India and Pakistan settle disputes bilaterally.
+
+#dalai-lama-1959|The Dalai Lama's escape|1959|IR|Lhasa to Tawang|28.6,91.5,12|🏔️|A 23-year-old monk leaves his palace dressed as a soldier.
+C|1950: Chinese army enters Tibet>1951: 17-point agreement>Unrest spreads from the east>March 1959: Lhasa rises|The build-up::Tibetans feared the Chinese planned to abduct their leader at a theatre show.
+B|🌙 🧥 🐎|17 March 1959|Disguised in a soldier's uniform, the 14th Dalai Lama slips out of the Norbulingka palace at night and rides south.
+M|~29.65,91.1,Lhasa;28.4,91.9,Lhuntse;27.59,91.86,Tawang;26.65,92.8,Tezpur|Two weeks over the passes::Travelling mostly at night, the party crosses into India on 31 March.
+B|🏡 📚 🕊️|Dharamshala|India grants asylum. About 80,000 Tibetans follow. A government in exile, schools and monasteries are rebuilt in the Himalayan foothills.
+W|Asylum for the Dalai Lama soured India-China relations three years before the 1962 war. Tibet remains a sensitive issue between the two.
+
+#non-aligned-movement|The Non-Aligned Movement|1961|IR|Belgrade|44.8,20.47,60|🕊️|New nations refuse to pick a side in someone else's Cold War.
+V|🇺🇸 Western bloc·NATO|🚩 Eastern bloc·Warsaw Pact|Each superpower offered aid and arms in exchange for loyalty. Newly free countries had not won independence to become someone's junior partner.
+P|🌹 Nehru:India;⭐ Tito:Yugoslavia;🦅 Nasser:Egypt;🌴 Sukarno:Indonesia|The founders::With Ghana's Nkrumah, they build on the Asian-African conference at Bandung in 1955.
+C|Respect for sovereignty>Non-aggression>Non-interference>Equality>Peaceful coexistence|Panchsheel::The five principles India and China signed in 1954 became the movement's creed.
+N|25|countries at the first summit|In Belgrade in September 1961. Today it has 120 members, almost two-thirds of the United Nations.
+B|🤔 ⚖️|Did it work?|Critics note that India leaned on the Soviet Union after 1971. Supporters say it won room to take aid from both sides and judge issues on merit.
+W|Non-alignment was the first statement of India's independent foreign policy. Today's talk of strategic autonomy is its direct descendant.
+
+#united-nations|The United Nations is born|1945|IR|San Francisco|37.77,-122.42,60|🌐|Fifty nations try again after the League of Nations failed.
+A|🪑 League of Nations·no army, no America, no teeth|🌐 United Nations·a Security Council that can act|The lesson of the 1930s was that a peace body without the great powers inside it is useless.
+B|✍️ 🌉 🇮🇳|26 June 1945|Fifty countries sign the Charter in San Francisco. India signs as a founding member two years before its own independence.
+P|🇺🇸 USA:veto;🇷🇺 Russia:veto;🇨🇳 China:veto;🇬🇧 UK and 🇫🇷 France:veto|The permanent five::Any one of them can block a Security Council decision. That was the price of getting them all in.
+R|Members in 1945:51;Members today:193|Growth::Most of the increase came from decolonisation in Asia and Africa.
+B|🪖 💙 🏥|Blue helmets and agencies|Peacekeeping, the WHO, UNICEF and the World Food Programme do the daily work. India has been one of the largest contributors of peacekeepers.
+W|The veto keeps the great powers in the room but often paralyses the Council, which is why India, Japan, Germany and Brazil seek permanent seats.
+
+#suez-crisis|The Suez Crisis|1956|IR|Suez Canal, Egypt|30.6,32.3,12|🚢|Two old empires learn they are no longer in charge.
+B|🚢 🏜️ 💰|A canal through Egypt|Opened in 1869, the 193 km canal is the short route between Europe and Asia. A British and French company owns it and collects the tolls.
+C|US and Britain cancel the Aswan Dam loan>Nasser nationalises the canal, July 1956>Tolls will pay for the dam|Nasser's answer::Egypt offers to compensate the shareholders. London and Paris decide to remove him instead.
+P|🇮🇱 Israel:invades Sinai first;🇬🇧 Britain:lands to separate the sides;🇫🇷 France:lands with Britain|A secret plan::The three agree in advance that Israel will attack so the others can intervene as peacemakers.
+V|🇺🇸 Eisenhower·furious, threatens the pound|🇬🇧 Eden·forced to withdraw|America refuses to back its allies and the Soviet Union threatens rockets. Within weeks the invaders pull out.
+B|💙 🪖 🇮🇳|The first peacekeepers|The UN sends its first armed peacekeeping force to the canal zone. India, which helped mediate, contributes troops.
+W|Suez marked the end of Britain and France as independent world powers and made Nasser a hero of the decolonising world.
+
+#european-union|From coal and steel to the euro|1951|IR|Brussels|50.85,4.35,26|🇪🇺|Europe's answer to two world wars: make war unaffordable.
+C|France and Germany fight three wars in 70 years>Both need coal and steel to arm>Pool those industries>Neither can arm in secret|The idea, 1950::French minister Robert Schuman proposes it five years after the war.
+N|6|founding countries|France, West Germany, Italy, Belgium, the Netherlands and Luxembourg form the Coal and Steel Community in 1951.
+C|1957: common market>1992: European Union>1995: open borders>2002: euro notes and coins|Deeper each decade::Goods, money, services and people move freely across most of the continent.
+R|1951:6;1973:9;1995:15;2004:25;2020:27|Members::The 2004 jump brought in eight former communist states.
+B|🗳️ 🇬🇧 🚪|Brexit|In 2016 Britain votes 52 to 48 per cent to leave, and departs in 2020. It is the first member state ever to go.
+W|The most ambitious experiment in pooling sovereignty. It is one of India's largest trading partners, and its strains show the limits of integration.
+
+#constitution-of-india|Writing India's Constitution|1950|PO|New Delhi|28.61,77.21|📜|Two years, eleven months and eighteen days.
+N|299|members of the Constituent Assembly|After Partition. They first met on 9 December 1946 and sat for 165 days over nearly three years, debating in public, clause by clause.
+P|⚖️ B. R. Ambedkar:chaired the drafting committee;📚 B. N. Rau:constitutional adviser, wrote the first draft;🪑 Rajendra Prasad:president of the Assembly|The drafters::Fifteen members were women, among them Hansa Mehta and Dakshayani Velayudhan.
+C|Parliamentary system from Britain>Fundamental rights from the USA>Directive principles from Ireland>Strong centre from Canada|Borrowed and adapted::Ambedkar said no one holds a patent on good ideas in constitution making.
+B|🖋️ 🎨 📖|Written by hand|Calligrapher Prem Behari Narain Raizada writes out every page. Nandalal Bose and artists from Santiniketan decorate it.
+A|📜 26 November 1949·adopted|🇮🇳 26 January 1950·comes into force|The date was chosen to honour 26 January 1930, when the Congress first declared complete independence as its goal.
+W|The world's longest written constitution gave every adult a vote on day one, in a poor, largely illiterate country, which many outside observers thought reckless.
+
+#first-election|India's first general election|1951|PO|Kalpa, Himachal Pradesh|31.54,78.26|🗳️|The largest experiment in democracy the world had seen.
+N|17.3|crore voters|Every adult over 21, of whom about 85 per cent could not read. No country had ever attempted this.
+B|🧮 🪑 🐘|Sukumar Sen's problem|The first Chief Election Commissioner must register 17 crore people and reach them by road, boat, camel and elephant.
+C|Each party gets a picture symbol>Each candidate gets a separate box>Voter drops the paper in the box of choice|Voting without reading::About two million steel ballot boxes were made.
+B|👩 📝 ❌|Names, not "wife of"|Many women give only a husband's or father's name. Sen refuses to register them that way, and 28 lakh women are left off the rolls until next time.
+B|🏔️ ❄️ 🗳️|The first voter|Shyam Saran Negi, a schoolteacher in Kalpa, votes on 25 October 1951, months early, before snow closes the passes. He voted in every election until he died in 2022.
+R|Congress:364;All others:125|Lok Sabha seats, of 489::Polling ran from October 1951 to February 1952.
+W|It proved that universal franchise could work in a poor country, and built the Election Commission's reputation for independence.
+
+#linguistic-states|How India's map was redrawn by language|1956|PO|Andhra|16.5,80.6,16|🗺️|One man's fast changes the map of a nation.
+B|🗺️ 😟|Nehru's fear|Fresh from Partition, the leadership worries that states based on language will pull India apart. The old provinces follow British convenience, not culture.
+B|🍽️ 🕯️ 🔥|Fifty-eight days|Potti Sriramulu fasts in Madras for a Telugu-speaking state. He dies on 15 December 1952. Riots follow, and within days Nehru concedes.
+C|Andhra State created, 1953>Commission set up under Fazl Ali>States Reorganisation Act, 1956|The floodgates::Every language group now asks the same question.
+N|14|states and 6 union territories|From 1 November 1956, replacing a tangle of categories called Part A, B, C and D states.
+C|1960: Maharashtra and Gujarat>1966: Punjab and Haryana>2000: three new states>2014: Telangana|Still moving::Today India has 28 states and 8 union territories.
+W|Language states were expected to weaken India. By giving each region a stake in the Union, they are widely judged to have strengthened it.
+
+#kesavananda-bharati|The case that saved the Constitution|1973|PO|New Delhi|28.62,77.24|⚖️|Thirteen judges, sixty-eight days, a verdict by one vote.
+B|🛕 📄|A monk goes to court|Swami Kesavananda Bharati, head of a monastery in Kerala, challenges a land reform law that takes over his mutt's property.
+V|🏛️ Parliament·we can amend anything|⚖️ Supreme Court·is there no limit at all?|Behind the land case lies a larger fight. After earlier defeats in court, Parliament had amended the Constitution to give itself unlimited amending power.
+N|13|judges on the bench|The largest in the court's history. Arguments run from October 1972 to March 1973, led for the petitioner by Nani Palkhivala.
+R|For a limit:7;Against:6|24 April 1973::Parliament may amend any part of the Constitution but cannot destroy its basic structure.
+C|Supremacy of the Constitution>Democracy and free elections>Secularism and federalism>Judicial review|What counts as basic::The court has added to the list case by case.
+W|The basic structure doctrine is the strongest check on a parliamentary majority in India. It was used within two years to strike down Emergency-era amendments.
+
+#emergency-1975|The Emergency|1975|PO|New Delhi|28.61,77.2|🔒|For 21 months the world's largest democracy stopped being one.
+C|Court voids Indira Gandhi's election, 12 June>Opposition demands she resign>Jayaprakash Narayan calls a mass rally>Emergency declared that night|June 1975::The Allahabad High Court had found her guilty of electoral malpractice.
+B|🌙 🖋️ 🔌|Midnight, 25 June|The President signs the proclamation citing internal disturbance. Power to Delhi's newspaper offices is cut. Opposition leaders are arrested before dawn.
+N|100000|people detained without trial|Under preventive detention laws. Newspapers are censored, and one prints a blank editorial in protest.
+B|⚖️ 🙅 🧑‍⚖️|One judge dissents|The Supreme Court rules 4 to 1 that even the right to life cannot be enforced during the Emergency. Justice H. R. Khanna dissents and is passed over for Chief Justice.
+B|✂️ 🏚️|Excesses|A forced sterilisation drive covers over 60 lakh people in a year, and slums in Delhi are bulldozed.
+C|Elections called, January 1977>Opposition unites as Janata>Indira Gandhi loses her own seat>44th Amendment tightens the rules|The voters answer::An Emergency now needs armed rebellion, not internal disturbance, and written Cabinet advice.
+W|It is the reference point for every Indian debate on civil liberties, press freedom and the independence of judges.
+
+#panchayati-raj|Power to the village|1993|PO|Nagaur, Rajasthan|27.2,73.73|🏘️|The amendment that created three million elected representatives.
+B|🌳 🪑 🗣️|An old idea|Gandhi wanted every village to be a small republic. The Constitution of 1950 only advised states to organise panchayats.
+B|🎤 🏜️|Nagaur, 1959|Nehru inaugurates the first three-tier panchayat system in Rajasthan on 2 October. But states often skip elections for years and starve the councils of funds.
+C|Village: gram panchayat>Block: panchayat samiti>District: zila parishad|Three tiers::The 73rd Amendment, in force from 24 April 1993, makes them compulsory with elections every five years.
+N|33|per cent of seats reserved for women|At minimum. Many states have raised it to half. Seats are also reserved for Scheduled Castes and Tribes in proportion to population.
+R|Elected representatives:31 lakh;Of whom women:14 lakh|The scale::Approximate. No other country has as many elected women in local government.
+B|💰 📋 🤷|The three Fs|Critics say councils still lack funds, functions and functionaries, and that some women members are proxies for male relatives.
+W|It made local self-government a constitutional right and brought women and marginalised groups into office in numbers no other reform has matched.
+
+#rti-act|The right to ask|2005|PO|Devdungri, Rajasthan|25.9,74.2|🔦|A village demand to see the muster roll becomes a national law.
+B|🧱 📒 ❓|Where did the wages go?|In the 1990s labourers in central Rajasthan find they are paid less than the records claim. A group called MKSS asks to see the official papers.
+B|📣 🏕️ 📜|Jan sunwai|At public hearings the records are read aloud. Villagers hear of wells that were never dug and dead men listed as paid. Their slogan: our money, our accounts.
+P|📣 Aruna Roy:left the IAS to organise;🧾 Nikhil Dey:campaigner;🎭 Shankar Singh:took the message through street theatre|The campaigners::Rajasthan passes a state law in 2000, and others follow.
+N|10|rupees to file a request|The national Act takes effect on 12 October 2005. Any citizen may ask any public authority, which must reply within 30 days.
+C|Citizen files a request>Officer must answer or give a legal reason>Appeal to a senior officer>Then to the Information Commission|How it works::Officers can be fined for unjustified delay.
+W|Around sixty lakh requests are filed a year. It shifted the default from official secrecy to disclosure, though vacancies and backlogs now blunt it.

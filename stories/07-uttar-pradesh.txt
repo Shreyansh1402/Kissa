@@ -1,0 +1,136 @@
+// State by state: Uttar Pradesh
+
+#kumbh-mela|The city that appears every twelve years|2025:Every 12 years|SS|Prayagraj, Uttar Pradesh|25.43,81.88|🪔|A tent city for millions rises on a riverbed, and vanishes weeks later.
+B|🏺 🌊 ✨|Four drops of nectar|The legend says gods and demons churned the ocean for the nectar of immortality. As they fought over the pot, the kumbh, drops fell at four places: Prayagraj, Haridwar, Ujjain and Nashik.
+M|25.43,81.88,Prayagraj;29.95,78.16,Haridwar;23.18,75.78,Ujjain;20.0,73.79,Nashik|Four cities, one cycle::The fair moves between them, returning to each about every twelve years, timed by the positions of Jupiter, the Sun and the Moon.
+B|🌊 🤝 🌊|The Sangam|At Prayagraj the brown Ganga meets the green Yamuna, and by belief the unseen Saraswati joins them. Bathing where the waters meet is the heart of the fair.
+C|Monsoon floods the riverbed>Water falls back by November>Roads, pipes and pontoon bridges are laid>Fair opens in January>Everything is removed before the next flood|A pop-up city::Planners lay hundreds of km of temporary road and water pipe on bare sand in a few weeks.
+B|🧘 🔱 🥁|The royal bath|On the holiest mornings the monastic orders, the akharas, go first. Ash-smeared Naga sadhus run into the cold river before dawn.
+N|12|crore visitors in 2013, by official count|The 2025 fair was reported as several times larger. Either way it is the largest peaceful gathering of people on Earth.
+F|📜 A traveller's account: The Chinese monk Xuanzang described a great gathering at Prayag under King Harsha in the 7th century, where the king gave away his wealth.;;🏕️ Kalpvasis: Thousands of pilgrims stay the whole month in tents, bathing before sunrise each day and eating once.;;🏅 World recognition: UNESCO placed the Kumbh on its list of the intangible cultural heritage of humanity in 2017.;;🔎 Lost and found: Camps run since 1946 reunite thousands of people separated from their families in the crowd.
+W|The Kumbh joins faith, astronomy and logistics on a scale found nowhere else, and urban planners study it as a lesson in building a temporary megacity.
+
+#bara-imambara|A palace built to feed the hungry|1784|SS|Lucknow, Uttar Pradesh|26.87,80.91|🕌|A famine relief project becomes one of the world's great halls.
+C|Famine strikes Awadh, 1784>Even nobles go hungry>Nawab wants to give work, not alms>He orders a vast building|Work for bread::Nawab Asaf-ud-Daula commissioned the Imambara so that people could earn a living with dignity.
+B|🌙 🧱 🤫|Built by day, worked by night|The story goes that labourers built during the day. At night, nobles too proud to be seen working came quietly so they could draw wages.
+N|50|metres: length of the main hall|About 16 metres wide and 15 high, with no beams, no girders and no pillars. The arched roof holds itself up by the way its bricks interlock.
+B|🌀 🚪 😵|The Bhool Bhulaiya|To lighten the thick walls carrying that roof, the builders left them hollow. The result is a maze of nearly a thousand passages and 489 identical doorways.
+Q|He whom even God does not give to, Asaf-ud-Daula does.|A saying in old Lucknow|The nawab's generosity became a proverb.
+F|🏆 A competition: The design was chosen in a contest won by the architect Kifayatullah, who is buried in the same complex as his patron.;;🚪 Rumi Darwaza: The sixty-foot gateway beside it, also part of the relief work, is now the symbol of Lucknow.;;💧 The stepwell: A five-storey baoli in the complex is linked to the river Gomti. Guards could see visitors reflected in its water.;;🥘 A kitchen legend: Cooking for the workers in sealed pots over slow fires is said to have given Lucknow its dum style of cooking.
+W|It is an early example of public works as famine relief, the same idea behind modern employment guarantee schemes, and the high point of Awadh's architecture.
+
+#kakori|The Kakori train action|1925|SS|Kakori, Uttar Pradesh|26.87,80.78|🚂|Ten young men stop a train to fund a revolution.
+C|Non-Cooperation called off, 1922>Young activists feel abandoned>They form a secret party>A revolution needs money for arms|Why a train::The Hindustan Republican Association decided to take only government money, never private property.
+B|🚂 ⛓️ 💰|9 August 1925|As the evening train from Shahjahanpur nears Kakori, 16 km from Lucknow, someone pulls the chain. The men take the guard's iron chest of railway cash and break it open with a hammer.
+P|✒️ Ram Prasad Bismil:poet and planner;🤝 Ashfaqulla Khan:his closest friend;🎓 Rajendra Lahiri:student from Banaras;💪 Roshan Singh:farmer from Shahjahanpur|Four who were hanged::A Hindu priest's son and a devout Muslim who shared one cause became a symbol of unity.
+N|4600|rupees taken, roughly|A small sum. The British response was enormous: over forty arrests and an eighteen-month trial.
+B|⚖️ 🕯️ 📿|December 1927|The four are hanged in four different jails within three days. Bismil goes to the gallows at Gorakhpur, Ashfaqulla at Faizabad.
+F|🎶 A song for the cause: Bismil made the Urdu poem Sarfaroshi ki tamanna famous by singing it in court and in jail.;;🏃 One got away: Chandra Shekhar Azad took part and was never caught. He rebuilt the group with Bhagat Singh.;;🕌 Two friends: Ashfaqulla and Bismil ate from the same plate. Offered a deal to turn witness, Ashfaqulla refused.;;🏷️ A changed name: It was long called a robbery or conspiracy. Uttar Pradesh now officially calls it the Kakori Train Action.
+W|Kakori turned a small secret group into household names and passed the revolutionary torch to the generation of Bhagat Singh.
+
+#azad-last-stand|Azad keeps his promise|1931|SS|Prayagraj, Uttar Pradesh|25.45,81.85|🔫|He swore he would never be taken alive. In a city park he kept his word.
+B|👦 ⚖️ 🗣️|A boy in court|Arrested at fifteen in Banaras during Non-Cooperation, he tells the magistrate his name is Azad, free, his father's name is Independence and his home is jail. He is given fifteen lashes.
+C|Kakori, 1925>Friends hanged, 1927>Rebuilds the party with Bhagat Singh, 1928>Most wanted man in north India|The commander::For years he moved in disguise, at one point living as a holy man near Jhansi.
+B|🌳 🚔 ⏰|27 February 1931|He is meeting a comrade in Alfred Park in Allahabad when police surround it, probably after a tip-off.
+B|🔫 🌲 🛡️|Behind a tree|Wounded, he holds off the police long enough for his companion to escape. When one bullet remains, he turns the pistol on himself. He is 24.
+F|🎯 A crack shot: He trained fellow revolutionaries in the forests near Jhansi, where a village was later named Azadpura.;;🧔 The moustache: The one widely known photograph of him, twirling his moustache, was taken in Jhansi.;;🏛️ The pistol: His Colt is displayed in the Allahabad Museum, close to the park.;;🌳 The park: Alfred Park is now Chandra Shekhar Azad Park, and a statue stands where he fell.
+W|Azad stands for the uncompromising strand of the freedom struggle. His death at 24, weeks before Bhagat Singh's execution, ended its armed phase in north India.
+
+#sarnath-lion-capital|The lions on every rupee|-250:c. 250 BCE|SS|Sarnath, Uttar Pradesh|25.38,83.02|🦁|India's national emblem was dug out of the ground near Varanasi in 1905.
+B|🦌 ☸️ 🧘|Why Sarnath|This is the deer park where the Buddha gave his first sermon. Two centuries later the emperor Ashoka marks the spot with a tall stone pillar.
+B|🦁 🦁 🦁|Four lions, back to back|Carved from one block of sandstone from Chunar and polished like glass, they face the four directions, roaring the message outward.
+P|🐘 Elephant:east;🐂 Bull:west;🐎 Horse:south;🦁 Lion:north|Around the drum::Four animals walk clockwise between four wheels, above a bell-shaped lotus.
+B|⛏️ 🧱 😮|Found in 1905|An engineer named Oertel excavates the site and finds the capital broken from its shaft but almost unharmed. The mirror polish still shines after 2,200 years.
+A|🦁 The original·four lions, a wheel above them|🇮🇳 The emblem·three visible, motto below|Adopted on 26 January 1950::The words Satyameva Jayate, truth alone triumphs, come from the Mundaka Upanishad.
+F|☸️ The wheel on the flag: The 24-spoke chakra at the centre of the national flag is taken from the same capital.;;🎨 The artist: Dinanath Bhargava, a young student at Santiniketan, drew the emblem for the Constitution after studying lions at the Calcutta zoo.;;🏛️ Where it is: The original stands in the Sarnath Museum, India's oldest site museum.;;✨ The polish: Nobody is certain how Mauryan craftsmen achieved the mirror finish, which is found on all Ashokan pillars.
+W|A Buddhist monument of a Mauryan emperor became the seal of a secular republic. It appears on every coin, banknote and passport.
+
+#varanasi|The oldest living city|-800:c. 800 BCE|SS|Varanasi, Uttar Pradesh|25.31,83.01|🪔|People have lived, prayed and died on this riverbank for about three thousand years.
+B|🌊 🧭 🌙|Where the Ganga turns north|For a few kilometres the river bends back toward its Himalayan source. The city sits on the outer curve of that bend, facing the sunrise.
+N|84|ghats along the river|Stone steps run for nearly seven km. Each has its own story: one for a king's sacrifice, one for a saint, one for washermen.
+B|🔥 ♾️ 🕉️|Manikarnika|At the main cremation ghat the fires are said never to have gone out. To die in Kashi is believed to free a person from the cycle of rebirth.
+Q|Benares is older than history, older than tradition, older even than legend.|Mark Twain, 1897|An American visitor's verdict.
+B|🛕 👑 🥇|Rebuilt by a queen|The Kashi Vishwanath temple was rebuilt in 1780 by Ahilyabai Holkar of Indore. Maharaja Ranjit Singh of Punjab later gave the gold for its spire.
+F|🏷️ Three names: Kashi means the luminous one. Varanasi comes from two streams, the Varuna and the Assi. Banaras is how the name was spoken.;;🧵 Silk: Banarasi brocade saris, woven with gold and silver thread, can take weeks or months each.;;🎓 A university: Madan Mohan Malaviya founded Banaras Hindu University in 1916 with donations collected across India.;;🎶 Music: Ravi Shankar, Bismillah Khan and Girija Devi all belong to the city.
+W|Varanasi is a living archive of Indian religion, music, weaving and learning, and the place where the country's ideas about life and death are most visible.
+
+#bismillah-khan|The shehnai at the Red Fort|1947|SS|Varanasi, Uttar Pradesh|25.31,83.01|🎶|A wedding instrument is carried onto the world's concert stages by one man from Banaras.
+B|👦 🛕 🎶|A boy at the temple|Born in Bihar in 1916, he comes to Banaras as a child to learn from his uncle, the shehnai player at the Vishwanath temple. He practises for hours by the Ganga.
+A|🎺 Before·played at weddings and temple gates|🎼 After·a solo classical instrument|The shehnai was thought too limited for serious music. A 1937 concert in Calcutta changed minds.
+B|🏰 🇮🇳 🌅|15 August 1947|Nehru asks him to play at the Red Fort as the new flag goes up. He plays raga Kafi. He plays there again on the first Republic Day.
+B|🕌 🛕 🙏|One faith in music|A devout Muslim who prayed five times a day, he played at Hindu temples all his life and revered Saraswati, the goddess of learning.
+Q|Can you bring my Ganga here?|His reply, as often told, to an offer to settle in America|He never left Banaras.
+F|🏅 Bharat Ratna: He received India's highest civilian honour in 2001, the third classical musician to do so.;;🏠 A simple life: He lived in the same small house in the old city, supported a huge family, and travelled by cycle rickshaw.;;🎬 On screen: He played the shehnai for the film Goonj Uthi Shehnai, and Satyajit Ray cast him in Jalsaghar.;;🕯️ Farewell: He died in 2006 aged 90. A shehnai was buried with him.
+W|He stands for the shared culture of the Ganga plain, where a Muslim musician could be the voice of a Hindu holy city and of the nation's independence.
+
+#kabir-maghar|Why Kabir chose to die in Maghar|1518|SS|Maghar, Uttar Pradesh|26.76,83.13|🧶|A weaver-poet spends his last days proving a point.
+B|🧶 👶 🏠|A weaver's son|Kabir grows up in 15th-century Banaras in a family of Muslim weavers. He never learns to write. His couplets, the dohas, are spoken at the loom and remembered by listeners.
+V|🛕 Ritual·pilgrimage, idols, caste|🧵 Kabir·look within|He mocks priest and mullah alike. If God is in a stone, he says, he would rather worship the grindstone that feeds people.
+C|Belief: die in Kashi, reach heaven>Belief: die in Maghar, be reborn a donkey>Old Kabir leaves Kashi>He goes to Maghar to die|The last lesson::If salvation depends on a postcode, he asked, what is the worth of a lifetime's devotion?
+B|🌸 ⚰️ 🤝|Flowers under the sheet|The legend says his Hindu and Muslim followers quarrelled over cremating or burying him. When they lifted the shroud they found only flowers, and divided them.
+B|🕌 🛕|Side by side|At Maghar a Muslim tomb and a Hindu memorial to Kabir stand a few steps apart.
+F|📖 In the Sikh scripture: More than 500 of his verses are included in the Guru Granth Sahib.;;🗣️ His language: He mixed Hindi dialects into a rough everyday speech so that anyone could follow him.;;🪷 A legend of his teacher: Kabir is said to have lain on the ghat steps in the dark so that the saint Ramananda would stumble on him and utter a blessing.;;🧵 Still a weaver: He kept working at his loom all his life and often used thread and cloth as images in his verse.
+W|Kabir is the sharpest voice of the Bhakti movement: faith without ritual, caste or labels. His couplets are still quoted in everyday speech.
+
+#kannauj-attar|The town that bottles the smell of rain|1000:For a thousand years|SS|Kannauj, Uttar Pradesh|27.05,79.92|🌹|In Kannauj, perfume is still made in copper pots over wood fires.
+B|🏺 🔥 🎋|Deg and bhapka|Petals and water go into a sealed copper pot, the deg. Steam passes through a bamboo pipe into a second pot, the bhapka, cooling in a water trough. No alcohol is used.
+C|Flowers picked before sunrise>Reach the distillery within hours>Steam carries their scent>Sandalwood oil captures it|How attar is made::The perfumer judges the fire by eye and the pot's temperature by touch.
+B|🌧️ 🏜️ 🧱|Mitti attar|Their most famous scent is the smell of the first rain on dry earth. They bake clay from parched ground and distil it like a flower.
+P|🌹 Gulab:rose;🌼 Bela:jasmine;🌾 Khus:vetiver root, cooling;🧱 Mitti:baked earth|The classics::A few drops on the wrist can last a full day.
+B|👑 📜|An old capital|Kannauj was the seat of King Harsha in the 7th century. Its perfumers later supplied the Mughal court.
+F|🏷️ Protected name: Kannauj perfume received a Geographical Indication tag in 2014.;;🇫🇷 A nickname: It is often called the Grasse of the East, after the French perfume town.;;🧴 Shamama: A winter attar blended from dozens of herbs and spices, made to a recipe each family guards.;;📉 Under pressure: Costly sandalwood and cheap synthetic perfumes have thinned the number of traditional distillers.
+W|It is a living craft industry, a thousand years old, that shows how knowledge is carried in families and places rather than in textbooks.
+
+#up-crafts|One district, one craft|2018|SS|Moradabad, Uttar Pradesh|27.6,79.5,9|🏺|Brass, bangles, locks and carpets: each town in UP is known for one thing.
+M|28.84,78.77,Moradabad;27.15,78.4,Firozabad;27.88,78.08,Aligarh;25.4,82.57,Bhadohi|Four towns, four trades::Each grew around a single skill passed down for generations.
+B|🏺 🔨 ✨|Moradabad: brass|Founded in the 1600s, the city is called Pital Nagri, brass city. Its engraved brassware is sold around the world.
+B|💍 🔥 🌈|Firozabad: glass|Most of India's glass bangles are made here, in furnaces that never cool. It is nicknamed Suhag Nagri, the city of married women's bangles.
+B|🔐 🗝️ 🏭|Aligarh: locks|A lock workshop set up for the postal department in the 19th century grew into thousands of units. Tala Nagri still makes a large share of India's locks.
+B|🧶 🐑 🖼️|Bhadohi: carpets|Tradition says Persian weavers stranded on the Grand Trunk Road in Akbar's time taught the craft. It is now the largest hand-knotted carpet belt in South Asia.
+F|📋 The scheme: Uttar Pradesh launched One District One Product in 2018 to give each of its 75 districts a signature product with loans and marketing help.;;🏏 Meerut: The city makes cricket bats and sports goods used in international matches.;;🍶 Khurja: Its glazed blue pottery traces back to potters who came with Timur's army, by local tradition.;;🧵 Lucknow: Chikankari, fine white embroidery on muslin, employs lakhs of women working from home.
+W|These clusters employ millions and show how skill concentrates in places. The national one-district-one-product idea was modelled on this scheme.
+
+#dhyan-chand|The wizard of hockey|1936|SS|Jhansi, Uttar Pradesh|25.45,78.57|🏑|He practised by moonlight, and defenders said the ball was glued to his stick.
+B|🌙 🏑 🪖|Why Chand|Born in Allahabad in 1905, Dhyan Singh joins the army at sixteen. He practises after duty, when the moon is up, and his friends start calling him Chand, moon.
+R|Amsterdam, 1928:14;Los Angeles, 1932:12;Berlin, 1936:13|His Olympic goals::Three Games, three gold medals. India did not lose a single match.
+B|🧲 🔍 😄|Is there a magnet?|In the Netherlands, officials are said to have broken open his stick to check for one. He once pointed out that a goalpost was the wrong width, and he was right.
+V|🇮🇳 India·8|🇩🇪 Germany·1|Berlin, 15 August 1936::In the final, with Hitler watching, he plays the second half barefoot for better grip and scores three.
+B|🙅 🎖️|An offer declined|The story goes that Hitler offered him a senior rank in the German army. He is said to have replied that India was not for sale.
+F|📅 His birthday: 29 August is celebrated as National Sports Day.;;🏅 The award: India's highest sporting honour was renamed the Major Dhyan Chand Khel Ratna in 2021.;;🏠 Jhansi: He lived and died in Jhansi, where a hilltop statue of him overlooks the city.;;🏑 In the family: His brother Roop Singh and his son Ashok Kumar both won Olympic or World Cup medals for India.
+W|He made hockey India's game and gave a colonised country a field on which it was plainly the best in the world.
+
+#chambal-gharials|The river the bandits kept clean|1979|SS|Chambal, Uttar Pradesh|26.75,78.7,5|🐊|Fear of dacoits and a curse saved one of India's last wild rivers.
+B|🏜️ 🕳️ 🐎|The ravines|The Chambal cuts a maze of mud gullies called beehad through Agra, Etawah and beyond. For centuries it was outlaw country, home to dacoits.
+C|Legends call the river cursed>Bandits keep outsiders away>No big cities or factories on its banks>The water stays clean|An accident of history::What people avoided, wildlife kept.
+B|🐊 🐟 🏺|The gharial|A fish-eating crocodile with a snout as thin as a broom handle. Males grow a pot-shaped bulb on the tip, called a ghara, which gives the animal its name.
+N|200|adult gharials left in the wild, in the 1970s|It was close to extinction. India began collecting eggs, hatching them safely and releasing the young.
+B|🐬 🐢 🐦|Who else lives here|The Ganges river dolphin, which is nearly blind and finds fish by sound, the red-crowned roofed turtle and the Indian skimmer.
+F|🗺️ Three states: The National Chambal Sanctuary, set up in 1979, runs about 425 km through Uttar Pradesh, Madhya Pradesh and Rajasthan.;;🥚 Kukrail: A breeding centre in Lucknow has raised thousands of gharial hatchlings since 1978.;;📈 Recovery: The Chambal now holds well over a thousand gharials, most of the world's wild population.;;⚠️ New threats: Illegal sand mining destroys the sandbanks where gharials lay their eggs.
+W|It shows that rivers recover when left alone, and that conservation sometimes succeeds for reasons nobody planned.
+
+#lathmar-holi|The Holi where women hold the sticks|1500:Every spring|SS|Barsana, Uttar Pradesh|27.65,77.38|🎨|In two villages near Mathura, Holi begins a week early with a mock battle.
+B|💙 🧡 😏|Krishna's prank|The legend says the young Krishna came from Nandgaon to Radha's village, Barsana, to tease her and her friends with colour. The women chased him out with sticks.
+M|~27.71,77.38,Nandgaon;27.65,77.38,Barsana|Seven kilometres apart::Each year the men of Nandgaon walk to Barsana to re-enact it.
+B|🪵 🛡️ 😂|Lathmar|The women of Barsana bring long bamboo lathis and swing with real enthusiasm. The men crouch under leather shields and sing teasing songs. A man who is caught is dressed in women's clothes and made to dance.
+B|🔁 🎶|The return match|Next day the men of Barsana visit Nandgaon and receive the same welcome.
+C|Basant Panchami: colour first offered in temples>Laddu Holi: sweets are thrown>Lathmar Holi>Phoolon ki Holi: petals in Vrindavan>Holi itself|Forty days in Braj::The season here is far longer than the two days marked elsewhere.
+F|🌸 Flowers, not powder: At the Banke Bihari temple in Vrindavan priests shower the crowd with petals for about twenty minutes.;;👵 Widows' Holi: Since 2013 widows in Vrindavan, once expected to shun colour, have played Holi in public.;;🔥 Holika: The night before Holi, bonfires recall the burning of the demoness Holika and the rescue of the boy Prahlad.;;🗺️ Braj: The region around Mathura and Vrindavan, tied to Krishna's childhood, straddles Uttar Pradesh, Rajasthan and Haryana.
+W|Festivals like this carry memory, music and a licensed reversal of everyday roles, which is why they are studied as closely as monuments.
+
+#tunday-kababi|The kebab made for a toothless nawab|1905|SS|Lucknow, Uttar Pradesh|26.85,80.92|🍢|A one-armed cook, a secret spice mix and a city's obsession.
+B|👑 😬 🍢|A royal problem|The tale goes that an ageing nawab of Awadh lost his teeth but not his appetite, and offered a prize for a kebab that needed no chewing.
+B|🥩 🧂 🍍|The galouti|Meat is minced to a paste, tenderised with raw papaya, and mixed with a blend said to contain 160 spices. Galouti means melt-in-the-mouth.
+B|🤚 🪁 🔥|Why Tunday|Haji Murad Ali lost the use of an arm after a fall while flying a kite. Tunday is the Lucknow word for a one-handed man. He opened his shop in the Chowk in 1905.
+C|Meat and rice sealed in a pot>Dough seals the lid>Slow charcoal heat for hours>Opened at the table|Dum pukht::Awadh's other gift: food cooked in its own steam so that no aroma escapes.
+B|🤫 👩‍🍳|A guarded recipe|The spice mix is said to be prepared by the women of the family at home, and has never been written down.
+F|🏅 A food city: In 2025 UNESCO named Lucknow a Creative City of Gastronomy.;;🍚 Lucknow or Hyderabad: Awadhi biryani is cooked gently with rice and meat layered after partial cooking, milder than the Hyderabadi style.;;🫓 Sheermal: A saffron-tinted, slightly sweet flatbread baked in a tandoor is the classic partner for kebabs.;;🙏 Tehzeeb: Lucknow's famous courtesy extends to the table, with its custom of pehle aap, after you.
+W|Awadhi cooking is a record of court patronage, trade in spices and family craft, and one of the things that makes a city's identity.
+
+#up-in-numbers|If Uttar Pradesh were a country|2011|SS|Lucknow, Uttar Pradesh|27,80.8,9|🔢|One Indian state has more people than Brazil.
+N|20|crore people at the 2011 census|About one in every six Indians. Counted as a country it would rank among the six most populous on Earth.
+R|Lok Sabha seats from UP:80;From all of India:543|Weight in Parliament::Nearly fifteen per cent of the lower house. No other state comes close.
+B|🏛️ 🗳️ 9️⃣|Home of prime ministers|Nine of India's prime ministers have represented constituencies in the state, from Nehru in Phulpur to Modi in Varanasi.
+M|@13;30.3,78,Uttarakhand;28.6,77.2,Delhi;25.6,85.1,Bihar;23.3,77.4,Madhya Pradesh;27.7,85.3,Nepal|Many neighbours::It touches eight states, Delhi, and the country of Nepal.
+C|Ganga and Yamuna cross the state>Deep, flat, fertile soil>Sugarcane, wheat, potatoes, milk>Dense farming villages|Why so many people::The plain between the two rivers, the doab, is among the most productive farmland anywhere.
+F|🏷️ The name: The British called it the United Provinces. It became Uttar Pradesh, northern province, on 24 January 1950, keeping the initials UP.;;⛰️ A state carved out: The hill districts became the separate state of Uttarakhand in November 2000.;;🗺️ Districts: It has 75 districts, the most of any state.;;🦢 State symbols: The sarus crane, the tallest flying bird in the world, is the state bird.
+W|Its size makes it decisive in national elections, and its progress on health, schooling and jobs moves India's averages more than any other state's.

@@ -1,0 +1,202 @@
+// World history
+
+#mongol-empire|Genghis Khan unites the steppe|1206|WO|Mongolia|47.2,102.8,40|🐎|A boy abandoned on the grassland builds the largest land empire in history.
+B|🐎 🏹 ⛺|From Temujin to Genghis|His father is poisoned and the clan abandons the family. He survives on roots and fish, gathers followers by loyalty rather than birth, and in 1206 a great assembly names him Genghis Khan.
+C|Promote on merit, not family>Army in units of 10, 100, 1,000>Every rider has spare horses>Feigned retreats and speed|How it worked::A Mongol army could cover 100 km in a day, more than double its rivals. Generals were chosen for skill, including former enemies.
+M|~47.2,102.8,Karakorum;39.65,66.96,Samarkand;33.31,44.37,Baghdad;50.45,30.52,Kyiv|Across a continent::Within fifty years Mongol armies sack Samarkand, ride into Europe and destroy Baghdad, the seat of the Caliphate, in 1258.
+N|24|million sq km at its peak|About a sixth of the world's land. No empire before or since has held so much connected territory.
+B|📜 🐫 🛡️|The Mongol peace|A relay post system, the yam, carries messages across Asia. Merchants like Marco Polo travel safely from Venice to China with a metal passport.
+B|🦠 🐀 🚢|An unwanted traveller|The same safe roads may have carried the plague westward. The Black Death reached Europe in 1347.
+W|The Mongols joined East and West into one trading world, spreading gunpowder, paper and printing westward, and reshaped Russia, China, Persia and India's north-west.
+
+#magna-carta|Magna Carta|1215|WO|Runnymede, England|51.44,-0.57|📜|A cornered king puts his seal to the idea that the law binds him too.
+V|👑 King John·lost wars, raised taxes|🛡️ The barons·rebelled and took London|John has lost Normandy, quarrelled with the Pope and squeezed his nobles for money. In 1215 they renounce their loyalty.
+B|📜 🪶 🌳|15 June 1215|In a meadow by the Thames the king accepts 63 clauses. Most are about feudal dues, fish weirs and forests.
+Q|No free man shall be seized or imprisoned except by the lawful judgment of his equals or by the law of the land.|Magna Carta, clause 39|Two ideas outlive the rest::No punishment without lawful process, and no new tax without the kingdom's common counsel.
+B|🔥 ⛪|Dead in ten weeks|The Pope annuls it and civil war resumes. It survives because later kings reissue it to win support, in 1216, 1217 and 1225.
+C|Magna Carta, 1215>Parliament controls taxes>Bill of Rights, 1689>American Constitution|A long shadow::Lawyers centuries later read far more into it than the barons intended. That reading is what made it powerful.
+W|It is the root of two ideas India's Constitution also carries: rule of law, and personal liberty that the state can take away only by procedure established by law.
+
+#black-death|The Black Death|1347|WO|Messina, Sicily|38.19,15.55|🐀|Twelve ships dock in Sicily. Within five years a third of Europe is dead.
+M|~45.03,35.38,Caffa;41.01,28.98,Constantinople;38.19,15.55,Messina;43.3,5.37,Marseille|By ship::In October 1347 Genoese galleys from the Black Sea reach Messina with dying sailors aboard. The disease then follows every trade route.
+B|🐀 🦠 🚢|Fleas, rats, lungs|The bacterium Yersinia pestis spreads through flea bites and, in its deadliest form, through the air. Victims develop black swellings and usually die within days.
+N|25|million dead in Europe, by estimate|Somewhere between a third and a half of the population in five years. Whole villages vanish from the map.
+C|Half the workers gone>Survivors demand higher wages>Lords cannot enforce serfdom>Peasants revolt|The living gain::Labour became scarce and therefore valuable. In western Europe the old bonds of serfdom never recovered.
+B|⚓ 🏝️|Forty days|Ports begin isolating arriving ships. Venice sets the period at forty days, quaranta giorni, which gives us the word quarantine.
+W|It shows how disease travels along trade routes and how a population shock can shift power from landowners to labour.
+
+#constantinople-1453|The fall of Constantinople|1453|WO|Istanbul|41.01,28.98|🏰|A thousand-year-old empire ends at a wall no army had ever broken.
+V|🌙 Mehmed II·Ottoman sultan, aged 21|✝️ Constantine XI·last Byzantine emperor|About 80,000 Ottoman troops surround a city defended by perhaps 7,000 men behind triple walls.
+B|💣 🧱 🔥|The great bombard|A Hungarian engineer named Orban casts a cannon over 8 metres long that hurls stone balls of half a tonne. The walls that stopped twenty sieges begin to crumble.
+B|⛵ 🌲 🐂|Ships over a hill|A giant chain blocks the harbour. Mehmed has some seventy ships dragged overland on greased logs and launched behind it.
+B|🕌 ⚔️|29 May 1453|After 53 days the walls are breached. The emperor dies fighting. Mehmed rides to Hagia Sophia, which becomes a mosque.
+C|Greek scholars flee to Italy>They carry ancient texts>The Renaissance speeds up|West::Learning moves to Florence and Venice.
+C|Ottomans control the eastern routes>Spices cost more>Portugal and Spain look for a sea road|South and west::Within fifty years Columbus and Vasco da Gama have sailed.
+W|Many historians mark it as the end of the Middle Ages. It pushed Europe onto the oceans, which is how European ships came to reach India.
+
+#printing-press|Gutenberg's press|1450:c. 1450|ST|Mainz, Germany|50.0,8.27|🖨️|A goldsmith borrows the idea of a wine press and makes knowledge cheap.
+A|✍️ Before·a monk copies one Bible in a year or more|🖨️ After·a press prints hundreds of pages a day|Books in Europe had been rare, costly and full of copying errors.
+B|🔠 🍷 🛢️|Three inventions in one|Metal letters cast in a hand mould and reusable for ever, oil-based ink that sticks to metal, and a screw press adapted from wine making.
+N|180|Gutenberg Bibles printed|Finished around 1455, with 42 lines to a page. About 49 survive. Gutenberg himself went bankrupt and lost the workshop to his financier.
+R|Books in Europe, 1450:30,000;Printed by 1500:20,000,000|An explosion::Estimates, counting copies. Within fifty years presses run in over 250 European towns.
+C|Luther's theses printed, 1517>Reformation spreads in weeks>Science journals, newspapers>Mass literacy|What it unlocked::Ideas could no longer be burned out of existence one manuscript at a time.
+B|🇨🇳 🇰🇷 📜|Not the first movable type|China's Bi Sheng used ceramic type around 1040 and Korea printed with metal type by 1377. Gutenberg's alphabet of 26 letters made the method pay.
+W|Cheap print made the Reformation, the scientific revolution and modern newspapers possible. In India, presses at Serampore and Bombay later carried reform and nationalism.
+
+#columbus-1492|Columbus crosses the Atlantic|1492|WO|The Bahamas|24.05,-74.5,60|🌎|He was looking for India. He found a continent he never knew was there.
+C|Ottomans hold the land routes>Portugal is sailing round Africa>Spain backs a rival plan: sail west|Why west::Columbus badly underestimated the size of the Earth. Scholars who doubted him were right about the distance.
+M|~37.23,-6.89,Palos;28.1,-17.1,Canary Islands;24.05,-74.5,San Salvador|Thirty-six days of open sea::Three ships leave Spain on 3 August 1492 and the Canary Islands on 6 September. On 12 October a lookout sights an island in the Bahamas.
+B|🧭 🏝️ ❓|"Indians"|Sure he has reached Asia, he calls the Taino people Indians. He makes four voyages and dies in 1506 still believing it.
+H|🌽 Americas give·maize, potato, tomato, chilli, cocoa|🐎 Europe brings·horses, wheat, sugar, smallpox|The Columbian Exchange::Chilli, potato and tomato reached India through Portuguese traders only after this.
+N|90|per cent: fall in native population|In about a century, by many estimates. Smallpox and measles killed far more than swords did.
+W|It joined two halves of the planet, shifted wealth to Atlantic Europe, and began both the modern world economy and centuries of conquest and slavery.
+
+#american-revolution|The American Revolution|1776|WO|Philadelphia|39.95,-75.15,36|🗽|A quarrel about tea and taxes creates the first modern republic.
+C|Britain's war debts>New taxes on the 13 colonies>Colonists have no seats in Parliament|No taxation without representation::The colonists did not object to tax as much as to being taxed without a vote.
+B|🍵 🚢 🌊|Boston Tea Party, 1773|Colonists dump 342 chests of tea into Boston harbour. The tea belonged to the East India Company, which Parliament was trying to rescue.
+Q|We hold these truths to be self-evident, that all men are created equal.|Declaration of Independence, 4 July 1776|Thomas Jefferson's draft is adopted in Philadelphia. The same men owned slaves, a contradiction that led to civil war 85 years later.
+V|🎩 Cornwallis·British army|⭐ Washington·with the French fleet|At Yorktown in 1781 the British are trapped between Washington's army and French ships, and surrender. Cornwallis later governs India.
+B|📜 ⚖️ 🏛️|A written constitution|In 1787 the new state writes down its rules: separated powers, a federal structure, and soon a Bill of Rights.
+W|It was the first colony to break from a European empire, and its written constitution, federalism and judicial review shaped many later ones, India's included.
+
+#french-revolution|The French Revolution|1789|WO|Paris|48.85,2.35|🥖|Bread, debt and one prison turn subjects into citizens.
+C|Wars leave the crown bankrupt>Bad harvests double bread prices>The king calls the Estates-General>Commoners demand a real vote|The slide::A Paris worker was spending most of his wage on bread by spring 1789.
+B|🏰 💥 🥁|14 July 1789|A crowd looking for gunpowder storms the Bastille fortress. It holds only seven prisoners, but it stands for royal power.
+Q|Men are born and remain free and equal in rights.|Declaration of the Rights of Man, August 1789|Feudal privileges are abolished in a single night session. Liberty, equality, fraternity becomes the slogan.
+B|👑 🔪|The king's head|Louis XVI tries to flee, is caught, and goes to the guillotine on 21 January 1793. Europe's monarchs declare war.
+N|17000|executed in the Terror|Under Robespierre in 1793 and 1794, revolutionaries guillotine suspected enemies, then each other, then Robespierre himself.
+C|Terror>Weak, corrupt Directory>Army becomes the real power>Napoleon's coup, 1799|How it ends::A revolution against one-man rule produces an emperor.
+W|It gave the world the vocabulary of modern politics: citizen, rights, nation, left and right. India's Preamble carries its liberty, equality and fraternity.
+
+#napoleon|Napoleon: rise and fall|1804|WO|Paris to Moscow|50,20,50|🎖️|From Corsican outsider to emperor of Europe to prisoner on a rock.
+B|🎖️ 🧭 ⚡|A general at 24|An artillery officer from Corsica wins fame at Toulon and in Italy. In 1799 he seizes power in a coup. In 1804 he crowns himself emperor.
+B|📕 ⚖️ 🏫|The Code|His civil code of 1804 gives France one set of laws: equality before the law, careers open to talent, secure property. It is still the base of law in dozens of countries.
+V|🦅 France·master of the land|⚓ Britain·master of the sea|After Trafalgar in 1805 he cannot invade Britain, so he bans all Europe from trading with it. Enforcing that ban drags him into Spain and Russia.
+M|~48.85,2.35,Paris;52.23,21.01,Warsaw;55.75,37.62,Moscow|1812::He marches into Russia. The Russians retreat, burn Moscow and let winter do the rest.
+R|Marched into Russia:6,00,000;Came back fit to fight:1,00,000|The Grande Armee::Approximate figures. Cold, hunger and typhus killed more than battle.
+C|Defeat at Leipzig, 1813>Exile to Elba>Escapes for 100 days>Waterloo, 18 June 1815|The end::Britain ships him to St Helena in the South Atlantic, where he dies in 1821.
+W|He spread the Revolution's legal equality and nationalism across Europe at bayonet point. Fear of him also drove Britain to finish off Tipu Sultan in India.
+
+#industrial-revolution|The Industrial Revolution|1769|EC|Manchester, England|53.48,-2.24|🏭|For the first time, growth outruns population, and never stops.
+C|Coal near the surface>Colonial markets and capital>Farm changes free up workers>Stable laws and patents|Why Britain::No single cause. It had fuel, money, customers and labour in the same place at the same time.
+B|🧵 ⚙️ 💨|Cotton first|The spinning jenny of 1764 lets one worker spin many threads. James Watt's improved steam engine of 1769 then frees factories from riverbanks.
+A|🏡 Cottage·family, hand tools, own pace|🏭 Factory·clock, machine, wage|A day in a mill ran 12 to 14 hours, and children as young as six worked under the machines until the Factory Acts.
+B|🚂 🛤️ 🌫️|Railways, 1830|The Liverpool to Manchester line opens with Stephenson's Rocket. Travel that took days now takes hours.
+A|🧶 India, 1750·a leading exporter of cotton cloth|📦 India, 1850·exports raw cotton, imports cloth|The other side::Machine-made Lancashire cloth and colonial tariffs ruined millions of Indian weavers.
+W|It created the modern economy, the working class, the city and the carbon problem, and it explains why colonies were turned into suppliers of raw material.
+
+#opium-war|The Opium War|1839|WO|Guangzhou, China|23.1,113.3,30|🚬|Britain goes to war so that it can keep selling a drug.
+C|Britain craves Chinese tea>China wants only silver in return>Silver drains out of Britain>Opium fills the gap|The problem::The East India Company grew the opium in Bihar and Bengal and auctioned it in Calcutta for smuggling into China.
+M|~25.6,85.1,Patna;22.57,88.36,Calcutta;1.35,103.82,Singapore;23.1,113.3,Canton|The route::Chests travel from the Ganga plain down to Calcutta and by fast clipper ships to the China coast.
+B|🔥 📦 🌊|Lin Zexu acts|In 1839 the emperor's commissioner seizes about 20,000 chests, over a thousand tonnes, and dissolves it with lime and salt on the beach at Humen.
+V|⚓ Britain·steam gunboats|🐉 Qing China·war junks|The iron steamer Nemesis destroys junks at will. China's coastal forts fall one after another.
+B|📜 🏝️ 💰|Treaty of Nanjing, 1842|China cedes Hong Kong, opens five ports and pays 21 million silver dollars. It is the first of the unequal treaties.
+W|It began what China calls the century of humiliation, which still shapes its foreign policy. Indian farmers forced to grow poppy paid a price too.
+
+#meiji-restoration|Japan's great leap|1868|WO|Tokyo|35.68,139.69,24|🗾|In forty years a closed feudal country becomes an industrial power.
+B|🚢 💨 😮|The black ships, 1853|American warships under Commodore Perry steam into Edo Bay and demand trade. Japan, closed for 200 years, has no answer to their guns.
+C|Unequal treaties forced on Japan>Samurai blame the shogun>Civil war>Emperor restored, 1868|Revolution from above::Young samurai from Satsuma and Choshu overthrow the shogun in the name of a 15-year-old emperor, Meiji.
+A|⚔️ Before·samurai, domains, rice taxes|🏭 After·conscript army, prefectures, cash taxes|The rulers abolish their own class. Samurai lose their swords and stipends within a decade.
+B|🧳 🌍 📓|Learn from everyone|A mission of ministers tours America and Europe for nearly two years. Japan copies the German army, the British navy and French schools.
+V|🗾 Japan·new navy|🐻 Russia·old empire|In 1905 Japan sinks the Russian fleet at Tsushima. An Asian country has beaten a European great power.
+W|Its victory in 1905 thrilled nationalists across Asia, India included. It also set Japan on the imperial road that led to 1941.
+
+#scramble-for-africa|The scramble for Africa|1884|WO|Berlin|52.52,13.4,40|🗺️|Fourteen countries divide a continent. No African is in the room.
+B|🗺️ ✏️ 🎩|The Berlin Conference|From November 1884 Bismarck hosts European powers and the United States to set rules for claiming African land.
+C|Claim a coast>Show you actually occupy it>Then the interior is yours|The rule::Effective occupation set off a race to plant flags, sign treaties with chiefs and send troops.
+R|Africa under European rule, 1870:10%;By 1914:90%|Thirty years::Only Ethiopia, which defeated Italy at Adwa in 1896, and Liberia stayed independent.
+B|✂️ 🏜️ 📏|Borders by ruler|Many frontiers are straight lines of latitude and longitude. They split some peoples between states and lock rivals inside others.
+B|🧤 🌳 ⛓️|The Congo|King Leopold of Belgium runs the Congo as his private estate. Forced rubber collection kills millions before outrage ends his rule in 1908.
+W|Many of Africa's later conflicts trace to these borders, and the rivalry it fed among European powers helped bring on the First World War.
+
+#ww1-begins|How the First World War began|1914|WO|Sarajevo|43.86,18.41,30|💥|A wrong turn, two shots, and five empires at war in six weeks.
+H|🦅 Central Powers·Germany, Austria-Hungary|🤝 Entente·France, Russia, Britain|Europe had tied itself into two armed alliances. An attack on one member meant war with all.
+B|🚗 🔫 🧭|28 June 1914|A bomb misses Archduke Franz Ferdinand in Sarajevo. Later his driver takes a wrong turn and stops, right in front of 19-year-old Gavrilo Princip.
+C|Austria blames Serbia>Russia mobilises for Serbia>Germany declares war on Russia and France>Germany invades Belgium>Britain declares war|The dominoes::From 28 July to 4 August, each alliance promise pulled in the next power.
+B|🪖 🕳️ 🧨|Not over by Christmas|Machine guns and artillery force both sides into trenches from the Channel to Switzerland. Four years of slaughter follow.
+N|1300000|Indian soldiers served|From Flanders to Mesopotamia. About 74,000 never came home. Indians expected self-government in return and got the Rowlatt Act.
+W|The war destroyed four empires, redrew the Middle East, and set the stage for the Russian Revolution, Hitler and Indian mass nationalism.
+
+#russian-revolution|The Russian Revolution|1917|WO|Petrograd|59.94,30.31,30|🚩|Two revolutions in one year replace a tsar with the first communist state.
+C|War kills two million Russians>Bread runs out in the capital>Soldiers join the strikers>The Tsar abdicates|February::Three centuries of Romanov rule end in a week. A weak Provisional Government takes over and keeps fighting the war.
+B|🚂 🤫 🧔|The sealed train|Germany ships the exiled Lenin home across its territory in April, hoping he will wreck Russia's war effort. He does.
+Q|Peace, land, bread.|Bolshevik slogan, 1917|Three words answer what soldiers, peasants and workers each want most.
+B|🚩 🏛️ 🌙|October|On the night of 7 November by today's calendar, Bolshevik Red Guards take the Winter Palace with barely a fight.
+V|🔴 Reds·Bolsheviks under Lenin and Trotsky|⚪ Whites·monarchists and foreign-backed armies|Three years of civil war follow. The Reds win, and in 1922 create the Soviet Union.
+W|It made socialism a real alternative for the next seventy years and inspired anti-colonial movements. Planning in independent India borrowed from the Soviet model.
+
+#versailles|The Treaty of Versailles|1919|WO|Versailles, France|48.8,2.12,20|🖋️|A peace so harsh that its critics predicted the next war.
+B|🪞 🖋️ 😠|The Hall of Mirrors|On 28 June 1919, five years to the day after Sarajevo, Germany signs. It was not allowed to negotiate the terms.
+P|🇫🇷 Clemenceau:France wants Germany crippled;🇬🇧 Lloyd George:Britain wants trade to recover;🇺🇸 Wilson:America wants a League of Nations|The Big Three::Three aims that did not fit together.
+C|Accept all blame for the war>Pay 132 billion gold marks>Army cut to 100,000 men>Lose all colonies and 13% of land|What Germany had to swallow::Article 231, the war guilt clause, hurt most.
+Q|This is not peace. It is an armistice for twenty years.|Attributed to Marshal Foch, 1919|Twenty years and two months later, war began again.
+B|🌐 🪑 ❌|A League without America|The US Senate refuses to join the League of Nations. With no army of its own, the League fails every big test.
+W|It shows how a punitive peace can breed the next conflict, a lesson that shaped the gentler treatment of Germany and Japan after 1945.
+
+#hitler-rise|How Hitler came to power|1933|WO|Berlin|52.52,13.4,24|📉|He was not swept in by a coup. He was voted near the top, then invited in.
+C|Defeat blamed on traitors>Hyperinflation wipes out savings, 1923>Brief recovery>Great Depression: 6 million jobless|A republic under strain::The Weimar Republic lurched from crisis to crisis.
+R|Nazi vote, 1928:2.6%;1930:18.3%;July 1932:37.3%|The Depression effect::As unemployment rose, so did the Nazi vote. They never won a majority in a free election.
+B|🎩 🤝 🚪|30 January 1933|Conservative politicians persuade President Hindenburg to make Hitler chancellor. They think they can control him.
+C|Reichstag fire, February>Civil rights suspended>Enabling Act, March>Parties and unions banned by July|Legal revolution::In six months a democracy votes itself out of existence.
+B|🔪 🌙 ⚰️|Führer|In 1934 he has rivals inside his own party murdered. When Hindenburg dies he merges the offices of president and chancellor.
+W|The standard warning that democracies can be dismantled from within, by legal steps, when economic despair meets leaders who misjudge an extremist.
+
+#ww2-begins|How the Second World War began|1939|WO|Warsaw|52.23,21.01,30|🪖|Every time Hitler took something, the others hoped it was the last.
+M|50.94,6.96,Rhineland 1936;48.21,16.37,Austria 1938;50.08,14.44,Czech lands 1938-39;52.23,21.01,Poland 1939|Step by step::He remilitarises the Rhineland, annexes Austria, then takes Czechoslovakia in two bites.
+B|📄 ☂️ ✈️|Munich, 1938|Britain and France hand him the Sudetenland without asking the Czechs. Chamberlain flies home promising peace for our time.
+H|🦅 Hitler·wants no war on two fronts|⭐ Stalin·wants time and territory|The shock pact::On 23 August 1939 the sworn enemies sign a non-aggression pact, with a secret clause dividing Poland.
+B|💥 🛩️ 🏙️|1 September 1939|German tanks and dive-bombers smash into Poland. Britain and France declare war two days later.
+B|🇮🇳 🎩 ✋|India is not asked|The Viceroy declares India at war without consulting a single Indian leader. Congress ministries resign in protest.
+N|70|million dead by 1945|By common estimates, most of them civilians. It remains the deadliest conflict in history.
+W|Appeasement became the lasting argument against buying off an aggressor. For India the war sped up independence and caused the Bengal famine.
+
+#holocaust|The Holocaust|1942|WO|Auschwitz, Poland|50.03,19.2,24|🕯️|A modern state uses its railways, files and factories to murder a people.
+C|Jews stripped of citizenship, 1935>Shops and synagogues smashed, 1938>Forced into ghettos, 1940>Mass shootings in the east, 1941|Step by step::Persecution came in stages, each making the next thinkable.
+B|🕯️|Wannsee, January 1942|Fifteen officials meet in a Berlin villa for ninety minutes to coordinate what they call the final solution: the killing of every Jew in Europe.
+N|6|million Jews murdered|About two of every three Jews in Europe. Roma, disabled people, Soviet prisoners and others were also killed in their millions.
+B|🕯️|Auschwitz-Birkenau|Trains arrive from across the continent. About 1.1 million people are murdered at this one camp, most in gas chambers within hours of arriving.
+C|Camps liberated, 1945>Nuremberg trials>Genocide Convention, 1948|Never again::The lawyer Raphael Lemkin, who lost 49 relatives, coined the word genocide and campaigned to make it a crime.
+W|It is the reason the world has a law against genocide and a Universal Declaration of Human Rights, and the gravest example of where state-sponsored hatred leads.
+
+#hiroshima|Hiroshima|1945|WO|Hiroshima, Japan|34.39,132.45,22|☢️|One aircraft, one bomb, one city.
+B|🔬 🏜️ 💥|The Manhattan Project|Fearing Hitler would get there first, America spends two billion dollars and tests the first atomic bomb in New Mexico on 16 July 1945.
+B|✈️ 🌤️ ⏰|8:15 am, 6 August|The bomber Enola Gay releases a uranium bomb over Hiroshima. It explodes 600 metres above a hospital with the force of 15,000 tonnes of TNT.
+R|Hiroshima:1,40,000;Nagasaki, three days later:74,000|Dead by the end of 1945::Estimates. Tens of thousands more died later from burns and radiation sickness.
+C|6 Aug: Hiroshima>8 Aug: USSR attacks Japan>9 Aug: Nagasaki>15 Aug: Japan surrenders|Nine days::Historians still debate whether the bombs or the Soviet invasion decided it.
+B|🕊️ 👵 📿|Hibakusha|Survivors spend their lives campaigning against nuclear weapons. Japan's constitution renounces war.
+W|It opened the nuclear age: deterrence, arms races and non-proliferation treaties all begin here, as do India's own debates on the bomb.
+
+#berlin-wall|The Berlin Wall|1961|WO|Berlin|52.52,13.4,16|🧱|A city wakes up divided, and stays that way for 28 years.
+C|Germany split into two states, 1949>Berlin split too, deep inside the East>3.5 million East Germans leave by 1961|The leak::Doctors, engineers and teachers were walking out through West Berlin.
+B|🧱 🌙 🪖|13 August 1961|Overnight, troops roll out barbed wire through the middle of the city. Families on opposite sides of a street are cut off.
+N|155|kilometres of wall|Ringing West Berlin, with watchtowers, dogs and a death strip. At least 140 people died trying to cross.
+V|🇺🇸 West·NATO, markets|🚩 East·Warsaw Pact, planning|The wall became the concrete face of the Cold War.
+B|🎤 📺 🔨|9 November 1989|A tired East German spokesman misreads a note and says the border is open immediately. Crowds surge to the gates, and guards give way.
+C|Wall opens, 1989>Germany reunites, 1990>Soviet Union dissolves, 1991|The dominoes::The Cold War ended without a battle.
+W|It stands for the Cold War's division of the world into two camps, and for how quickly systems that look permanent can collapse.
+
+#cuban-missile-crisis|Thirteen days in October|1962|IR|Cuba|22.5,-80,30|🚀|The closest the world has come to nuclear war.
+C|Castro takes Cuba, 1959>US-backed invasion fails, 1961>US missiles sit in Turkey>Khrushchev sends missiles to Cuba|How it got there::Each side saw its own move as defensive.
+M|38.9,-77.04,Washington;22.8,-82.9,Soviet missile sites|150 km from Florida::On 14 October 1962 an American spy plane photographs launch sites. Washington is minutes away by missile.
+V|🇺🇸 Kennedy·naval blockade of Cuba|🚩 Khrushchev·ships already at sea|For a week Soviet freighters steam toward the American line. The world watches on television.
+B|🌊 ☢️ ✋|The man who said no|On 27 October a Soviet submarine, depth-charged and out of contact, prepares a nuclear torpedo. One officer, Vasili Arkhipov, refuses to consent.
+H|🚩 USSR·removes missiles from Cuba|🇺🇸 USA·will not invade, quietly pulls missiles from Turkey|The deal::Both leaders step back on 28 October.
+B|☎️ 📝|Afterwards|A hotline links Washington and Moscow, and in 1963 the two sign a partial ban on nuclear tests.
+W|The model case of nuclear brinkmanship and back-channel diplomacy. It began the arms control era.
+
+#ussr-collapse|The Soviet Union dissolves|1991|IR|Moscow|55.75,37.62,50|🚩|A superpower with 30,000 nuclear warheads disappears in a week of paperwork.
+C|Costly arms race>War in Afghanistan>Oil prices fall>Shops are empty|A tired system::By the 1980s the planned economy could build missiles but not supply soap.
+P|🗣️ Glasnost:openness, less censorship;🔧 Perestroika:restructuring the economy|Gorbachev's gamble::From 1985 he tries to reform the system. Openness lets out decades of anger faster than reform can answer it.
+B|🧱 🔨 🌍|1989|Poland, Hungary, East Germany, Czechoslovakia and Romania throw out their communist governments. Moscow does not send tanks.
+B|🪖 📢 🏛️|The August coup|In 1991 hardliners detain Gorbachev. Boris Yeltsin climbs onto a tank outside parliament and the coup collapses in three days.
+N|15|new countries|On 25 December 1991 Gorbachev resigns and the red flag comes down from the Kremlin.
+W|It ended the Cold War and left the United States the sole superpower. India lost its main arms supplier and trade partner in the same year as its own economic crisis.
+
+#apartheid-ends|South Africa ends apartheid|1994|IR|South Africa|-26.2,28.04,30|✊|Prisoner 46664 walks out after 27 years and becomes president.
+B|🚫 🪪 🚌|A system of separation|From 1948 the law sorts every South African by race and decides where each may live, work, study and marry. Black South Africans must carry passes.
+B|🔫 🕯️|Sharpeville, 1960|Police fire on a peaceful protest against the pass laws and kill 69 people. The African National Congress is banned and turns to armed struggle.
+N|27|years in prison|Nelson Mandela is sentenced to life in 1964 and spends 18 of those years breaking rocks on Robben Island.
+C|Soweto uprising, 1976>Sanctions and boycotts>Economy stalls>De Klerk frees Mandela, 1990|Pressure::India had cut trade ties as early as 1946, the first country to do so.
+B|🗳️ 🌈 🧓|27 April 1994|Millions queue for hours to vote in the first election open to all races. Mandela becomes president on 10 May.
+B|🕊️ 🗣️ ⚖️|Truth before justice|A commission under Archbishop Desmond Tutu hears victims and offers amnesty to those who confess fully.
+W|A rare negotiated end to a racial state, linked to India through Gandhi's twenty-one years in South Africa and decades of Indian support at the UN.

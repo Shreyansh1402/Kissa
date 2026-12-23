@@ -1,0 +1,171 @@
+// Geography and economy
+
+#himalaya-formation|How the Himalaya rose|-50000000:50 million years ago|GE|The Himalaya|29,84,30|🏔️|There are seashells on top of Mount Everest. Here is why.
+B|🧩 🌊 🦕|India was an island|About 140 million years ago the Indian plate breaks away from the southern supercontinent Gondwana and starts drifting north across an ocean called the Tethys.
+N|15|centimetres a year|Astonishingly fast for a continent. Most plates move at the speed your fingernails grow. India crossed some 6,000 km in under 100 million years.
+C|Indian plate slides north>Tethys seabed is squeezed>India rams into Asia>Rock crumples upward|The collision::Around 50 million years ago the two landmasses meet. Neither will sink, so the crust folds and stacks into mountains.
+B|🐚 ⛰️ 🔍|Proof at the summit|The top of Everest is limestone formed on a seabed. Coiled sea fossils called ammonites are found across the high Himalaya and revered as shaligrams.
+B|📈 🌍 ⚠️|Still rising|India keeps pushing north at about 5 cm a year. The mountains grow a few millimetres annually, and the stored strain is released as earthquakes.
+W|The Himalaya blocks cold winds from Central Asia, traps the monsoon and feeds the Indus, Ganga and Brahmaputra. Without the collision, north India would be a cold desert.
+
+#deccan-traps|The lava that built the Deccan|-66000000:66 million years ago|GE|Western India|19.5,75,16|🌋|One of the largest volcanic outpourings in Earth's history is under Maharashtra.
+B|🌋 🔥 🦖|A plate over a hotspot|As India drifts north it passes over a plume of hot rock under today's Reunion island. Lava floods out through long cracks, not a single cone.
+N|500000|square km still covered|Larger than Maharashtra and Gujarat together. In places the basalt layers are two km thick. Trap comes from a Swedish word for stairs.
+B|☄️ 🦕 💨|The end of the dinosaurs|The eruptions pump gas into the air around the time an asteroid hits Mexico. Scientists still argue how much each contributed to the extinction.
+B|🌱 ⚫ 🧶|Black cotton soil|Weathered basalt becomes regur, the dark, moisture-holding soil that made the Deccan cotton country.
+B|⛏️ 🛕 🪨|Carved in lava|The caves of Ajanta and Ellora and the hill forts of the Sahyadri are all cut into these stepped basalt flows.
+W|The Deccan Traps explain the plateau's flat-topped hills, its soils, its crops and why so many rock-cut monuments cluster in western India.
+
+#monsoon|How the monsoon works|1:Every June|GE|Kerala coast|10,76,40|🌧️|A wind that reverses direction and waters a billion people.
+C|Summer sun heats the land>Hot air rises over north India>Low pressure forms>Moist ocean air rushes in|The engine::Land heats faster than sea. By May the plains are a furnace and the Indian Ocean is the nearest source of air.
+M|~-5,60,Indian Ocean;8.5,76.9,Kerala;19.07,72.87,Mumbai;28.6,77.2,Delhi|The Arabian Sea branch::Winds cross the equator, are bent to the right by Earth's spin and hit Kerala around 1 June.
+M|~10,88,Bay of Bengal;22.57,88.36,Kolkata;25.3,91.7,Meghalaya;26.85,80.95,Lucknow|The Bay of Bengal branch::A second arm swings up the bay, strikes the north-east, then turns west along the Himalaya into the Ganga plain.
+N|75|per cent of India's yearly rain|Falls in just four months, June to September. Reservoirs, groundwater and half the country's farms depend on it.
+B|🌾 📉 💰|A gamble on the rains|A weak monsoon cuts harvests, raises food prices and slows the whole economy. A British-era finance member called the Indian budget a gamble on the monsoon.
+W|The monsoon sets India's crop calendar, festivals, power supply and inflation. Its timing and spread matter as much as the total.
+
+#mawsynram|The wettest place on Earth|1861|GE|Mawsynram, Meghalaya|25.3,91.58|☔|A village that gets more rain in a year than London gets in twenty.
+N|11870|mm of rain in an average year|At Mawsynram in the Khasi hills. Nearby Cherrapunji holds the record for one year: 26,461 mm in 1860 to 1861.
+C|Wet winds race up from the Bay of Bengal>Flat Bangladesh offers no barrier>Hills rise suddenly to 1,400 m>Air is forced up and dumps its rain|Why here::The hills form a funnel facing south. It is the classic case of relief rainfall.
+B|🌿 🌉 🕰️|Bridges that grow|Wooden bridges rot in a season, so the Khasi train the roots of rubber fig trees across streams. A living root bridge takes 15 years to form and lasts for centuries.
+B|🧺 🐢 ☂️|The knup|Farmers work under a turtle-shell-shaped basket of bamboo and leaves that covers head and back and leaves both hands free.
+B|🚰 🏜️ ❓|Thirsty in winter|The rain runs straight off the limestone plateau. In the dry months the wettest place on Earth has water shortages.
+W|A textbook case of how mountains make rain, and a reminder that rainfall is not the same thing as water security.
+
+#el-nino|El Niño|1:Every few years|GE|Pacific Ocean|-5,-120,110|🌊|Warm water off Peru can decide the price of dal in India.
+A|🌬️ Normal year·winds push warm water west, to Asia|🌊 El Niño year·winds weaken, warm water spreads east|The Pacific tips::Peruvian fishermen noticed the warm current arriving around Christmas and named it for the Christ child.
+C|Warm pool shifts east>Rain clouds follow it>Air sinks over Indonesia and India>Monsoon weakens|The link to India::The atmosphere above the Pacific and Indian Oceans works like one connected loop.
+V|🔥 El Niño·drought risk in India and Australia, floods in Peru|❄️ La Niña·the reverse, often a strong monsoon|The cycle swings every two to seven years.
+N|=1 in 2|El Niño years bring India a poor monsoon|Not a rule::Roughly, going by past records. In 1997, one of the strongest El Niños ever measured, India's rains were normal.
+B|🛰️ 🌡️ 📊|Watching the water|Buoys and satellites track Pacific temperatures months ahead, which is why monsoon forecasts begin with the Pacific.
+W|It is the single biggest natural swing in world weather, moving harvests, food prices and disaster risk across three continents.
+
+#tsunami-2004|The 2004 tsunami|2004|GE|Off Sumatra|3.3,95.9,40|🌊|The sea drew back first. Those who knew what that meant ran.
+B|🌍 💥 ⏱️|7:59 am, 26 December|The seabed off Sumatra ruptures along about 1,300 km as the Indian plate slips under the Burma plate. The quake measures magnitude 9.1.
+M|~3.3,95.9,Epicentre;7.9,98.4,Phuket;10.77,79.84,Nagapattinam;6.9,79.86,Colombo|Across an ocean::The waves travel at the speed of a jet. They reach Indonesia in minutes and India's coast in about two hours.
+N|230000|dead in 14 countries|Over 10,000 of them in India, most in Tamil Nadu and the Andaman and Nicobar Islands. Indira Point, India's southern tip, sank by about four metres.
+B|🏝️ 👂 🏃|Those who read the sea|The Onge and Jarawa of the Andamans moved to high ground as the water withdrew. A ten-year-old British girl cleared a Thai beach after a school lesson on tsunamis.
+A|🚫 2004·no warning system in the Indian Ocean|📡 2007·India's tsunami warning centre opens in Hyderabad|Seabed pressure sensors and tide gauges now give alerts within minutes of a big undersea quake.
+W|It showed that early warning and public awareness save more lives than any wall, and reshaped disaster management across the Indian Ocean.
+
+#everest-sikdar|The man who measured Everest|1852|GE|Dehradun|30.32,78.03|📐|An Indian mathematician finds the highest point on Earth without leaving his desk.
+B|📏 🗺️ 🐘|The Great Arc|From 1802 British surveyors measure India triangle by triangle, hauling a half-tonne theodolite across plains and jungle. George Everest leads the work for two decades.
+B|🔭 🏔️ ❓|Peak XV|Nepal is closed to foreigners, so surveyors sight the distant snow peaks from six stations in the plains, over 150 km away.
+P|🧮 Radhanath Sikdar:chief computer of the survey, from Bengal;🎩 Andrew Waugh:Surveyor General who announced it|The calculation::In 1852 Sikdar works through the observations, correcting for the curve of the Earth and the bending of light.
+N|29002|feet|His result made Peak XV the highest mountain known. The story goes that the figure came to exactly 29,000 and two feet were added so it would not look like a guess.
+B|🏷️ 🤷 🗻|Whose name?|Waugh names it after his predecessor Everest in 1856, though it already had names: Chomolungma in Tibet and later Sagarmatha in Nepal.
+W|Today's official height is 8,848.86 metres, within ten metres of Sikdar's figure. The survey also gave India its first accurate map.
+
+#chipko|Chipko: hug the trees|1973|GE|Chamoli, Uttarakhand|30.4,79.33|🌳|Villagers stop the axes with their own bodies.
+C|Hill forests auctioned to outside contractors>Villagers denied wood for tools>Landslides and floods worsen|The grievance::The 1970 Alaknanda flood had shown what bare slopes cost.
+B|🌳 🤗 🪓|Mandal, April 1973|When a sports goods company comes to fell ash trees that the villagers were refused, Chandi Prasad Bhatt's group embraces the trunks. The loggers leave.
+B|👩 🌲 ✋|Reni, March 1974|With the men lured away, Gaura Devi and 27 women face the lumbermen and guard the forest all night. They say the forest is their mother's home.
+P|🌱 Chandi Prasad Bhatt:organiser;👣 Sunderlal Bahuguna:walked 5,000 km to spread the message;🌲 Gaura Devi:led the Reni women|Voices of Chipko::Bahuguna's slogan was that ecology is the permanent economy.
+A|🪓 Before·commercial felling in the hills|🛑 1980·a 15-year ban on green felling above 1,000 m|The government accepts the demand for the Himalayan forests of Uttar Pradesh.
+B|🐪 🌳 🕯️|An older echo|In 1730, at Khejarli in Rajasthan, Amrita Devi and 362 other Bishnois died hugging khejri trees the king's men had come to cut.
+W|Chipko made the environment a people's issue in India and showed that women who gather fuel and fodder have the largest stake in forests.
+
+#ozone-treaty|The treaty that fixed the sky|1987|GE|Antarctica|-75,0,60|🛡️|The one environmental problem the whole world agreed to solve.
+B|🧴 ❄️ 🧪|A wonder chemical|CFCs cool fridges and propel sprays. They are cheap and harmless at ground level. In 1974 two chemists warn that high in the air they destroy ozone.
+B|🛰️ 🕳️ 😨|A hole over Antarctica|In 1985 British scientists report that ozone above their polar station has fallen by a third. Satellites confirm a hole the size of a continent.
+C|Less ozone>More ultraviolet reaches the ground>Skin cancer and eye damage>Harm to crops and plankton|Why it mattered::The ozone layer is the planet's sunscreen.
+N|197|parties, every UN member among them|The Montreal Protocol, signed on 16 September 1987, became the first treaty in UN history to be ratified by every country.
+B|📉 🩹 📅|It is healing|Ozone-eating chemicals in the air have fallen steadily. The layer is expected to return to its 1980 state around the middle of this century.
+W|It proves that global environmental agreements can work when science is clear, substitutes exist and richer countries help pay. Climate talks keep trying to repeat it.
+
+#aral-sea|The sea that vanished|1960|GE|Aral Sea, Central Asia|45,60,16|🏜️|Fishing boats now sit in a desert a hundred kilometres from water.
+B|🐟 ⚓ 🌊|The fourth largest lake|In 1960 the Aral Sea covers 68,000 square km between Kazakhstan and Uzbekistan and lands a sixth of the Soviet fish catch.
+C|Planners want cotton in the desert>Canals divert two great rivers>Little water reaches the sea>It starts to shrink|White gold::The Amu Darya and Syr Darya were tapped to irrigate millions of hectares.
+R|1960:100%;1990:50%;2010:10%|Surface area left::Approximate. The lake split into separate pools.
+B|🚢 🐪 🧂|A port without a sea|At Moynaq, rusting trawlers lie on sand. Winds lift salt and farm chemicals from the dry bed, and lung disease and anaemia rise.
+B|🧱 💧 🐟|A partial rescue|A dam built in 2005 has refilled the small northern part in Kazakhstan, and fish have returned there. The south is mostly gone.
+W|The clearest warning of what large-scale river diversion can do. It is cited in every debate about big irrigation and river-linking projects.
+
+#chokepoints|The straits the world runs through|2000:Today|GE|Indian Ocean|15,70,80|⚓|A handful of narrow passages carry most of the world's trade.
+M|26.57,56.25,Hormuz;12.58,43.33,Bab-el-Mandeb;30.6,32.3,Suez;2.5,101.5,Malacca|Four gates around India::Ships between Europe, the Gulf and East Asia must squeeze through these.
+N|20|per cent of the world's oil|Passes through the Strait of Hormuz between Iran and Oman. Its shipping lanes are only about three km wide in each direction.
+B|🚢 🏝️ 🇮🇳|Malacca|The shortest route from the Indian Ocean to the Pacific. Most of China's and Japan's oil comes this way, past India's Andaman and Nicobar Islands.
+B|⛔ 📦 💸|When one blocks|In 2021 a single container ship wedged across the Suez Canal for six days and held up goods worth billions of dollars a day.
+C|Tension near a strait>Insurance and freight costs jump>Ships take the long way>Prices rise everywhere|Why navies care::India imports most of its crude oil by sea.
+W|Chokepoints explain why distant conflicts raise fuel prices at home, and why India invests in its navy, island bases and friendly ports.
+
+#indian-standard-time|Why all of India keeps one time|1906|GE|Mirzapur, Uttar Pradesh|25.15,82.58|🕰️|The Sun rises two hours earlier in Arunachal than in Gujarat. The clocks agree anyway.
+B|🚂 ⏰ 😵|Railway chaos|In the 1800s every city keeps its own sun time. Bombay, Calcutta and Madras differ by up to an hour, and train timetables are a puzzle.
+B|🌐 📏|Greenwich, 1884|A conference in Washington fixes the line through Greenwich as zero longitude. Every 15 degrees east adds one hour.
+N|82.5|degrees east|India's standard meridian, chosen in 1906. It runs near Mirzapur and puts the country five and a half hours ahead of Greenwich.
+B|🏙️ 🙅 ⌛|The holdouts|Calcutta keeps its own time until 1948 and Bombay until 1955. Bombay time was 39 minutes behind the national clock.
+V|🕐 One zone·no confusion for trains and flights|🕑 Two zones·daylight saved in the north-east|Assam's tea gardens already run an informal bagaan time one hour ahead.
+W|It shows how longitude becomes daily life. The debate over a second time zone for the north-east returns every few years.
+
+#weimar-hyperinflation|When money became wallpaper|1923|EC|Germany|51,10.5,16|💸|A loaf of bread costs 250 marks in January and 200 billion in November.
+C|Germany owes huge war reparations>France occupies the Ruhr factories, 1923>Workers strike with state support>Government prints money to pay them|How it started::More and more notes chased fewer and fewer goods.
+N|4.2|trillion marks for one US dollar|By November 1923. Prices were doubling roughly every four days.
+B|🧺 💵 🏃|Paid twice a day|Workers collect wages in baskets and run to spend them before lunch. Children build towers with bundles of notes, and people burn cash because it is cheaper than firewood.
+A|👴 Savers·lifetime savings buy a cup of coffee|🏠 Borrowers·debts vanish overnight|Who wins, who loses::Inflation moves wealth from those who lend to those who owe.
+B|🆕 💶 ✋|The cure|A new currency, the Rentenmark, replaces a trillion old marks with one. The printing stops, and so does the panic.
+W|The classic lesson on inflation: money holds value only while people trust that its supply is limited. The ruined middle class later turned to extremes.
+
+#great-depression|The Great Depression|1929|EC|New York|40.71,-74.01,40|📉|A stock market crash becomes ten years of worldwide misery.
+C|Shares bought on borrowed money>Prices soar past any real value>Confidence cracks>Everyone sells at once|The bubble::On 29 October 1929, Black Tuesday, 16 million shares change hands in panic.
+C|People rush to withdraw savings>Banks fail>Businesses cannot borrow>Workers are laid off>They spend less|The spiral::Around 9,000 American banks collapse. There is no deposit insurance.
+N|25|per cent of Americans jobless|By 1933. Farm prices collapse while city families queue for bread.
+B|🧱 🚢 📉|Walls go up|Countries raise tariffs to protect their own industries. World trade shrinks by about two-thirds and the slump spreads everywhere.
+B|🌾 🇮🇳 😞|In India|Crop prices halve but land revenue and debts do not. Peasants sell family gold to survive. The distress feeds the Civil Disobedience movement.
+A|🙅 Old view·governments should balance budgets and wait|🏗️ Keynes·governments should spend when nobody else will|The new idea::Roosevelt's New Deal put people to work building roads and dams.
+W|It created modern economic policy: deposit insurance, unemployment benefits, and the idea that governments must act against a slump.
+
+#bretton-woods|Bretton Woods|1944|EC|New Hampshire, USA|44.26,-71.44,40|🏦|In a mountain hotel, 44 nations design the money system of the post-war world.
+C|1930s: countries devalue to grab exports>Trade collapses>Depression deepens>War follows|What they wanted to avoid::The delegates believed economic chaos had helped cause the war.
+V|🇬🇧 Keynes·a world currency and generous credit|🇺🇸 White·the dollar at the centre|Britain had the ideas, America had the gold. America won.
+H|🚑 IMF·lends to countries in a payments crisis|🏗️ World Bank·lends for rebuilding and development|Two institutions::India was a founding member of both, three years before independence.
+N|35|dollars for an ounce of gold|Every currency was fixed to the dollar, and the dollar to gold. Exchange rates stayed stable for a quarter of a century.
+B|📺 ✂️ 🥇|The Nixon shock|In 1971, short of gold, President Nixon stops converting dollars into it. Since 1973 major currencies have floated against each other.
+W|The IMF and World Bank still run from this design, with voting weighted by wealth, which is why India and others press for a bigger say.
+
+#green-revolution|The Green Revolution|1966|EC|Punjab|30.9,75.85,10|🌾|From begging for wheat to storing it in schools, in five years.
+B|🚢 🍞 😔|Ship to mouth|Two failed monsoons in 1965 and 1966 leave India living on American wheat shipments. The Prime Minister asks citizens to skip a meal a week.
+P|🌱 Norman Borlaug:bred dwarf wheat in Mexico;🔬 M. S. Swaminathan:adapted it for India;🏛️ C. Subramaniam:minister who took the risk|Three men::Short, stiff-stemmed wheat could carry heavy heads of grain without falling over.
+C|18,000 tonnes of Mexican seed imported, 1966>Fertiliser and canal water>Assured support prices>Farmers of Punjab adopt it fast|The package::The state promised to buy the harvest at a fixed minimum price.
+R|Wheat, 1965:12 million tonnes;Wheat, 1971:24 million tonnes|Doubled in six years::Punjab closed schools in 1968 to store the grain.
+B|💧 🧪 ⚠️|The bill arrives|Free power and assured prices encourage thirsty rice in a dry state. Groundwater falls, soils tire, and the gains stay concentrated in a few regions.
+W|It ended famine and food imports in India. It also left today's questions about water, stubble burning and support prices.
+
+#bank-nationalisation|The night India's banks changed owners|1969|EC|New Delhi|28.61,77.21|🏦|Fourteen banks, one ordinance, a Saturday evening.
+B|🏦 🏙️ 🌾|Banks for the few|In the 1960s private banks are owned by business houses and lend mostly to them. Farmers get about two per cent of bank credit.
+B|🌙 📻 🖋️|19 July 1969|Indira Gandhi, having just taken the finance portfolio from Morarji Desai, announces on radio that the 14 largest banks now belong to the state.
+N|85|per cent of deposits|Came under government ownership overnight. Six more banks followed in 1980.
+R|Bank branches, 1969:8,000;1991:60,000|Into the villages::Banks were ordered to open rural branches and lend to farms and small firms.
+V|👍 For·savings mobilised, credit reaches the village|👎 Against·political lending, weak recovery, bad loans|Both turned out to be true.
+W|It put banking within reach of rural India and gave the state command of credit. The debate on privatising public sector banks starts from here.
+
+#reforms-1991|1991: the year India opened up|1991|EC|New Delhi|28.61,77.21|🔓|Two weeks from default, India pawns its gold and changes course.
+C|Years of borrowing>Gulf War doubles the oil bill>Workers' remittances dry up>Lenders stop lending|The squeeze::By June 1991 the foreign exchange reserves could pay for about two weeks of imports.
+N|47|tonnes of gold flown to London|Pledged to the Bank of England as security for a loan, with more sent to Switzerland. It was a national humiliation.
+P|🧓 P. V. Narasimha Rao:Prime Minister, gave political cover;📘 Manmohan Singh:Finance Minister, wrote the plan|An unlikely pair::A minority government with nothing to lose.
+C|Rupee devalued by about 18 per cent>Industrial licensing scrapped>Import duties cut>Foreign investment welcomed|July 1991::The licence raj, under which a firm needed permission to make more soap, is dismantled in weeks.
+Q|No power on earth can stop an idea whose time has come.|Manmohan Singh, Budget speech, 24 July 1991|He was quoting Victor Hugo.
+W|Liberalisation, privatisation and globalisation set off three decades of faster growth, a software boom and a middle class, along with new inequalities.
+
+#gst|One nation, one tax|2017|EC|New Delhi|28.62,77.21|🧾|At midnight, seventeen taxes become one.
+A|🚛 Before·a truck stops at every state border|🛣️ After·one tax, no checkposts|Goods were taxed again each time they crossed a state line, and tax was charged on tax.
+B|🔔 🌙 🏛️|Midnight, 1 July 2017|Parliament meets in its Central Hall, as it did at independence, to launch the Goods and Services Tax.
+C|Maker pays tax>Gets credit for tax already paid on inputs>Only the value added is taxed>Final buyer bears it|How it works::Because each seller wants credit, each has a reason to make the previous one issue a bill.
+H|🏛️ Centre·one-third of the vote|🗺️ States·two-thirds of the vote|The GST Council::A decision needs three-quarters, so neither side can act alone. States gave up their own taxing powers to join.
+B|📊 🧮 ✂️|Slabs|It began with four main rates. In 2025 the Council cut these to mainly two, five and eighteen per cent.
+W|India's biggest tax reform is also its boldest experiment in federalism: the Centre and states pooled sovereignty over taxation.
+
+#crisis-2008|The 2008 financial crisis|2008|EC|Wall Street, New York|40.71,-74.01,40|🏚️|Home loans in America bring down banks across the world.
+C|Cheap loans to people who cannot repay>House prices keep rising, so nobody worries>Loans are bundled and sold on>Rating agencies stamp them safe|The setup::Banks that made the loans no longer held the risk, so they stopped checking.
+B|🏠 📉 🔑|The turn|From 2006 house prices fall. Borrowers owe more than their homes are worth and stop paying. The bundles turn out to be worthless.
+B|📦 🚪 😱|15 September 2008|Lehman Brothers, a 158-year-old bank, goes bankrupt owing over 600 billion dollars. Banks stop lending even to each other.
+C|Credit freezes>Trade collapses>Millions lose jobs and homes>Governments bail out the banks|Contagion::The US alone approved 700 billion dollars of rescue money.
+R|Sensex, January 2008:21000;October 2008:8000|In India::Foreign investors pulled out and exports fell, but tightly regulated Indian banks held little of the toxic paper.
+W|It revived the case for regulating finance, made the G20 the main economic forum, and showed how tightly the world's banks are tied together.
+
+#oil-shock-1973|The oil shock of 1973|1973|EC|The Gulf|26,50,30|🛢️|A few countries turn off the tap and the world economy stalls.
+B|🛢️ 🤝 📍|OPEC|Five oil exporters form a group in Baghdad in 1960 to bargain with Western oil companies. For a decade nobody takes much notice.
+C|Arab-Israeli war, October 1973>Arab producers cut output>Embargo on Israel's backers>Price quadruples|The weapon::Oil goes from about three dollars a barrel to nearly twelve in three months.
+B|⛽ 🚗 🕰️|Queues|Petrol is rationed in America and Europe. Sunday driving is banned in some countries. Growth stops while prices keep climbing, a mix newly named stagflation.
+B|🇮🇳 📈 😠|In India|The import bill balloons and inflation passes 20 per cent in 1974. Price protests in Gujarat and Bihar grow into the movement that leads to the Emergency.
+C|Search for oil at home: Bombay High, 1974>Fuel efficiency>Strategic reserves|What changed::Importers learned never to depend on one region again.
+W|It showed that energy is a strategic weapon. India's push for domestic oil, renewables and diverse suppliers traces back to it.

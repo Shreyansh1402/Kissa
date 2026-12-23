@@ -1,0 +1,136 @@
+// Science, technology and ventures
+
+#zero|How zero travelled the world|628|ST|Bhinmal, Rajasthan|25,72.27|0️⃣|A dot for nothing becomes the most useful number there is.
+B|⚫ 📜 🧮|Sunya|Indian mathematicians mark an empty place in a number with a dot called sunya, the void. It lets nine symbols and a dot write any number at all.
+B|➕ ➖ 0️⃣|Brahmagupta's rules, 628|In Bhinmal he treats zero as a number in its own right. A number minus itself is zero. A number plus zero is unchanged. A number times zero is zero.
+B|🛕 🔎 ⭕|Carved in Gwalior|A temple inscription of 876 records a garden of 270 hastas and 50 garlands a day. Its small circles are among the oldest dated zeros that look like ours.
+M|~25,72.27,Bhinmal;33.31,44.37,Baghdad;37.88,-4.78,Cordoba;43.72,10.4,Pisa|Westward::Al-Khwarizmi explains the Indian numerals in Baghdad around 825. Fibonacci brings them from North Africa to Italy in 1202.
+C|Sunya in Sanskrit>Sifr in Arabic>Zephirum in Latin>Zero, and also cipher|A word's journey::Al-Khwarizmi's own name gave us the word algorithm.
+W|Place value with zero made arithmetic simple enough for everyone, and every computer still runs on zeros and ones.
+
+#ramanujan|Ramanujan|1913|ST|Kumbakonam, Tamil Nadu|10.96,79.38|♾️|A clerk with no degree posts nine pages of formulas to Cambridge.
+B|📓 ✏️ 🏠|Self-taught|Srinivasa Ramanujan fails college because he neglects every subject but mathematics. He fills notebooks with results while working as a port clerk in Madras for 30 rupees a month.
+B|✉️ 🇬🇧 😲|The letter, 1913|He writes to the mathematician G. H. Hardy with about 120 theorems. Hardy decides they must be true, because nobody would have the imagination to invent them.
+B|🚢 ❄️ 🥣|Cambridge|He sails in 1914 and publishes brilliantly for five years, but the war, the cold and a strict vegetarian diet in ration-era England wreck his health.
+N|=1729|the taxi number|Hardy calls the number of his cab dull. Ramanujan, from his sickbed, replies that it is the smallest number that is the sum of two cubes in two different ways.
+B|🏅 🕯️ 📚|Gone at 32|He becomes a Fellow of the Royal Society in 1918, returns to India and dies in 1920. His notebooks hold nearly 4,000 results that mathematicians are still working through.
+W|His birthday, 22 December, is National Mathematics Day. His formulas turn up today in computing, cryptography and the physics of black holes.
+
+#raman-effect|The Raman effect|1928|ST|Calcutta|22.57,88.36|🔦|Why is the sea blue? The question wins Asia its first science Nobel.
+B|🚢 🌊 🤔|A voyage in 1921|Sailing home through the Mediterranean, C. V. Raman doubts the textbook answer that the sea merely reflects the sky. He tests it on deck with a pocket prism.
+B|🔦 🧪 🌈|28 February 1928|In a Calcutta laboratory he and K. S. Krishnan shine light of one colour through a liquid. A tiny part comes out a different colour.
+C|Light hits a molecule>Molecule takes or gives a little energy>Light leaves with a changed colour>The change is the molecule's fingerprint|What it means::Every substance shifts light in its own pattern.
+N|200|rupees: cost of the equipment|Roughly. He was so sure of the prize that he booked his passage to Stockholm months before the 1930 Nobel was announced.
+B|💊 🖼️ 🪨|Used everywhere|Raman spectroscopy now identifies drugs, checks gemstones and paintings, and searches for minerals on Mars, all without touching the sample.
+W|India marks 28 February as National Science Day. Raman showed that world-class science could be done in colonial India on a shoestring.
+
+#isro-story|From a bicycle to the Moon|1963|ST|Thumba, Kerala|8.53,76.87|🚀|India's space programme starts in a church by the sea.
+B|⛪ 🐟 🧲|Why Thumba|The fishing village sits almost on the magnetic equator, ideal for studying the upper atmosphere. The bishop gives his church as an office. The cattle shed becomes a lab.
+B|🚲 🚀 🌴|21 November 1963|The nose cone of the first rocket reaches the pad on a bicycle. Vikram Sarabhai's young team includes a recruit named A. P. J. Abdul Kalam.
+C|1975: satellite Aryabhata, launched by the USSR>1980: India's own rocket reaches orbit>1994: the workhorse PSLV>2017: 104 satellites in one launch|Step by step::Each stage was built at home after imports were denied.
+N|450|crore rupees to reach Mars|Mangalyaan entered Mars orbit in September 2014 on the first attempt, something no other country had managed. It cost less than the film Gravity.
+B|🌙 🛬 🎉|23 August 2023|Chandrayaan-3's lander Vikram touches down near the Moon's south pole, where no craft had landed before. India is the fourth country to soft-land on the Moon.
+W|Sarabhai argued that a poor country needs space technology most, for weather, communications and maps. ISRO made that case on famously small budgets.
+
+#pokhran|The Buddha smiles at Pokhran|1974|ST|Pokhran, Rajasthan|27.1,71.75|☢️|India tests a bomb twice, 24 years apart, and stays outside the treaty.
+C|China tests a bomb, 1964>The 1968 treaty lets five powers keep theirs>India calls that nuclear apartheid>It refuses to sign|Why India built one::The treaty froze the nuclear club at those who had tested before 1967.
+B|🏜️ 💥 ☎️|18 May 1974|A device is exploded 100 metres under the Thar desert on Buddha Purnima. The message to the Prime Minister reads: the Buddha has smiled.
+B|🌙 🪖 🛰️|Hiding from the sky, 1998|Scientists wear army uniforms and work at night, when American satellites are elsewhere. Kalam goes by the name Major General Prithviraj.
+N|5|tests in three days|On 11 and 13 May 1998. Pakistan answers with its own tests within weeks. Sanctions follow, then fade.
+H|🛡️ No first use·India will not strike first|⚖️ Minimum deterrent·only enough to deter|The doctrine::India commits to using nuclear weapons only in retaliation.
+W|The tests made India a declared nuclear power outside the non-proliferation treaty. A 2008 waiver later let it trade in civilian nuclear technology anyway.
+
+#smallpox-eradication|The last case of smallpox|1975|ST|India|24.5,86,24|💉|The only human disease ever wiped out, and India was its last stronghold.
+B|🦠 😷 ⚰️|An ancient killer|Smallpox kills about three in ten of those it infects and scars the rest. In the twentieth century alone it takes some 300 million lives.
+B|🐄 💉 👦|Jenner, 1796|An English doctor notices that milkmaids who catch mild cowpox never get smallpox. He scratches cowpox into a boy's arm. The word vaccine comes from vacca, cow.
+A|🌍 Old plan·vaccinate everyone|🎯 New plan·find each case, vaccinate everyone around it|Ring vaccination::Chasing the virus worked where mass campaigns had failed.
+N|188000|cases in India in 1974|The worst year. Health workers search over 100 million houses again and again, and a reward is offered for reporting any rash with fever.
+B|👧 🏁 🌏|The last patient|India's final case is recorded in May 1975. The world's last natural case is a hospital cook in Somalia in 1977.
+W|The WHO declared smallpox eradicated in 1980. It remains the model for campaigns against polio and proof of what coordinated public health can do.
+
+#param-supercomputer|Denied a supercomputer, India builds one|1991|ST|Pune|18.55,73.82|🖥️|An export ban turns into a national project with a three-year deadline.
+B|🌦️ 🖥️ 🚫|The refusal|In 1987 India wants an American Cray supercomputer for monsoon forecasting. Washington blocks the sale, fearing it could be used for weapons work.
+B|🏗️ ⏳ 💰|C-DAC, 1988|The government sets up a centre in Pune under Vijay Bhatkar with three years and a budget of about 30 crore rupees, roughly the price of one Cray.
+A|🏎️ Cray·one very fast, very costly processor|🐜 PARAM·many cheap processors working together|The trick::Parallel processing splits a huge problem into pieces solved at the same time.
+N|8000|the model name: PARAM 8000|Unveiled in 1991. Param means supreme in Sanskrit. It ranked among the fastest machines of its day at a fraction of the cost.
+B|🌍 📦 😎|Then it was exported|PARAM systems were sold to Germany, Britain, Russia and Canada. The denial had created a competitor.
+W|A much-cited case of technology denial backfiring. India's later missions in space, nuclear power and computing follow the same build-it-ourselves pattern.
+
+#amul|How Amul began|1946|VE|Anand, Gujarat|22.56,72.95|🥛|Farmers who were cheated on milk prices end up owning the dairy.
+C|One company holds the right to buy Kaira's milk>Farmers must sell to its contractors>Prices are fixed low>Milk sours if they refuse|The grievance::In 1946 the farmers of Kaira district go on strike and pour milk on the roads.
+B|🤝 🐃 🥛|Own it yourselves|Sardar Patel's advice is to cut out the middleman. Tribhuvandas Patel forms a cooperative in December 1946. It starts with two village societies and 247 litres a day.
+B|👨‍🔧 🚂 😅|The reluctant engineer|In 1949 the government posts Verghese Kurien to Anand to serve out a scholarship bond. He plans to leave within months. He stays for life.
+B|🧪 🐃 🏆|Buffalo milk powder|Experts say milk powder can only be made from cow's milk. In 1955 Kurien's colleague H. M. Dalaya proves them wrong, so surplus winter milk can be stored.
+C|Village society collects milk twice a day>District union processes it>State federation sells it>Profit returns to the farmer|The Anand pattern::Each farmer is paid on the spot by fat content, whatever her caste or the size of her herd.
+R|India's milk, 1970:22 million tonnes;2023:231 million tonnes|Operation Flood::From 1970 the model is copied nationwide. India has been the world's largest milk producer since 1998.
+W|Amul shows farmers can own the whole chain from cow to counter. Its name comes from amulya, priceless, and its 1976 film Manthan was funded by five lakh farmers giving two rupees each.
+
+#lijjat-papad|Seven women and eighty rupees|1959|VE|Girgaum, Mumbai|18.95,72.82|🫓|A terrace, a borrowed sum and four packets of papad.
+B|🏠 ☀️ 👩‍🍳|15 March 1959|Seven Gujarati women with spare time and little schooling meet on the terrace of their building to roll papads for sale.
+N|80|rupees borrowed|From a social worker, Chhaganlal Parekh. They sell four packets on the first day. First-year sales come to about 6,000 rupees.
+C|Dough is kneaded centrally at dawn>Members collect it and roll at home>They return papads next morning>Paid the same day|How it runs::A woman needs only clean hands and a rolling board to join.
+B|🤝 ⚖️ 🚫|Every member an owner|Each woman is a co-owner called a sister. Profits and losses are shared equally. The organisation refuses donations on principle.
+R|Members, 1959:7;Members today:45000|Growth::Turnover now runs to well over a thousand crore rupees a year.
+W|One of the world's most successful women's cooperatives. It gave tens of thousands of women their own income without asking them to leave home.
+
+#dabbawalas|Mumbai's dabbawalas|1890|VE|Mumbai|19.02,72.84|🍱|Two lakh home-cooked lunches a day, delivered by code and train.
+B|🍛 🏢 💡|1890|A Parsi banker wants home food at his office and hires a man to fetch it. Mahadeo Havaji Bachche sees a business and starts with about a hundred carriers.
+C|Collect from the home by 9 am>Sort at the local station>Train to the city>Sort again, deliver by 12:30>Return the empty box|One lunchbox, four handovers::Each dabba passes through several hands and one or two trains.
+B|🎨 🔢 🚉|The code|A few painted letters, numbers and colours on the lid tell the origin station, destination station, building and floor. Many carriers read no other script.
+N|5000|dabbawalas|Carrying roughly 200,000 boxes a day. Business schools have studied them for an error rate said to be near one in millions.
+B|🧢 🤝 ⏱️|Owners, not employees|Each team shares its earnings equally. There are no managers, no fuel bills beyond a train pass, and almost no strikes in over a century.
+W|A lesson in logistics without technology: simple codes, small self-managed teams, fixed timings and the suburban railway.
+
+#tata-steel|Steel at Sakchi|1907|VE|Jamshedpur, Jharkhand|22.8,86.2|🏗️|They said Indians could not make steel. He would not live to prove them wrong.
+B|💭 🏭 🕯️|Jamsetji's last dream|The cotton magnate Jamsetji Tata decides India needs its own steel, power and science. He dies in 1904 with none of them built.
+B|✉️ ⛏️ 🗺️|A geologist's letter|P. N. Bose writes to the Tatas about rich iron ore in Mayurbhanj. Coal, limestone and two rivers lie nearby at a village called Sakchi.
+N|8000|Indian investors|In 1907 the company raises its entire capital in about three weeks, from maharajas to clerks, in the Swadeshi mood after the partition of Bengal.
+B|🚂 🍽️ 😏|The rail-eater|A British railway chief reportedly offers to eat every pound of steel rail the Tatas manage to make. In the First World War they ship 1,500 miles of it.
+C|8-hour working day, 1912>Free medical aid, 1915>Provident fund, 1920|Ahead of the law::The company adopted each of these years before Indian law required them.
+W|The plant gave India heavy industry before independence, and its planned town, renamed Jamshedpur in 1919, became a model for company-built cities.
+
+#air-india|JRD Tata flies the mail|1932|VE|Karachi to Bombay|21.5,70,16|✈️|India's first airline begins with one pilot, one tiny plane and 25 kilos of letters.
+B|🪪 ✈️ 🥇|Licence number one|J. R. D. Tata falls in love with flying as a boy in France. In 1929 he receives the first pilot's licence issued in India.
+M|~24.86,67.0,Karachi;23.03,72.58,Ahmedabad;19.1,72.83,Bombay|15 October 1932::He takes off from Karachi in a single-engine Puss Moth with the air mail and lands on the mud flats at Juhu that afternoon.
+B|📬 📈 🧔|An airline with a mascot|Tata Airlines becomes Air India in 1946, with the bowing Maharajah as its face, and wins a name for punctuality and service.
+A|🧑‍✈️ 1953·the government nationalises it|🏠 2022·it returns to the Tata group|Sixty-nine years::JRD stayed on as chairman under state ownership until 1978.
+W|The story traces India's economic arc in one company: private enterprise, nationalisation, decline under state control and privatisation.
+
+#aravind-eye|The eye hospital that copied a burger chain|1976|VE|Madurai, Tamil Nadu|9.93,78.12|👁️|A retired surgeon with crippled fingers sets out to end needless blindness.
+B|👴 🤲 🏠|Dr V|Govindappa Venkataswamy retires at 58 with hands twisted by arthritis. In 1976 he opens an eleven-bed eye clinic in a rented house in Madurai.
+B|🍔 🏭 👁️|The assembly line|He admires how a fast-food chain serves the same quality everywhere at low cost. In his theatres a surgeon moves between two tables while teams prepare each patient.
+R|Typical Indian eye surgeon:400;Aravind surgeon:2000|Operations a year::High volume brings the cost of each operation down.
+C|Those who can pay are charged a fair price>The surplus pays for those who cannot>About half are treated free|The model::Patients choose for themselves which queue to join. No proof of income is asked.
+N|2|dollars for a lens|Imported lenses cost a hundred dollars or more, so in 1992 Aravind started making its own and now exports them to scores of countries.
+W|Aravind shows that charity and efficiency can be the same thing. It is among the most studied health-care models in the world.
+
+#infosys|Infosys and ten thousand rupees|1981|VE|Pune|18.52,73.86|💻|Seven engineers, a borrowed sum and a year's wait for a telephone.
+B|💍 💵 🏠|The seed money|N. R. Narayana Murthy starts the company in 1981 with 10,000 rupees saved by his wife, Sudha Murty. The first office is their front room.
+C|A year to get a phone line>Two years for a licence to import a computer>Foreign travel needs permission|The licence raj::The founders nearly sold out in 1990.
+A|🔒 Before 1991·imports and foreign exchange rationed|🌍 After 1991·software exports take off|Liberalisation removed the barriers at the moment the world needed programmers.
+B|🔔 🗽 📈|Nasdaq, 1999|Infosys becomes the first India-registered company listed on the American exchange.
+B|🧑‍💻 🎁 🏡|Shares for staff|It hands out stock options widely. Drivers, clerks and young engineers become wealthy, and a generation sees business as a route up.
+W|Infosys became the emblem of India's software industry and of first-generation entrepreneurs succeeding without family capital.
+
+#upi|UPI: payments for everyone|2016|VE|Mumbai|19.07,72.87|📱|A QR code on a vegetable cart changes how a country pays.
+A|🏦 Before·account number, branch code, waiting|📱 UPI·a name like you@bank and a PIN|Moving money between two banks used to take forms and hours.
+B|🚀 📅 🔓|11 April 2016|The National Payments Corporation launches the Unified Payments Interface. Any bank and any app can plug into the same public rails.
+C|Cheap smartphones>Cheap mobile data from 2016>Jan Dhan bank accounts>Cash crunch after demonetisation|Why it spread::The pieces fell into place within a single year.
+N|20|billion payments a month|Roughly, by 2025. Most are small: tea, bus fares, vegetables. Paying costs the user nothing.
+B|🌏 🗼 🤝|Abroad|UPI is accepted in several countries, including Singapore, the UAE and France, and other nations have studied the design.
+W|The textbook example of digital public infrastructure: the state builds open rails and private firms compete on top.
+
+#jaipur-foot|The Jaipur Foot|1968|VE|Jaipur|26.91,75.79|🦿|A craftsman and a surgeon design a limb for people who sit on the floor.
+B|🦵 🇪🇺 🙅|The imported limb|Western artificial feet are made for shoes and chairs. They cost a fortune and cannot squat, sit cross-legged or walk barefoot through a wet field.
+P|🛠️ Ram Chandra Sharma:master craftsman;🩺 Dr P. K. Sethi:orthopaedic surgeon|The pair::Working at a Jaipur hospital in 1968, they build a foot from rubber, wood and aluminium.
+B|🚲 🛞 💡|An idea from a tyre|Watching a cycle tyre being retreaded, Sharma sees how vulcanised rubber could make a flexible, waterproof foot.
+N|50|dollars or less|Against thousands for a Western limb. A charity founded in 1975 fits them free of charge, usually on the day the patient arrives.
+B|💃 🌍 🕊️|Dancing again|The dancer Sudha Chandran returned to the stage on one. The foot has since reached landmine survivors in Afghanistan, Africa and beyond.
+W|A classic of frugal innovation: design for how people actually live, use local materials, and the result can be both cheaper and better.
+
+#election-ink|The ink that will not wash off|1962|VE|Mysuru, Karnataka|12.3,76.65|☝️|One small factory marks the finger of every Indian voter.
+B|🗳️ 🔁 🤔|The problem|In the first elections, officials worry that people will vote twice under different names. There are no photo identity cards.
+B|🧪 🟣 ☀️|Silver nitrate|Scientists at the National Physical Laboratory make an ink that reacts with skin and sunlight. The stain cannot be scrubbed off and lasts for weeks.
+B|🏭 👑 📜|A maharaja's factory|Mysore Paints and Varnish, founded by the Maharaja of Mysore in 1937, gets the job in 1962. It has been the only supplier ever since.
+N|26|lakh vials for one general election|Each small bottle marks about 700 voters. The company also exports the ink to more than 25 countries.
+W|A small piece of the machinery that makes one person, one vote real. The purple mark has become the badge of Indian democracy.

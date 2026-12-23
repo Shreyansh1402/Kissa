@@ -1,0 +1,241 @@
+// Ancient and medieval India
+
+#indus-valley|The cities of the Indus|-2600:c. 2600 BCE|IN|Indus plain|27.3,68.1,24|🧱|Planned cities with covered drains, 4,500 years ago.
+M|30.63,72.86,Harappa;27.33,68.14,Mohenjo-daro;23.89,70.21,Dholavira;22.52,72.25,Lothal|More than a thousand sites, spread from Punjab to Gujarat.
+B|🧱|Bricks of one ratio|Streets on a grid, covered drains, and baked bricks in a standard 1:2:4 ratio in cities hundreds of km apart.
+B|🛁|The Great Bath|Mohenjo-daro's sealed, bitumen-lined tank is among the world's earliest public water structures.
+B|⚓|A dock at Lothal|Seals and beads reached Mesopotamia, whose records speak of a trading land called Meluhha.
+B|🔏|A script nobody can read|About 400 signs on seals remain undeciphered. We still do not know what these people called themselves.
+C|Rivers shift>Rains weaken>Trade fades>Cities empty by 1900 BCE|No single invasion ended it. The decline was slow and its causes are still debated.
+W|India's first urban culture had town planning, long-distance trade and shared standards long before written history.
+
+#buddha-bodh-gaya|Siddhartha becomes the Buddha|-528:c. 528 BCE|IN|Bodh Gaya, Bihar|24.7,84.99|🌳|A prince walks out of a palace and sits down under a tree.
+C|Sees age, sickness and death>Leaves the palace at 29>Six years of austerity>Chooses a middle path|He rejected both luxury and self-torture.
+B|🌳|Under the pipal tree|At Bodh Gaya he meditates through the night and awakens. A descendant of that tree still stands there.
+B|☸️|The wheel turns|At Sarnath's deer park he teaches the Four Noble Truths and the Eightfold Path to five companions.
+M|~27.47,83.28,Lumbini;24.7,84.99,Bodh Gaya;25.38,83.02,Sarnath;26.74,83.89,Kushinagar|Birth, awakening, first sermon, death. Four sites within a few hundred km.
+B|🗣️|In the people's tongue|He taught in the spoken language, not Sanskrit, and opened the sangha to every caste.
+W|Buddhism shaped Ashoka's state, Asian trade routes and Indian art, and spread across Asia from these few sites.
+
+#hydaspes|Alexander meets Porus|-326|IN|Jhelum river|32.8,73.6|🐘|The battle that turned Alexander back.
+V|🗡️ Alexander·King of Macedon|🐘 Porus·Paurava king|In 326 BCE Alexander has crossed Persia and the Hindu Kush. Porus waits across the monsoon-swollen Jhelum.
+M|~40.76,22.52,Pella;36.36,43.25,Gaugamela;34.52,69.17,Kabul valley;32.8,73.6,Hydaspes|Eight years of campaigning and about 5,000 km from home.
+B|⛈️|A night crossing|Under a thunderstorm he slips his cavalry across upstream and strikes from the flank.
+B|🐘|Elephants in the mud|Porus's war elephants terrify the Macedonian horses, but hemmed in and wounded they trample their own lines.
+Q|Treat me as a king.|Porus, asked how he wished to be treated|Impressed, Alexander returns his kingdom and adds territory to it.
+C|Army hears of the Nanda host>Mutiny at the Beas>Alexander turns back>Dies at Babylon, 323 BCE|His soldiers refused to march any further east.
+W|The invasion opened land routes between India and the Greek world and cleared the north-west for Chandragupta Maurya's rise.
+
+#chandragupta-maurya|Chandragupta builds an empire|-321:c. 321 BCE|IN|Pataliputra|25.61,85.14|👑|A young man and his teacher take down the Nandas.
+P|🧠 Chanakya:teacher and strategist;👑 Chandragupta:founder of the Mauryas;🏛️ Dhana Nanda:last Nanda king;🗡️ Seleucus:Alexander's successor in the east|Four names, one shift of power.
+C|Nandas rich but unpopular>Punjab freed after Alexander>Pataliputra captured>Mauryan rule begins|Around 321 BCE the capital falls to Chandragupta.
+H|👑 Chandragupta·gives 500 elephants|🗡️ Seleucus·cedes lands west of the Indus|About 305 BCE the two make peace. Megasthenes arrives as Greek ambassador and writes the Indica.
+B|📜|Arthashastra|The treatise credited to Kautilya covers spies, taxes, forts and foreign policy in ruthless detail.
+M|25.61,85.14,Pataliputra;33.74,72.82,Taxila;23.18,75.78,Ujjain;12.86,76.49,Shravanabelagola|An empire from Afghanistan to Bengal. Tradition says he died a Jain monk in Karnataka.
+W|The first empire to unite most of the subcontinent set the model of a centralised state with a paid bureaucracy and army.
+
+#kalinga-war|The Kalinga War|-261|IN|Dhauli, Odisha|20.19,85.85|⚔️|The victory that ended a conqueror's wars.
+V|👑 Ashoka·Mauryan emperor|🛡️ Kalinga·free coastal kingdom|In 261 BCE Ashoka marches on the one neighbour his empire had never swallowed.
+M|~25.61,85.14,Pataliputra;20.19,85.85,Dhauli|The armies meet by the Daya river, near today's Bhubaneswar.
+N|100000|killed in battle|His own Rock Edict XIII counts the cost, and adds 150,000 people deported.
+B|🩸|The river ran red|Legend says the Daya turned red with blood. The victor walked the field and was broken by what he saw.
+C|Conquest>Remorse>Dhamma>Edicts carved on rock|Ashoka swaps the war drum, bherighosha, for the sound of dhamma, dhammaghosha.
+B|☸️|Buddhism travels|Missions go to Sri Lanka and beyond. His lion capital at Sarnath is now India's national emblem.
+W|A rare ruler who publicly regretted a victory and turned state power toward welfare, tolerance and non-violence.
+
+#prinsep-brahmi|The man who read Ashoka|1837|IN|Calcutta|22.57,88.36|🔎|For centuries nobody could read India's oldest inscriptions.
+B|🪨|Pillars nobody understood|Rocks and pillars across India carried the same strange letters. Firoz Shah Tughlaq's scholars could not read them either.
+P|🔎 James Prinsep:assay master at the Calcutta Mint;📚 Asiatic Society:his circle of scholars|He compared hundreds of copied inscriptions after office hours.
+C|Spots a repeated ending at Sanchi>Guesses the word danam, gift>Letters fall into place>Brahmi becomes readable|The breakthrough came in 1837.
+B|👑|Devanampiya Piyadasi|The edicts name a king called Beloved of the Gods. Sri Lankan chronicles show that this is Ashoka.
+B|🕯️|Dead at forty|Prinsep worked himself to exhaustion and died in 1840. Prinsep Ghat in Kolkata carries his name.
+W|Decoding Brahmi and Kharosthi turned Ashoka from legend into dated history and founded Indian epigraphy.
+
+#aryabhata|Aryabhata and the turning Earth|499|ST|Kusumapura (Patna)|25.6,85.1|🌍|A 23-year-old writes 121 verses that reset astronomy.
+B|📜|Aryabhatiya|In 499 CE he packs arithmetic, algebra, trigonometry and astronomy into 121 Sanskrit verses.
+N|3.1416|his value of pi|He gives it as 62,832 divided by 20,000 and calls it approximate, hinting that it can never be exact.
+B|🌍|The Earth spins|He says the stars only seem to move, like the riverbank seen from a moving boat. It is the Earth that rotates.
+B|🌗|Eclipses without demons|Not Rahu swallowing the Sun, but the shadows of the Earth and the Moon.
+L|499:Aryabhatiya;628:Brahmagupta's rules for zero;1975:satellite Aryabhata|India named its first satellite after him.
+W|He shows the depth of classical Indian science and is the standard example of the Gupta-age flowering of learning.
+
+#nalanda|Nalanda, the first great campus|427:c. 427 CE|IN|Nalanda, Bihar|25.14,85.44|📚|A residential university with towering libraries, 1,500 years ago.
+B|🏛️|Founded under the Guptas|Kumaragupta I endows a monastery-university near Rajgir. Harsha and the Palas fund it later.
+N|10000|students at its peak|With some 2,000 teachers, by traditional accounts. Entry meant passing a gatekeeper's oral exam.
+M|~34.26,108.94,Chang'an;39.65,66.96,Samarkand;34.82,67.83,Bamiyan;25.14,85.44,Nalanda|Xuanzang travels overland from China in the 7th century and studies here for years.
+B|📖|Dharmaganja|Its library complex had three great buildings. One, the Ratnodadhi, is said to have risen nine storeys.
+B|🔥|Burned around 1200|Bakhtiyar Khalji's raid sacks the campus. Tradition says the manuscripts smouldered for months.
+L|c. 427:founded;637:Xuanzang arrives;c. 1200:destroyed;2016:World Heritage Site|Close to eight centuries of teaching.
+W|Nalanda is the symbol of India as a knowledge hub that drew students from China, Korea, Tibet and Southeast Asia.
+
+#iron-pillar|The pillar that will not rust|402:c. 400 CE|ST|Mehrauli, Delhi|28.52,77.19|🗼|Six tonnes of iron, 1,600 monsoons, almost no rust.
+B|🗼|Gupta iron|A pillar of wrought iron about 7 metres tall stands in the Qutb complex. Its Sanskrit inscription praises a king named Chandra.
+N|6|tonnes of forged iron|Made by hammering together lumps of hot iron, not by casting.
+C|Iron rich in phosphorus>Thin film forms on the surface>Film seals the metal>Rusting stops|Metallurgists at IIT Kanpur identified the protective layer in 2002.
+B|🚚|It was moved|Most scholars think it first stood elsewhere, perhaps at Udayagiri in Madhya Pradesh, and came to Delhi later.
+W|Standard proof of advanced metallurgy in Gupta India, usually paired with wootz steel and Chola bronzes.
+
+#kailasa-ellora|A temple carved from the top down|760:c. 760 CE|IN|Ellora, Maharashtra|20.02,75.18|⛏️|One rock. No bricks. No second chances.
+B|⛰️|Start at the summit|Under the Rashtrakuta king Krishna I, masons cut trenches into a basalt cliff and work downward.
+N|200000|tonnes of rock removed|By one estimate. What stayed in the middle became a full temple with halls, towers and elephants.
+B|🛕|One single stone|The Kailasa is a monolith about 33 metres high. Nothing was added, only taken away.
+B|🕉️|Three faiths, one cliff|Ellora's 34 caves are Buddhist, Hindu and Jain, cut side by side between the 6th and 10th centuries.
+A|🏗️ Built temple·stone added block by block|⛏️ Rock-cut temple·stone removed around the plan|A mistake in masonry can be rebuilt. A mistake in a monolith is forever.
+W|Ellora is the peak of rock-cut architecture and a standard example of religious coexistence in early medieval India.
+
+#brihadeeswara|A mountain of granite at Thanjavur|1010|IN|Thanjavur, Tamil Nadu|10.78,79.13|🛕|No granite quarry nearby. They built it anyway.
+B|👑|Rajaraja's statement|Rajaraja Chola I completes the Brihadeeswara temple in 1010 to mark an empire at its height.
+N|66|metres: height of the tower|One of the tallest temple towers of its age, raised from interlocking granite blocks.
+B|🪨|An 80-tonne crown|The capstone is said to weigh about 80 tonnes. Legend has it hauled up an earthen ramp several km long.
+B|✍️|Walls that keep accounts|Inscriptions list the temple's lamps, jewels and dancers, and the villages that paid for them.
+B|🐂|Nandi and bronze|A monolithic Nandi faces the shrine. The same age cast the famous Chola bronze Nataraja.
+W|It is the high point of Dravida temple architecture and part of UNESCO's Great Living Chola Temples.
+
+#chola-srivijaya|The Chola navy crosses the sea|1025|IN|Bay of Bengal|8,90,44|⛵|An Indian king raids ports across 2,500 km of ocean.
+V|🐯 Cholas·Rajendra I|⛵ Srivijaya·masters of the Malacca strait|Srivijaya taxed every ship between India and China. The Cholas wanted that trade open.
+M|~10.79,79.14,Thanjavur;10.77,79.84,Nagapattinam;6.1,100.37,Kedah;-2.99,104.76,Palembang|In 1025 Rajendra Chola I sends his fleet across the Bay of Bengal.
+B|⚓|Kadaram taken|The fleet hits a string of ports in Sumatra and Malaya and captures the king of Kadaram, today's Kedah.
+B|🌊|Ganga in a pot|Earlier his armies had marched to the Ganga. He took the title Gangaikonda Chola and built a capital to match.
+B|🧭|Guilds follow the fleet|Tamil merchant guilds such as the Ainnurruvar spread across Southeast Asia, leaving inscriptions as far as China.
+W|A rare case of Indian sea power projected overseas. It anchors today's talk of maritime heritage in the Indo-Pacific.
+
+#tarain|Two battles at Tarain|1192|IN|Taraori, Haryana|29.78,76.93|🏇|He won the first. He lost the second, and Delhi with it.
+V|🏹 Prithviraj Chauhan·king of Ajmer and Delhi|🐎 Muhammad of Ghor·Ghurid sultan|Their armies meet twice on the same plain near Thanesar.
+L|1191:Ghori wounded and routed;1192:he returns with horse archers;1192:Prithviraj captured|One year apart.
+B|🏹|Feint and strike|Ghori's light cavalry harass from all sides at dawn and pretend to flee. Then his reserve charges the tired Rajput lines.
+C|Tarain lost>Ajmer and Delhi fall>Qutbuddin Aibak left in charge>Delhi Sultanate, 1206|When Ghori dies in 1206 his general becomes sultan.
+B|🗼|A tower begins|Aibak starts the Qutb Minar in Delhi. Iltutmish completes it.
+W|Second Tarain opened north India to Turkish rule and is the usual starting line of the medieval period.
+
+#razia-sultan|Razia, sultan of Delhi|1236|IN|Delhi|28.65,77.23|👸|The only woman to sit on Delhi's throne.
+B|📜|A father's choice|Iltutmish names his daughter heir over his sons. The nobles crown a son first. He lasts about seven months.
+B|👑|Sultan, not sultana|In 1236 the people of Delhi back her. She drops the veil, wears a cloak and cap, and rides elephants in the open.
+V|👸 Razia·merit over birth|🗡️ The Forty·clique of Turkish nobles|She promotes non-Turks such as the Abyssinian Yaqut. The powerful group of forty nobles revolts.
+L|1236:crowned;1240:deposed, marries Altunia;1240:killed near Kaithal|Three and a half years.
+B|✒️|The chronicler's verdict|Minhaj-us-Siraj wrote that she had every quality a ruler needs, except that she was not a man.
+W|Her reign exposes the tug-of-war between crown and nobility that shaped the Sultanate until Balban broke the Forty.
+
+#khilji-market|Alauddin Khilji fixes every price|1303:c. 1303|EC|Delhi|28.55,77.2|⚖️|A sultan runs price control across a capital, 700 years ago.
+C|Mongol raids threaten Delhi>He needs a huge standing army>Cannot afford high pay>Makes everything cheap|Low prices let him pay soldiers less in cash.
+B|🏷️|Regulated markets|Grain, cloth, horses and slaves, and everyday goods each get a controlled market with fixed prices.
+B|🕵️|Spies and scales|A market controller, the shahna-i-mandi, and secret reporters check weights. Cheats face brutal punishment.
+B|🌾|State granaries|Land revenue is taken in grain and stored, so prices hold even when the rains fail.
+A|🐎 Before·nobles list troops on paper|🔥 After·horses branded, soldiers described|Dagh, the branding of horses, and chehra, a descriptive roll, end fake musters.
+W|An early case of price control, buffer stocks and anti-hoarding rules. The system died with him in 1316.
+
+#tughlaq-token|The sultan who minted trouble|1329:c. 1329|EC|Delhi|28.5,77.25|🪙|A brilliant idea with one fatal gap.
+B|🧠|A restless mind|Muhammad bin Tughlaq is learned and bold. He wants a bigger army, and silver is running short.
+A|🥈 Silver tanka·scarce metal|🥉 Copper token·declared equal in value|Around 1329 he issues brass and copper coins to pass at the value of silver.
+C|No guard against forgery>Every house becomes a mint>Tokens flood the market>Traders refuse them|The coins carried nothing that only the state could make.
+B|🏦|He buys them all back|To save his credit the sultan swaps tokens for real silver and gold. Heaps of copper are said to have lain outside the fort for years.
+M|~28.6,77.2,Delhi;19.94,75.21,Daulatabad|Two years earlier he had ordered Delhi's elite to move about 1,000 km south to Daulatabad. He reversed that too.
+W|A textbook lesson on token money: it works only when the issuer controls supply and people trust it.
+
+#vijayanagara|Vijayanagara, city of victory|1336|IN|Hampi, Karnataka|15.34,76.46|🏯|From two brothers to one of the world's great cities, then ruins.
+P|🏹 Harihara and Bukka:founders, 1336;👑 Krishnadevaraya:greatest king, 1509 to 1529|Tradition says the sage Vidyaranya guided the founding on the bank of the Tungabhadra.
+B|💎|A city of bazaars|Visitors such as Domingo Paes and Abdur Razzaq describe markets full of jewels and horses. Paes thought it as large as Rome.
+B|📖|A poet-king|Krishnadevaraya writes Amuktamalyada in Telugu and hosts eight great poets, the Ashtadiggajas.
+V|🏯 Vijayanagara·Rama Raya|⚔️ Deccan sultanates·four states allied|In January 1565 they meet at Talikota. Rama Raya is captured and beheaded, and the army breaks.
+B|🏚️|Months of plunder|The capital is sacked and abandoned. Its ruins at Hampi are a World Heritage Site.
+W|It kept a distinct southern political and cultural order alive for over 200 years. Its fall reshaped the Deccan.
+
+#vasco-da-gama|Vasco da Gama reaches Calicut|1498|IN|Kozhikode, Kerala|11.25,75.78|⛵|Europe finds the sea road to India.
+C|Venice and the Ottomans hold the old routes>Pepper costs a fortune in Europe>Portugal looks for a way around Africa|Whoever reached the source by sea would cut out every middleman.
+M|~38.72,-9.14,Lisbon;-34.36,18.47,Cape of Good Hope;-3.22,40.12,Malindi;11.25,75.78,Calicut|He leaves Lisbon in July 1497, rounds the Cape, and at Malindi hires a pilot who knows the monsoon.
+B|🌬️|Riding the monsoon|From East Africa the south-west winds carry his ships across the Arabian Sea in under a month.
+B|🎁|A cold welcome|On 20 May 1498 he lands near Calicut. The Zamorin's court is unimpressed by his gifts of cloth, hats and honey.
+N|60|times the cost of the voyage|The pepper and cinnamon he carried home were said to be worth that much.
+L|1498:sea route opens;1510:Portugal takes Goa;1600:English East India Company|Trade came first. Forts and flags came after.
+W|The sea route shifted world trade from the Mediterranean to the oceans and began the European phase of Indian history.
+
+#panipat-1526|Panipat, 1526: cannon on the plain|1526|IN|Panipat, Haryana|29.39,76.97|💥|Twelve thousand men defeat a host many times larger.
+V|🐅 Babur·ruler of Kabul|👑 Ibrahim Lodi·Sultan of Delhi|On 21 April 1526 Babur's small army faces a far larger one, with war elephants.
+R|Babur's men:12,000;Lodi's men, by Babur's count:1,00,000|Babur's own memoir gives these figures. Modern estimates of Lodi's army are lower.
+B|🛒|Carts and cannon|He ropes about 700 carts together as a barricade and leaves gaps for his guns, an Ottoman method.
+B|🏇|Tulughma|Flanking parties of mounted archers wheel around both wings and squeeze the Lodi army into its own centre.
+C|Elephants panic at gunfire>Army packed too tight to fight>Ibrahim Lodi dies on the field>Delhi and Agra fall|It was over by midday.
+W|It founded the Mughal empire and put field artillery at the centre of Indian warfare.
+
+#sher-shah|Sher Shah's five-year blueprint|1540|IN|Sasaram, Bihar|24.95,84.03|🛣️|He ruled for five years. India used his systems for centuries.
+B|🐅|From Farid to Sher Shah|An Afghan jagirdar's son from Sasaram beats Humayun at Chausa in 1539 and Kannauj in 1540, and takes Delhi.
+M|~23.64,90.6,Sonargaon;25.6,85.1,Patna;28.65,77.2,Delhi;31.55,74.34,Lahore;34.0,71.5,Peshawar|He rebuilds the great highway from Bengal to the north-west, later called the Grand Trunk Road.
+N|1700|sarais along the roads|Rest houses with wells and shade trees, also used as relay posts for the royal mail.
+B|🪙|The rupiya|He strikes a silver coin of 178 grains called the rupiya, with a copper dam beneath it. The name stuck.
+B|📏|Measure, then tax|Land is surveyed and graded. Each peasant gets a written patta stating what he owes.
+L|1540:takes Delhi;1545:killed by a blast at Kalinjar;1555:Humayun returns|Akbar later built on his revenue and coin systems.
+W|The standard example of administrative reform in a short reign: roads, currency, revenue and posts.
+
+#akbar-sulh-i-kul|Akbar's peace with all|1582|IN|Fatehpur Sikri|27.09,77.66|🕌|An emperor who could not read hosts debates between every faith.
+B|👦|King at thirteen|Akbar is crowned in 1556. Months later his regent Bairam Khan wins the Second Battle of Panipat against Hemu.
+B|🏛️|Ibadat Khana|In 1575 he builds a house of worship at Fatehpur Sikri and invites Sunni, Shia, Hindu, Jain, Parsi and Jesuit scholars to argue.
+L|1563:pilgrim tax ended;1564:jizya abolished;1579:mahzar issued;1582:Din-i-Ilahi|Step by step the state stops enforcing one faith.
+B|🤝|Sulh-i-kul|Peace with all becomes policy. Rajputs such as Man Singh command armies and Todar Mal runs the revenue system.
+P|🎵 Tansen:musician;📖 Abul Fazl:wrote the Akbarnama;😄 Birbal:wit and adviser;📊 Todar Mal:finance minister|Four of the famed nine jewels of his court.
+W|Akbar's inclusive statecraft and mansabdari system held a diverse empire together, and is often cited in debates on secularism.
+
+#haldighati|Haldighati: four hours in a yellow pass|1576|IN|Rajsamand, Rajasthan|24.89,73.7|🐎|Maharana Pratap refuses the one thing Akbar wants: submission.
+V|🦁 Maharana Pratap·Mewar|🐘 Man Singh·commanding Akbar's army|On 18 June 1576 they clash at a narrow pass whose soil is yellow like turmeric, haldi.
+B|🏹|A mixed army|Pratap's force includes Bhil archers under Punja and an Afghan commander, Hakim Khan Sur.
+B|🐎|Chetak's leap|Pratap charges Man Singh's elephant. The ballads say his wounded horse Chetak carried him clear before collapsing.
+C|Mughals hold the field>Pratap escapes to the hills>Years of guerrilla war>Most of Mewar won back by 1597|He never recovered Chittor, and never submitted.
+W|Tactically a Mughal win, it became a lasting symbol of resistance. Both armies were mixed by religion.
+
+#taj-mahal|Twenty-two years for a tomb|1632|IN|Agra|27.17,78.04|🕌|Grief turned into marble.
+B|💔|Mumtaz dies|In 1631 Mumtaz Mahal dies at Burhanpur giving birth to her fourteenth child. Shah Jahan is shattered.
+L|1632:work begins;1643:main tomb done;1653:complex complete|About two decades on the bank of the Yamuna.
+N|20000|workers|Masons, inlayers and calligraphers from across the empire and Central Asia. Ustad Ahmad Lahori is credited as chief architect.
+M|~27.03,74.72,Makrana;27.17,78.04,Agra|White marble comes about 300 km from Makrana in Rajasthan.
+B|📐|Tricks of the eye|The four minarets lean slightly outward, so they would fall away from the dome in an earthquake.
+B|🔭|The last view|Deposed by Aurangzeb in 1658, Shah Jahan spends his final years in Agra Fort, looking across at the tomb.
+W|The peak of Indo-Islamic architecture: charbagh garden, double dome and pietra dura inlay.
+
+#shivaji|Shivaji's escape and crown|1674|IN|Raigad, Maharashtra|18.23,73.44|🚩|A fruit basket, a hill fort and a new kingdom.
+B|⛰️|Forts first|From 1646 a teenage Shivaji takes hill forts around Pune from Bijapur, starting with Torna.
+B|🐅|Afzal Khan, 1659|At a meeting below Pratapgad the Bijapur general attacks. Shivaji, wearing hidden armour, kills him with tiger claws.
+B|🧺|Out in a basket|Held at Agra by Aurangzeb in 1666, he feigns illness and sends out sweets in huge baskets. One day he is inside them.
+B|👑|Chhatrapati|On 6 June 1674 he is crowned at Raigad, with eight ministers, the Ashtapradhan, to run the state.
+B|⚓|A navy too|He builds sea forts such as Sindhudurg and a fleet to check the Siddis and Europeans on the Konkan coast.
+C|Fast light cavalry>Hill forts as bases>Hit supply lines>Avoid set battles|Ganimi kava, guerrilla tactics, let a small state wear down an empire.
+W|He founded the Maratha state that outlasted the Mughals and is often called the father of the Indian navy.
+
+#saraighat|Saraighat: the river holds|1671|IN|Guwahati, Assam|26.17,91.67|🛶|A sick general gets into a boat and stops the Mughals.
+V|🛶 Lachit Borphukan·Ahom commander|🐘 Ram Singh·Mughal general|Aurangzeb sends a large army up the Brahmaputra to retake Guwahati from the Ahoms.
+B|🧱|A wall overnight|The story goes that Lachit beheaded his own uncle for delaying an earthwork, saying no uncle was greater than his country.
+B|🌊|Fight on water|The Ahoms draw the Mughals to the narrowest stretch of the river at Saraighat, where big boats cannot turn.
+B|🤒|From his sickbed|As his boats fall back, the ailing Lachit has himself carried aboard and rows at the enemy. The fleet turns and follows.
+C|Mughal admiral killed>Fleet retreats downriver>Ahoms keep Guwahati|Lachit dies of illness the following year.
+B|🏅|Remembered|The best cadet at the National Defence Academy receives the Lachit Borphukan gold medal each year.
+W|The Ahoms ruled Assam for about 600 years and were never absorbed by the Mughals. Saraighat is the classic river battle of Indian history.
+
+#khalsa|The birth of the Khalsa|1699|IN|Anandpur Sahib, Punjab|31.23,76.5|🗡️|On Baisakhi day a guru asks for five heads.
+B|🩸|A father beheaded|In 1675 Guru Tegh Bahadur is executed in Delhi for defending the right of others to their faith. His son is nine.
+B|🗡️|Who will give his head?|At Anandpur on Baisakhi 1699, Guru Gobind Singh raises a sword before a vast crowd and asks five times.
+P|🙏 Daya Ram:a Khatri from Lahore;🙏 Dharam Das:a Jat from Hastinapur;🙏 Mohkam Chand:a washerman from Dwarka;🙏 Himmat Rai:a water-carrier from Puri|With Sahib Chand, a barber from Bidar, they become the Panj Pyare, the five beloved.
+B|🥣|One bowl|They drink amrit stirred with a double-edged sword from the same bowl. Then the Guru asks them to initiate him.
+C|Men take the name Singh>Women the name Kaur>Five Ks worn>Caste names dropped|Kesh, kangha, kara, kachera, kirpan.
+W|The Khalsa turned a devotional community into a disciplined order with a strong ethic of equality, later the base of Sikh power in Punjab.
+
+#nadir-shah|Nadir Shah empties Delhi|1739|IN|Delhi|28.66,77.24|💎|In two months the Mughal treasury leaves India on camels.
+V|🦅 Nadir Shah·ruler of Persia|👑 Muhammad Shah·Mughal emperor|At Karnal in February 1739 the Persian army breaks a far larger Mughal force in about three hours.
+B|🩸|One terrible day|After a riot kills some of his soldiers in Delhi, Nadir Shah orders a massacre. Some 20,000 to 30,000 people die in hours.
+B|🦚|The Peacock Throne|He carries off Shah Jahan's jewelled throne and the Koh-i-Noor and Darya-i-Noor diamonds.
+N|70|crore rupees of loot, by one estimate|So much that he is said to have cancelled taxes in Persia for three years.
+C|Treasury gone>Prestige gone>Provinces break away>Marathas, Afghans and the Company move in|The empire survived in name only.
+W|The raid exposed Mughal weakness to everyone watching. Plassey followed within eighteen years.
+
+#colachel|Travancore beats the Dutch|1741|IN|Colachel, Tamil Nadu|8.17,77.25|⚓|An Indian kingdom defeats a European company in battle.
+V|👑 Marthanda Varma·Travancore|⛵ Dutch East India Company·masters of the pepper trade|The Dutch land troops at Colachel in 1741 to stop Travancore swallowing their pepper suppliers.
+B|🌧️|Cut off|Travancore's army hems in the landing party through the monsoon. Their powder store blows up and the Dutch surrender.
+B|🔄|The prisoner who switched|Captured officer Eustachius De Lannoy joins Marthanda Varma and trains his army in European drill and gunnery.
+B|🏰|Forts and a treaty|De Lannoy fortifies the kingdom. By the Treaty of Mavelikkara in 1753 the Dutch stop interfering in Kerala's politics.
+B|🙏|A kingdom given to a god|In 1750 the king dedicates Travancore to Sri Padmanabha and rules as the deity's servant.
+W|It ended Dutch ambitions in India and showed that European arms could be beaten by a well-led Indian state.
+
+#panipat-1761|Panipat, 1761: the Maratha disaster|1761|IN|Panipat, Haryana|29.39,76.97|⚔️|One of the bloodiest single days of the 18th century.
+V|🚩 Marathas·Sadashivrao Bhau|🗡️ Ahmad Shah Abdali·Afghans with Rohilla and Awadh allies|On 14 January 1761 two huge armies fight from morning to late afternoon north of Delhi.
+C|Marathas camp far from home>Abdali cuts their supplies>Army starves for two months>Forced to attack|They went into battle hungry.
+B|💣|Guns, then a gap|Ibrahim Gardi's artillery tears into the Afghans early. Then cavalry charges mask the guns and the line loses shape.
+B|🐘|An empty howdah|Vishwasrao, the Peshwa's heir, is shot. Bhau plunges into the fight and vanishes. Soldiers see no leader and break.
+N|100000|dead, by many estimates|Including camp followers killed after the battle. The coded message home spoke of pearls dissolved and gold coins lost.
+C|Maratha advance checked for a decade>Abdali goes home>The Company gains most|The real winner was not on the field.
+W|It halted Maratha expansion in the north just as the British were consolidating Bengal, clearing space for Company rule.
