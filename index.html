@@ -76,7 +76,7 @@ claude-header.top{display:flex;align-items:center;gap:14px;flex-wrap:wrap;paddin
     <p class="hero-hook" id="heroHook"></p>
     <div class="hero-act">
       <button class="btn solid" id="heroPlay" type="button">Open story</button>
-      <button class="btn" id="surprise" type="button">Play shorts</button>
+      <button class="btn" id="surprise" type="button">Watch shorts</button>
     </div>
   </div>
   <div class="hero-map mapbox" id="heroMap" aria-hidden="true"></div>
@@ -94,7 +94,6 @@ claude-header.top{display:flex;align-items:center;gap:14px;flex-wrap:wrap;paddin
 #q::placeholder{color:var(--mute)}
 </style>
 <div class="ticker" id="ticker" aria-hidden="true"><div class="ticker-in" id="tickerIn"></div></div>
-<div class="bigline" aria-hidden="true"><div id="bigIn"></div></div>
 
 <section class="controls" aria-label="Find stories">
   <div class="chips" id="chips"></div>
@@ -105,9 +104,9 @@ claude-header.top{display:flex;align-items:center;gap:14px;flex-wrap:wrap;paddin
 .club{padding:30px 0 0;scroll-margin-top:10px}
 .club-h{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin:0 0 14px}
 .club-h{display:grid;gap:4px}
-.club-h h2{margin:0;font:400 clamp(30px,5vw,42px)/1 var(--display)}
+.club-h h2{margin:0;font:400 clamp(30px,5vw,42px)/1.25 var(--display)}
 .club-h span{color:var(--mute);font-size:15px}
-.grid{display:flex;flex-wrap:wrap;gap:10px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));grid-auto-rows:1fr;gap:14px}
 .tile{display:inline-flex;align-items:center;gap:10px;max-width:100%;text-align:left;padding:11px 17px 11px 12px;border:0;border-radius:16px;background:var(--t);color:var(--ink);font:600 16.5px/1.2 var(--body);transition:transform .2s,box-shadow .2s}
 .tile:hover{transform:translateY(-3px) rotate(-.6deg);box-shadow:0 10px 22px rgba(25,28,79,.14)}
 .tile-e{font-size:26px;line-height:1;animation:bob 3.8s ease-in-out infinite;animation-delay:calc(var(--i)*-.41s)}
@@ -237,10 +236,32 @@ claude-header.top{display:flex;align-items:center;gap:14px;flex-wrap:wrap;paddin
 .aurora i:nth-child(2){--k:#cfd8ff;right:0;top:26%;animation-duration:33s;animation-direction:alternate-reverse}
 .aurora i:nth-child(3){--k:#c2f1e6;left:24%;bottom:0;animation-duration:39s}
 @keyframes aur{to{transform:translate(14vw,10vh) scale(1.3) rotate(40deg)}}
-/* the shelf names in outline type, sliding the other way and speeding up with the scroll */
-.bigline{overflow:hidden;margin:10px -20px 0;-webkit-mask:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
-.bigline div{display:flex;gap:34px;width:max-content;white-space:nowrap;font:400 clamp(30px,6vw,56px)/1.15 var(--display);color:transparent;-webkit-text-stroke:1.3px color-mix(in srgb,var(--ink) 55%,transparent);animation:tick 70s linear infinite reverse}
-.bigline span:nth-child(even){-webkit-text-stroke:0;color:var(--ink);font-size:.5em;align-self:center}
+/* every tile is the same size and sits on the grid; long titles wrap inside it */
+.tile{display:grid;grid-template-columns:48px minmax(0,1fr);align-items:center;gap:12px;width:100%;height:100%;min-height:78px;padding:13px 30px 17px 13px}
+.tile-e{width:48px;height:48px;border-radius:14px;background:rgba(255,255,255,.75);display:grid;place-items:center;font-size:26px;animation:none}
+.tile-t{overflow-wrap:anywhere;text-wrap:balance}
+.tile.read .tile-t::after{content:none}
+.tile.read .tile-e{background:var(--t)}
+.tile.read::after{content:"\2713";position:absolute;right:11px;top:8px;color:var(--c);font-weight:700}
+@media (max-width:699px){
+  .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}
+  .tile{grid-template-columns:minmax(0,1fr);align-content:start;gap:9px;padding:13px 13px 18px;font-size:15.5px}
+  .chips{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin:0 -20px;padding:4px 20px 18px}
+  .chips::-webkit-scrollbar{display:none}
+}
+/* the two tabs */
+.tabs{position:fixed;z-index:65;left:50%;bottom:max(12px,env(safe-area-inset-bottom));transform:translateX(-50%);display:flex;gap:6px;padding:6px;border-radius:99px;background:rgba(255,255,255,.93);box-shadow:0 14px 34px -8px rgba(25,28,79,.45),inset 0 2px 0 #fff}
+.tabs button{border:0;background:none;border-radius:99px;min-height:46px;padding:0 24px;font:600 16px/1 var(--body);color:var(--mute);white-space:nowrap;transition:background .25s,color .25s}
+.tabs button[aria-selected="true"]{background:var(--ink);color:#fff}
+.app{padding-bottom:110px}
+.shorts{padding-bottom:78px}
+.player{z-index:70}
+.sh-reel{height:100%;width:min(100%,calc((100dvh - 78px)*.6))}
+.sh-top{width:min(100%,calc((100dvh - 78px)*.6))}
+@media (min-width:700px){.sh-reel{height:min(100%,860px)}.shorts{padding-top:14px}}
+.onward{grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr))}
+.onward>.btn{grid-column:1/-1}
+.nextcard.alt{background:var(--card);color:var(--ink);box-shadow:var(--clayw)}
 @view-transition{navigation:auto}
 ::view-transition-old(root){animation:vt-out .22s ease-in both}
 ::view-transition-new(root){animation:vt-in .45s var(--out) both}
@@ -447,15 +468,16 @@ claude-header.top{display:flex;align-items:center;gap:14px;flex-wrap:wrap;paddin
 </style>
 <div class="player" id="player" role="dialog" aria-modal="true" aria-label="Story" hidden>
   <div class="p-head">
-    <button class="p-btn" id="pClose" type="button">&#8592; Stories</button>
+    <button class="p-btn" id="pClose" type="button">&#8592; Back</button>
     <p class="tag" id="pTag"></p>
     <button class="p-btn" id="pSave" type="button" aria-pressed="false">Save</button>
   </div>
   <div class="reel" id="reel" tabindex="0" aria-label="Story, scroll to read"></div>
 </div>
 
-<div class="shorts" id="shorts" role="dialog" aria-modal="true" aria-label="Shorts" hidden>
-  <div class="sh-top"><span id="shCount">1 in a row</span><button class="p-btn" id="shClose" type="button" aria-label="Close shorts">&#10005;</button></div>
+<nav class="tabs" role="tablist" aria-label="Kissa"><button type="button" role="tab" id="tabStories" aria-selected="true">Stories</button><button type="button" role="tab" id="tabShorts" aria-selected="false">Shorts</button></nav>
+<div class="shorts" id="shorts" role="tabpanel" aria-label="Shorts" hidden>
+  <div class="sh-top"><span id="shCount">1 in a row</span></div>
   <div class="sh-reel" id="shReel" tabindex="0" aria-label="Shorts, swipe up for the next"></div>
 </div>
 
@@ -493,7 +515,7 @@ const SHELVES = [
 ];
 const label = (st) => (st.c === 'SS' ? '' : CATS[st.c].n + ' · ') + (st.p || '');
 const spot = (st) => (st.p || '').split(',')[0];
-const FIRST = 12;
+const FIRST = 8;
 const REDUCED = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
 // GSAP drives the sequenced and scroll-scrubbed motion; everything still works without it
 const G = REDUCED ? null : window.gsap || null;
@@ -776,12 +798,10 @@ function ticker() {
   const box = $('#tickerIn'), pick = S.mix.slice().sort(() => Math.random() - 0.5).slice(0, 14);
   const chip = (st) => { const b = el('button', 'tick'); b.type = 'button'; b.tabIndex = -1; paint(b, st); b.append(emo('span', '', st.e), st.t); b.addEventListener('click', () => vt(() => openStory(st.id, null))); return b; };
   box.replaceChildren(...pick.map(chip), ...pick.map(chip));
-  const big = $('#bigIn');
-  for (let n = 0; n < 2; n++) SHELVES.forEach((sh) => big.append(el('span', null, sh.n), el('span', null, '\u2726')));
   if (!G || !window.ScrollTrigger) return;
   // GSAP takes over both strips so that scrolling the page can spin them faster
-  box.style.animation = 'none'; big.style.animation = 'none';
-  const tws = [G.to(box, { xPercent: -50, ease: 'none', duration: 60, repeat: -1 }), G.fromTo(big, { xPercent: -50 }, { xPercent: 0, ease: 'none', duration: 70, repeat: -1 })];
+  box.style.animation = 'none';
+  const tws = [G.to(box, { xPercent: -50, ease: 'none', duration: 60, repeat: -1 })];
   let boost = 1, held = false;
   $('#ticker').addEventListener('pointerenter', () => { held = true; }); $('#ticker').addEventListener('pointerleave', () => { held = false; });
   window.ScrollTrigger.create({ onUpdate: (self) => { boost = Math.min(10, 1 + Math.abs(self.getVelocity()) / 160); } });
@@ -806,9 +826,9 @@ function homeIn() {
     if (SPLIT) { const sp = SPLIT.create('#heroTitle', { type: 'lines,words', mask: 'lines' }); tl.from(sp.words, { yPercent: 115, duration: 0.9, stagger: 0.05 }, '-=0.45'); }
     tl.from('#heroTag', { x: -20, autoAlpha: 0, duration: 0.5 }, '<').from('#heroHook', { y: 18, autoAlpha: 0, duration: 0.6 }, '-=0.5')
       .fromTo('.hero-act .btn', { scale: 0.5, autoAlpha: 0 }, { scale: 1, autoAlpha: 1, stagger: 0.09, duration: 0.55, ease: 'back.out(2.2)', clearProps: 'transform,scale' }, '-=0.35')
-      .from('.ticker', { autoAlpha: 0, x: 60, duration: 0.8 }, '-=0.3').from('#chips .chip', { y: 20, autoAlpha: 0, stagger: 0.04, duration: 0.45, ease: 'back.out(1.8)' }, '-=0.5');
+      .from('.ticker', { autoAlpha: 0, x: 60, duration: 0.8 }, '-=0.3').fromTo('#chips .chip', { y: 20, autoAlpha: 0 }, { y: 0, autoAlpha: 1, stagger: 0.04, duration: 0.45, ease: 'back.out(1.8)', clearProps: 'transform,opacity,visibility' }, '-=0.5');
     if (window.ScrollTrigger) {
-      window.ScrollTrigger.batch('#clubs .tile', { start: 'top 96%', once: true, onEnter: (els) => G.from(els, { y: 30, scale: 0.8, autoAlpha: 0, stagger: 0.03, duration: 0.55, ease: 'back.out(1.7)', overwrite: true }) });
+      window.ScrollTrigger.batch('#clubs .tile', { start: 'top 96%', once: true, onEnter: (els) => G.fromTo(els, { y: 28, autoAlpha: 0 }, { y: 0, autoAlpha: 1, stagger: 0.04, duration: 0.55, ease: 'power3.out', overwrite: true, clearProps: 'transform,opacity,visibility' }) });
       document.querySelectorAll('#clubs .club-h h2').forEach((h) => { const sp = SPLIT ? SPLIT.create(h, { type: 'chars', mask: 'chars' }).chars : [h]; G.from(sp, { yPercent: 110, duration: 0.7, stagger: 0.025, ease: 'power4.out', scrollTrigger: { trigger: h, start: 'top 94%', once: true } }); });
     }
   };
@@ -1036,12 +1056,15 @@ function buildStory(st) {
   const why = el('div', 'why'), box = el('div'), p = el('p', 'cap');
   p.append(el('span', 'hl', st.w)); box.append(el('p', 'tag', 'Why it matters'), p); why.append(emo('span', '', st.e), box); art.append(why);
   watch({ node: why, keep: true, onShow() { if (!S.read.has(st.id)) finish(st); } });
-  const on = el('div', 'onward'), n = nextOf(st);
-  if (n) {
-    const b = el('button', 'nextcard'); b.type = 'button'; const t = el('span');
-    t.append(el('small', null, P.list === S.shuffle ? 'Next random story' : 'Next story'), el('b', null, n.t)); b.append(t, emo('span', '', n.e));
-    b.addEventListener('click', () => vt(() => openStory(n.id, undefined, P.list))); on.append(b);
-  }
+  const on = el('div', 'onward'), n = nextOf(st), others = S.stories.filter((x) => x !== st && x !== n && !P.list.includes(x));
+  const fresh = others.filter((x) => !S.read.has(x.id)), pool = fresh.length ? fresh : others, r = pool[Math.floor(Math.random() * pool.length)];
+  const card = (x, line, cls, list) => {
+    const b = el('button', 'nextcard' + cls), t = el('span'); b.type = 'button';
+    t.append(el('small', null, line), el('b', null, x.t)); b.append(t, emo('span', '', x.e));
+    b.addEventListener('click', () => vt(() => openStory(x.id, undefined, list))); on.append(b);
+  };
+  if (n) card(n, 'More from ' + P.name, '', P.list);
+  if (r) card(r, 'Try something random', ' alt');
   const back = el('button', 'btn', 'All stories'); back.type = 'button'; back.addEventListener('click', closeStory); on.append(back);
   art.append(on); reel.append(art);
   if (G && window.ScrollTrigger) {
@@ -1072,7 +1095,10 @@ function openStory(id, opener, list) {
   const st = S.byId[id]; if (!st) return;
   clearReel();
   P.open = true; if (opener) P.opener = opener;
-  P.list = list && list.includes(st) ? list : homeList(st); P.cur = st;
+  // stay on the shelf the reader came from; search results and shorts fall back to the story's own shelf
+  const shelf = SHELVES.find((x) => list && x.list === list && list.includes(st));
+  P.list = shelf ? list : homeList(st); P.cur = st;
+  P.name = shelf ? shelf.n : st.c === 'SS' ? st.st : CATS[st.c].n;
   $('#player').hidden = false; document.documentElement.classList.add('lock');
   $('#pTag').textContent = st.t;
   $('#pSave').setAttribute('aria-pressed', String(S.saved.has(st.id))); $('#pSave').textContent = S.saved.has(st.id) ? 'Saved' : 'Save';
@@ -1103,8 +1129,8 @@ reel.addEventListener('scroll', () => { if (depthQueued || REDUCED) return; dept
 function closeStory() {
   if (!P.open) return;
   P.open = false; P.cur = null; clearReel();
-  $('#player').hidden = true; document.documentElement.classList.remove('lock');
-  if (location.hash.startsWith('#s-')) location.hash = 'stories';
+  $('#player').hidden = true; if (!SH.open) document.documentElement.classList.remove('lock');
+  if (location.hash.startsWith('#s-')) location.hash = SH.open ? 'shorts' : 'stories';
   renderStats(); render();
   if (P.opener && P.opener.isConnected) P.opener.focus({ preventScroll: true });
 }
@@ -1116,11 +1142,11 @@ $('#pSave').addEventListener('click', () => {
   store.set('saved', [...S.saved]);
   $('#pSave').setAttribute('aria-pressed', String(on)); $('#pSave').textContent = on ? 'Saved' : 'Save';
 });
-document.addEventListener('keydown', (e) => { if (P.open && e.key === 'Escape') closeStory(); });
+document.addEventListener('keydown', (e) => { if (P.open && e.key === 'Escape') { e.preventDefault(); closeStory(); } });
 function fromHash() {
   const m = location.hash.match(/^#s-([a-z0-9-]+)$/);
   if (m && S.byId[m[1]]) { if (!P.open || !P.cur || P.cur.id !== m[1]) openStory(m[1]); }
-  else if (P.open) closeStory();
+  else { if (P.open) closeStory(); if (location.hash === '#shorts') openShorts(); else if (SH.open) closeShorts(); }
 }
 window.addEventListener('hashchange', fromHash);
 
@@ -1169,7 +1195,7 @@ function shFill(card) {
   pts.forEach((x, i) => { const li = el('li'); li.style.setProperty('--i', i); if (x[0]) li.append(el('b', null, x[0])); li.append(x[1]); list.append(li); const b = el('i'); b.style.setProperty('--i', i); bars.append(b); });
   const act = el('div', 'sh-act');
   const full = el('button', 'btn solid', 'Read the full story'); full.type = 'button';
-  full.addEventListener('click', () => { const pool = SH.pool; closeShorts(); openStory(st.id, undefined, pool); });
+  full.addEventListener('click', () => { openStory(st.id, full); });
   const sv = el('button', 'btn sh-save', S.saved.has(st.id) ? 'Saved' : 'Save'); sv.type = 'button';
   const toggle = (force) => {
     const on = force === true ? true : !S.saved.has(st.id);
@@ -1194,12 +1220,15 @@ function shAdd(n) {
     const card = { el: e, st, live: false }; SH.cards.set(e, card); shReel.append(e); SH.io.observe(e);
   }
 }
+function setTab(on) { $('#tabShorts').setAttribute('aria-selected', String(on)); $('#tabStories').setAttribute('aria-selected', String(!on)); }
 function openShorts(opener) {
+  if (SH.open) return;
   const pool = S.stories.slice();
   for (let i = pool.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [pool[i], pool[j]] = [pool[j], pool[i]]; }
   pool.sort((a, b) => S.read.has(a.id) - S.read.has(b.id));
   if (!pool.length) return;
-  SH.open = true; SH.pool = pool; S.shuffle = pool; SH.cards = new Map(); SH.seen = 0; SH.opener = opener;
+  setTab(true); if (location.hash !== '#shorts') location.hash = 'shorts';
+  SH.open = true; SH.pool = pool; SH.cards = new Map(); SH.seen = 0; SH.opener = opener;
   shReel.replaceChildren(); $('#shorts').hidden = false; document.documentElement.classList.add('lock');
   SH.io = new IntersectionObserver((entries) => {
     entries.forEach((en) => {
@@ -1211,14 +1240,15 @@ function openShorts(opener) {
   shAdd(3); shReel.scrollTop = 0; shReel.focus({ preventScroll: true });
 }
 function closeShorts() {
-  if (!SH.open) return; SH.open = false;
+  if (!SH.open) return; SH.open = false; setTab(false); if (location.hash === '#shorts') location.hash = 'stories';
   SH.cards.forEach(shEmpty); if (SH.io) SH.io.disconnect(); shReel.replaceChildren();
   $('#shorts').hidden = true; document.documentElement.classList.remove('lock'); render();
   if (SH.opener && SH.opener.isConnected) SH.opener.focus({ preventScroll: true });
 }
-$('#shClose').addEventListener('click', closeShorts);
+$('#tabShorts').addEventListener('click', () => { if (!SH.open) openShorts(); });
+$('#tabStories').addEventListener('click', () => { if (SH.open) closeShorts(); else window.scrollTo({ top: 0, behavior: REDUCED ? 'auto' : 'smooth' }); });
 document.addEventListener('keydown', (e) => {
-  if (!SH.open) return;
+  if (!SH.open || P.open || e.defaultPrevented) return;
   const go = (d) => shReel.scrollBy({ top: d * shReel.clientHeight, behavior: REDUCED ? 'auto' : 'smooth' });
   if (e.key === 'Escape') closeShorts();
   else if (e.key === 'ArrowDown' || e.key === ' ' || e.key === 'PageDown') { e.preventDefault(); go(1); }

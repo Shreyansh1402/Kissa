@@ -21,7 +21,9 @@ const CATS = ['IN', 'SS', 'PO', 'WO', 'IR', 'GE', 'EC', 'ST', 'VE'];
 // which state a story belongs to, read from its place
 const STATE_RULES = [[/Uttar Pradesh|^Agra$|Fatehpur Sikri/, 'Uttar Pradesh'], [/Uttarakhand|Dehradun/, 'Uttarakhand'], [/Maharashtra|Bombay|Mumbai|^Pune$/, 'Maharashtra'], [/West Bengal|Bengal|Calcutta/, 'West Bengal'],
   [/Bihar|Pataliputra|Patna/, 'Bihar'], [/Odisha/, 'Odisha'], [/Delhi/, 'Delhi'], [/Tamil Nadu/, 'Tamil Nadu'], [/Karnataka/, 'Karnataka'], [/Kerala/, 'Kerala'], [/Gujarat/, 'Gujarat'], [/Rajasthan|^Jaipur$/, 'Rajasthan'],
-  [/Haryana/, 'Haryana'], [/Punjab/, 'Punjab'], [/Himachal/, 'Himachal Pradesh'], [/Jharkhand/, 'Jharkhand'], [/Assam/, 'Assam'], [/Meghalaya/, 'Meghalaya'], [/Andhra/, 'Andhra Pradesh'], [/Madhya Pradesh/, 'Madhya Pradesh']];
+  [/Haryana/, 'Haryana'], [/Punjab/, 'Punjab'], [/Himachal/, 'Himachal Pradesh'], [/Jharkhand/, 'Jharkhand'], [/Assam/, 'Assam'], [/Meghalaya/, 'Meghalaya'], [/Andhra/, 'Andhra Pradesh'], [/Madhya Pradesh/, 'Madhya Pradesh'],
+  [/Telangana/, 'Telangana'], [/, Goa$/, 'Goa'], [/Chhattisgarh/, 'Chhattisgarh'], [/Sikkim/, 'Sikkim'], [/Arunachal/, 'Arunachal Pradesh'], [/Nagaland/, 'Nagaland'], [/Manipur/, 'Manipur'], [/Mizoram/, 'Mizoram'], [/Tripura/, 'Tripura'],
+  [/Jammu/, 'Jammu and Kashmir'], [/Ladakh/, 'Ladakh'], [/Andaman/, 'Andaman and Nicobar'], [/Puducherry/, 'Puducherry'], [/Lakshadweep/, 'Lakshadweep']];
 const facts = (ctx, raw) => raw.split(';;').map((x) => {
   const m = x.trim().match(/^(\S+)\s+(.+)$/); if (!m) { errors.push(`${ctx}: bad fact "${x}"`); return ['', '', x]; }
   const k = m[2].indexOf(': '); const lead = k > 0 && k < 48 ? m[2].slice(0, k) : '', text = lead ? m[2].slice(k + 2) : m[2];
