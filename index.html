@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Kissa animated history stories</title>
-<meta name="claude:search" content="Kissa is a scroll-through story app that tells incidents from history, geography, polity, economy and science as short animated scenes, in the style of phone reels. Pick a shelf or a state, open an incident, or play Shorts to swipe through random ones, and scroll through a spinning globe, counters, face-offs and cause-and-effect chains. Light pastel panels with indigo ink and a dot-matrix world map. Short-form learning for curious Indian readers.">
+<meta name="claude:search" content="Kissa is a scroll-through story app that tells incidents from history, geography, polity, economy and science as short animated scenes, in the style of phone reels. Pick a shelf or a state, open an incident, or scroll Jhalak, an endless feed of random story glimpses, and scroll through a spinning globe, counters, face-offs and cause-and-effect chains. Light pastel panels with indigo ink and a dot-matrix world map. Short-form learning for curious Indian readers.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anek+Latin:wdth,wght@75..125,300..800&family=Rozha+One&display=swap" rel="stylesheet">
@@ -76,7 +76,7 @@ claude-header.top{display:flex;align-items:center;gap:14px;flex-wrap:wrap;paddin
     <p class="hero-hook" id="heroHook"></p>
     <div class="hero-act">
       <button class="btn solid" id="heroPlay" type="button">Open story</button>
-      <button class="btn" id="surprise" type="button">Watch shorts</button>
+      <button class="btn" id="surprise" type="button">Scroll Jhalak</button>
     </div>
   </div>
   <div class="hero-map mapbox" id="heroMap" aria-hidden="true"></div>
@@ -254,11 +254,7 @@ claude-header.top{display:flex;align-items:center;gap:14px;flex-wrap:wrap;paddin
 .tabs button{border:0;background:none;border-radius:99px;min-height:46px;padding:0 24px;font:600 16px/1 var(--body);color:var(--mute);white-space:nowrap;transition:background .25s,color .25s}
 .tabs button[aria-selected="true"]{background:var(--ink);color:#fff}
 .app{padding-bottom:110px}
-.shorts{padding-bottom:78px}
 .player{z-index:70}
-.sh-reel{height:100%;width:min(100%,calc((100dvh - 78px)*.6))}
-.sh-top{width:min(100%,calc((100dvh - 78px)*.6))}
-@media (min-width:700px){.sh-reel{height:min(100%,860px)}.shorts{padding-top:14px}}
 .onward{grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr))}
 .onward>.btn{grid-column:1/-1}
 .nextcard.alt{background:var(--card);color:var(--ink);box-shadow:var(--clayw)}
@@ -317,6 +313,19 @@ claude-header.top{display:flex;align-items:center;gap:14px;flex-wrap:wrap;paddin
 @keyframes hintb{50%{transform:translateY(-6px)}}
 .sh-heart{position:absolute;left:50%;top:38%;font-size:110px;z-index:5;pointer-events:none;animation:heart .9s cubic-bezier(.2,.9,.3,1.3) both}
 @keyframes heart{0%{transform:translate(-50%,-50%) scale(0) rotate(-20deg);opacity:0}40%{transform:translate(-50%,-50%) scale(1.2) rotate(8deg);opacity:1}100%{transform:translate(-50%,-70%) scale(1);opacity:0}}
+/* Jhalak: one endless scroll of story glimpses, no page snapping */
+.shorts{display:block;padding:0;background:var(--paper)}
+.sh-reel,.sh-top{width:100%}
+.sh-reel{height:100%;border-radius:0;box-shadow:none;scroll-snap-type:none;padding:64px 16px 110px;-webkit-overflow-scrolling:touch}
+.sh-top{top:12px;justify-content:center}
+.sh{height:auto;min-height:430px;width:100%;max-width:560px;margin:0 auto 22px;border-radius:30px;padding:0 20px 24px;grid-template-rows:auto auto;cursor:pointer;container-type:inline-size;
+  box-shadow:0 22px 36px -18px color-mix(in srgb,var(--c) 45%,transparent),inset 0 -6px 0 rgba(25,28,79,.05)}
+.sh-vis{height:230px;margin:0 -20px}
+.sh-hook{font-size:clamp(28px,8cqw,42px)}
+.sh-bars{display:none}
+.sh-pts li{animation-delay:calc(.35s + var(--i)*.22s)}
+.sh-act{animation-delay:1s}
+.sh-title{animation-delay:.3s}
 
 /* pictures: drifting copies, a medallion, props around it, a corner sticker */
 .floaters{position:absolute;inset:0;pointer-events:none}
@@ -475,10 +484,10 @@ claude-header.top{display:flex;align-items:center;gap:14px;flex-wrap:wrap;paddin
   <div class="reel" id="reel" tabindex="0" aria-label="Story, scroll to read"></div>
 </div>
 
-<nav class="tabs" role="tablist" aria-label="Kissa"><button type="button" role="tab" id="tabStories" aria-selected="true">Stories</button><button type="button" role="tab" id="tabShorts" aria-selected="false">Shorts</button></nav>
-<div class="shorts" id="shorts" role="tabpanel" aria-label="Shorts" hidden>
-  <div class="sh-top"><span id="shCount">1 in a row</span></div>
-  <div class="sh-reel" id="shReel" tabindex="0" aria-label="Shorts, swipe up for the next"></div>
+<nav class="tabs" role="tablist" aria-label="Kissa"><button type="button" role="tab" id="tabStories" aria-selected="true">Kisse</button><button type="button" role="tab" id="tabShorts" aria-selected="false">Jhalak</button></nav>
+<div class="shorts" id="shorts" role="tabpanel" aria-label="Jhalak, glimpses of stories" hidden>
+  <div class="sh-top"><span id="shCount">1 glimpse</span></div>
+  <div class="sh-reel" id="shReel" tabindex="0" aria-label="Jhalak, an endless scroll of story glimpses"></div>
 </div>
 
 <script src="vendor/gsap.min.js"></script>
@@ -1065,7 +1074,7 @@ function buildStory(st) {
   };
   if (n) card(n, 'More from ' + P.name, '', P.list);
   if (r) card(r, 'Try something random', ' alt');
-  const back = el('button', 'btn', 'All stories'); back.type = 'button'; back.addEventListener('click', closeStory); on.append(back);
+  const back = el('button', 'btn', SH.open ? 'Back to Jhalak' : 'All stories'); back.type = 'button'; back.addEventListener('click', closeStory); on.append(back);
   art.append(on); reel.append(art);
   if (G && window.ScrollTrigger) {
     // each picture frame is scrubbed through its tilt by the scroll position, with a little lag for smoothness
@@ -1204,15 +1213,16 @@ function shFill(card) {
     if (on) { const h = emo('span', 'sh-heart', '\u2764\ufe0f'); e.append(h); setTimeout(() => h.remove(), 900); burst(e, ['#ff4d6d', '#ffb3c1', '#fff'], 26, true); }
   };
   sv.addEventListener('click', () => toggle());
-  e.ondblclick = (ev) => { if (!ev.target.closest('button')) toggle(true); };
+
   act.append(full, sv);
+  e.onclick = (ev) => { if (!ev.target.closest('button')) vt(() => openStory(st.id, full)); };
   body.append(el('p', 'tag', label(st)), hook, title, bars, list, act);
-  e.replaceChildren(vis, body, el('div', 'sh-cue', 'Swipe up'));
+  e.style.minHeight = ''; e.replaceChildren(vis, body);
   e.classList.add('live');
   burst(vis, [CATS[st.c].c, CATS[st.c].b, '#191c4f'], 30);
-  if (!card.counted) { card.counted = true; SH.seen++; const k = $('#shCount'); k.textContent = SH.seen + ' in a row'; k.classList.remove('bump'); void k.offsetWidth; k.classList.add('bump'); if (SH.seen % 5 === 0) burst($('#shorts'), ['#ffb224', '#ff7fb4', '#6ad4f8', '#b6e255'], 70, true); }
+  if (!card.counted) { card.counted = true; SH.seen++; const k = $('#shCount'); k.textContent = SH.seen + (SH.seen === 1 ? ' glimpse' : ' glimpses'); k.classList.remove('bump'); void k.offsetWidth; k.classList.add('bump'); if (SH.seen % 5 === 0) burst($('#shorts'), ['#ffb224', '#ff7fb4', '#6ad4f8', '#b6e255'], 70, true); }
 }
-function shEmpty(card) { if (!card.live) return; card.live = false; if (card.clean) card.clean(); card.clean = null; card.el.classList.remove('live'); card.el.replaceChildren(); card.el.ondblclick = null; }
+function shEmpty(card) { if (!card.live) return; card.live = false; if (card.clean) card.clean(); card.clean = null; card.el.style.minHeight = card.el.offsetHeight + 'px'; card.el.classList.remove('live'); card.el.replaceChildren();  }
 function shAdd(n) {
   for (let k = 0; k < n; k++) {
     const st = SH.pool[SH.cards.size % SH.pool.length]; if (!st) return;
@@ -1233,11 +1243,11 @@ function openShorts(opener) {
   SH.io = new IntersectionObserver((entries) => {
     entries.forEach((en) => {
       const card = SH.cards.get(en.target); if (!card) return;
-      if (en.intersectionRatio >= 0.6) { shFill(card); if ([...SH.cards.keys()].indexOf(en.target) >= SH.cards.size - 2) shAdd(3); }
+      if (en.isIntersecting) { shFill(card); if ([...SH.cards.keys()].indexOf(en.target) >= SH.cards.size - 3) shAdd(4); }
       else if (!en.isIntersecting) shEmpty(card);
     });
-  }, { root: shReel, threshold: [0, 0.6] });
-  shAdd(3); shReel.scrollTop = 0; shReel.focus({ preventScroll: true });
+  }, { root: shReel, rootMargin: '-30px 0px 60px 0px', threshold: 0 });
+  shAdd(5); shReel.scrollTop = 0; shReel.focus({ preventScroll: true });
 }
 function closeShorts() {
   if (!SH.open) return; SH.open = false; setTab(false); if (location.hash === '#shorts') location.hash = 'stories';
@@ -1249,10 +1259,7 @@ $('#tabShorts').addEventListener('click', () => { if (!SH.open) openShorts(); })
 $('#tabStories').addEventListener('click', () => { if (SH.open) closeShorts(); else window.scrollTo({ top: 0, behavior: REDUCED ? 'auto' : 'smooth' }); });
 document.addEventListener('keydown', (e) => {
   if (!SH.open || P.open || e.defaultPrevented) return;
-  const go = (d) => shReel.scrollBy({ top: d * shReel.clientHeight, behavior: REDUCED ? 'auto' : 'smooth' });
   if (e.key === 'Escape') closeShorts();
-  else if (e.key === 'ArrowDown' || e.key === ' ' || e.key === 'PageDown') { e.preventDefault(); go(1); }
-  else if (e.key === 'ArrowUp' || e.key === 'PageUp') { e.preventDefault(); go(-1); }
 });
 
 /* ---------- controls ---------- */
