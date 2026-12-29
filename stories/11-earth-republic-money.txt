@@ -1,0 +1,361 @@
+// Earth, republic, money
+
+#pangaea|When all the land was one|-300000000:300 million years ago|GE|World|10,0,120|🧩|A weatherman solved the jigsaw and was laughed at for it.
+B|🧩 🌍 🤔|A map that fits|In 1912 Alfred Wegener points out that Africa and South America fit together. So do their rocks and fossils.
+B|🦎 🌿 🌊|The swimmer that couldn't|Fossils of a small freshwater reptile, Mesosaurus, turn up only in Brazil and southern Africa. It could not have crossed an ocean.
+B|😂 🧊 🕯️|Laughed at|He could not explain what moved the continents. He died in Greenland in 1930, still mocked.
+C|Ocean floors mapped, 1950s>New crust found at ridges>Seabed seen to spread>Plate tectonics accepted, 1960s|Proved right::The answer was at the bottom of the sea.
+F|🐢 Speed: The Atlantic widens by about 2.5 cm a year, as fast as fingernails grow.;;🇮🇳 India's past: It once lay beside Antarctica and Madagascar.
+W|It is the one idea that explains earthquakes, volcanoes and mountains together.
+
+#ring-of-fire|The ring that shakes the world|1960|GE|Pacific Ocean|5,175,130|🌋|Ninety per cent of earthquakes happen along one horseshoe.
+N|40000|kilometres around the Pacific|Home to about 90 per cent of the world's earthquakes and most of its active volcanoes.
+C|Heavy ocean plate meets land>Dives beneath it>Rock melts>Magma rises as volcanoes|Subduction::Stuck plates that slip suddenly make the biggest quakes.
+N|9.5|magnitude: Chile, 1960|The strongest quake ever recorded. Its tsunami killed people in Japan almost a day later.
+B|🏗️ 🇯🇵 🏮|Living with it|Japanese towers sit on rubber pads and swinging weights, and schools drill every year.
+F|🌊 Deepest point: The Mariana Trench, nearly 11 km down, is part of the ring.
+W|Earthquakes do not kill as many people as badly built houses do.
+
+#bhuj-earthquake|The Republic Day earthquake|2001|GE|Bhuj, Gujarat|23.42,70.23|🏚️|Children were marching with flags when the ground moved.
+B|🇮🇳 🏫 ⏰|8:46 am, 26 January 2001|A 7.7 quake hits Kutch during school parades. In Anjar a whole procession of children is buried in a narrow lane.
+N|20000|dead, roughly|About four lakh homes were destroyed, and buildings fell as far away as Ahmedabad.
+B|🌍 🤔 ⚠️|Far from the edge|Kutch is hundreds of km from a plate boundary. Old faults inside the plate can still slip.
+C|State disaster authority>Owners rebuild their own homes>Quake-safe design rules>National law in 2005|What it built::Kutch's recovery is studied around the world.
+F|🛖 The round house: Traditional circular bhungas mostly survived.
+W|India moved from handing out relief after disasters to planning before them.
+
+#western-ghats|The hills older than the Himalaya|-150000000:150 million years ago|GE|Western Ghats|13.0,75.4,18|🏞️|They decide where it rains in half of India.
+C|Moist sea wind hits the wall>Air rises and cools>Heavy rain on the west>Dry land behind|The rain wall::Agumbe gets over 7,000 mm a year. Parts of the plateau behind get under 600.
+N|1600|kilometres long|From Gujarat to Kanyakumari, broken by the Palakkad Gap, through which wind and trade pass.
+B|🐸 🌺 🐒|Found nowhere else|Purple frogs that live underground, lion-tailed macaques and kurinji flowers that bloom every 12 years.
+B|⛏️ 📋 😟|The argument|The Gadgil report of 2011 asked for strict protection. States called it anti-development. Deadly landslides in Wayanad in 2024 revived the debate.
+F|💧 Source: The Godavari, Krishna and Kaveri all rise here and flow east.;;🏅 World Heritage: Listed in 2012.
+W|A quarter of a billion people drink water that begins in these hills.
+
+#kosi-river|The river that will not stay put|2008|GE|Supaul, Bihar|26.12,86.6|🌊|It once moved 120 km sideways.
+B|🏔️ 🟤 🌊|Too much mud|The Kosi drops down from the Himalaya carrying a vast load of silt. On flat land it dumps it, blocks itself and finds a new path.
+N|120|km shifted west in about 250 years|Whole districts were once riverbed.
+C|18 August 2008: bank breaks at Kusaha>River returns to an old channel>30 lakh people flooded>No flood year, just neglect|The breach::The flow was well below what the wall was built for.
+A|🧱 1950s·embankments promise safety|📈 Since·riverbed rises between them|Walls trap the silt, so the river now runs higher than the land outside.
+F|😢 Its name: It is called the sorrow of Bihar.
+W|It asks whether rivers should be walled in or given room.
+
+#chilika|The lake that is half sea|1981|GE|Chilika, Odisha|19.72,85.32|🐬|A lagoon was dying. Engineers cut a new mouth and it came back.
+B|🌊 💧 🧂|Neither fresh nor salt|It is Asia's largest brackish lagoon, fed by rivers and by the sea. Its size changes with the monsoon.
+B|🦩 ✈️ ❄️|Winter guests|Up to ten lakh birds arrive from Siberia, Mongolia and the Caspian.
+C|Silt chokes the mouth>Water turns fresh>Weeds spread, fish vanish>New mouth cut, 2000>Fish and dolphins recover|The rescue::Chilika was the first site in Asia removed from the global list of wetlands in danger.
+B|🐬 🎣 🤝|Fishing partners|Fishermen say the Irrawaddy dolphins drive fish towards their nets.
+F|📜 First: In 1981 it became one of India's first two Ramsar wetlands.;;🏝️ Bird villages: Residents of Mangalajodi gave up poaching to become guides.
+W|It is a rare case of an ecosystem repaired on purpose.
+
+#lonar|The lake made in seconds|-50000:50,000 years ago|GE|Lonar, Maharashtra|19.98,76.51|☄️|A rock from space punched a hole in the Deccan.
+N|1.8|kilometres wide|The rim is almost a perfect circle and the lake lies about 140 metres below it.
+B|☄️ 💥 🪨|How we know|Scientists found glass and shocked minerals that form only under a huge impact.
+B|🧪 🦠 🔴|A lake on another planet|The water is salty and as alkaline as baking soda. In June 2020 it turned pink overnight, probably because of salt-loving microbes.
+B|🌕 🔬 🚀|Practice for the Moon|It is among the few craters on Earth in basalt, the same kind of rock as on the Moon and Mars.
+F|🛕 The legend: Vishnu is said to have crushed the demon Lonasura here.;;🔎 Age: Dates range from about 50,000 years to over 500,000.
+W|It lets scientists study the Moon without leaving Maharashtra.
+
+#sahara-green|When the Sahara was green|-8000:8,000 years ago|GE|Sahara|23,10,60|🦛|There were hippos where there is now only sand.
+B|🦛 🎨 🏊|Swimmers in the desert|Rock paintings deep in the Sahara show cattle, hippos and people who seem to be swimming.
+C|Earth's tilt wobbles>Summers get stronger in the north>Monsoon moves over the Sahara>Lakes and grass appear|Why it bloomed::It happens again and again over tens of thousands of years.
+A|🌿 Until about 5,000 years ago·lakes and herds|🏜️ After·desert|People moved to the Nile, and some link that to the rise of Egypt.
+B|💨 🌳 🌎|Dust that feeds a forest|Each year winds carry dust from an old Saharan lakebed to the Amazon, bringing the phosphorus its trees need.
+F|🐳 Older still: Whale skeletons lie in Egypt's desert, from a sea 40 million years ago.
+W|Climate can change a continent, and people have always moved because of it.
+
+#amazon|The forest that makes its own rain|2019|GE|Amazon, Brazil|-4,-62,50|🌳|A river in the sky flows above the river on the ground.
+N|10|per cent of all known species|It also holds hundreds of billions of trees, by estimate 390 billion.
+C|Trees drink ground water>Leaves release vapour>Vapour forms clouds>Rain falls again inland|Flying rivers::They water farms as far as Argentina.
+B|🫁 🤔 🌊|Not really the lungs|The forest uses up most of the oxygen it makes. Its true value is storing carbon and moving water. Much of our oxygen comes from ocean plankton.
+B|🔥 🐄 ⚠️|The tipping point|About 17 per cent is gone, mostly for cattle. Scientists fear that beyond 20 to 25 per cent large areas could dry into savanna.
+F|🏹 Hidden people: Around a hundred groups live without contact with outsiders.;;🌊 The river: It carries more water than the next seven largest combined.
+W|Losing it would change the weather for everyone.
+
+#antarctica-treaty|The continent nobody owns|1959|GE|Antarctica|-78,20,60|🐧|No army, no mines, no country.
+B|🏃 🚩 🕯️|The race, 1911|Roald Amundsen reached the Pole first with dogs. Robert Scott arrived 34 days later and died on the way back, 18 km from food.
+B|📜 🕊️ 🔬|The Antarctic Treaty|In the middle of the Cold War twelve countries agreed to use it only for peace and science and to freeze all claims.
+N|70|per cent of the world's fresh water|Locked in ice up to nearly 5 km thick. If it all melted, the sea would rise about 58 metres.
+B|🇮🇳 🏠 ❄️|India on the ice|India sent its first expedition in 1981. It now runs two stations, Maitri and Bharati.
+F|🏜️ A desert: It is the driest continent as well as the coldest.;;⛏️ No mining: A ban agreed in 1991 has no end date.
+W|It is the best example of countries choosing not to fight over land.
+
+#dead-sea|The lake you cannot sink in|2000:Today|GE|Dead Sea|31.5,35.48,10|🧂|It is the lowest place on land, and it is getting lower.
+N|430|metres below sea level|The shore is the lowest dry land on Earth.
+C|River Jordan flows in>No river flows out>Desert sun dries it>Salt stays behind|Why so salty::It is nearly ten times saltier than the ocean, so the body floats.
+B|📉 🚰 🕳️|Vanishing|Israel, Jordan and Syria take most of the Jordan's water. The lake falls by about a metre a year.
+B|🕳️ 🚗 ⚠️|Holes in the ground|As it retreats, fresh water dissolves buried salt and the ground gives way. There are thousands of sinkholes.
+F|📜 The scrolls: In 1947 a shepherd boy threw a stone into a cave nearby and found 2,000-year-old Bible manuscripts.
+W|It shows how shared rivers fail when everyone takes and nobody gives.
+
+#panama-canal|The shortcut that cost 25,000 lives|1914|GE|Panama|9.08,-79.68,30|🚢|Ships climb a staircase of water over a mountain.
+B|🇫🇷 🦟 ⚰️|France fails, 1881 to 1889|The builder of Suez tried a sea-level canal. Mud, bankruptcy, malaria and yellow fever killed some 22,000 workers.
+B|🦟 🔬 🧹|The real enemy|American doctors proved mosquitoes carried the diseases. They drained pools and screened windows, and only then could digging succeed.
+C|Ship enters a lock>Water fills it by gravity>Ship rises 26 metres>Crosses a lake>Steps down again|How it works::No pumps. Each crossing uses about 20 crore litres of fresh water.
+N|13000|kilometres saved|For a ship from New York to San Francisco, no longer going round Cape Horn.
+F|🏳️ Handover: The US gave the canal to Panama on the last day of 1999.;;🌧️ Drought: Low rain in 2023 forced long queues.
+W|It is geography rewritten by engineering, and medicine made it possible.
+
+#krakatoa|The loudest sound ever heard|1883|GE|Krakatoa, Indonesia|-6.1,105.42,40|🌋|People heard it nearly 5,000 km away.
+B|🌋 💥 👂|27 August 1883|The island blew apart. On Rodrigues in the Indian Ocean, a policeman noted what he took for distant guns.
+N|36000|dead, most by tsunami|Waves up to 30 metres high swept the coasts of Java and Sumatra.
+C|Dust circles the globe>Sunlight dims>World cools slightly>Sunsets glow red for months|One volcano, every sky::Some think the blood-red sky in Munch's The Scream recalls it.
+B|📡 🗞️ 🌍|First global news|The telegraph carried the story around the world in hours.
+F|👶 The child: Anak Krakatau rose from the sea in 1927. In 2018 it collapsed and set off another tsunami.
+W|It taught scientists that a volcano can change the climate of the planet.
+
+#year-without-summer|The year summer never came|1816|GE|Tambora, Indonesia|-8.25,118.0,60|🥶|A volcano in Indonesia helped create Frankenstein.
+C|Tambora erupts, April 1815>Ash and gas reach the upper air>Sunlight blocked>Snow in June in America|The biggest eruption in recorded history::It killed some 70,000 or more people nearby.
+B|🌾 📉 🍞|Hunger everywhere|Harvests failed in Europe, China and North America.
+B|🇮🇳 🌧️ 🦠|In India|The monsoon was disturbed, and cholera, once local to Bengal, broke out in 1817 and began to spread across the world.
+B|⛈️ 👩 📖|A horror story contest|Stuck indoors by storms in Switzerland, 18-year-old Mary Shelley began Frankenstein.
+F|🚲 And the bicycle: With oats too costly for horses, a German inventor built a two-wheeled running machine in 1817.
+W|One mountain can touch food, disease and literature on every continent.
+
+#bengal-delta-arsenic|The wells that poisoned a nation|1993|GE|Bangladesh and West Bengal|23.7,89.6,12|🚰|Good intentions dug ten million wells.
+C|Ponds spread cholera>Aid agencies fund tube wells>Millions switch to groundwater>Nobody tests for arsenic|The tragic fix::Child deaths fell, while a slow poison rose.
+B|🖐️ 🔬 😟|Spotted by skin|Dermatologist K. C. Saha in Kolkata noticed odd dark spots on villagers in 1983 and traced them to water.
+N|35|million people exposed, or more|The WHO called it the largest mass poisoning of a population in history.
+B|🔴 🟢 🚰|Paint|Workers tested wells and painted unsafe spouts red and safe ones green.
+F|🏔️ Source: The arsenic is natural and washed down from the Himalaya in river mud.
+W|It shows why solutions must be tested as carefully as problems.
+
+#toba|The eruption that nearly ended us|-74000:74,000 years ago|GE|Lake Toba, Indonesia|2.68,98.88,40|🌋|There is ash from Sumatra in the riverbeds of Andhra.
+N|2800|cubic km of rock and ash|The largest eruption of the last two million years. The hole it left is a lake 100 km long.
+B|🌫️ 🇮🇳 🏺|A blanket over India|Ash fell across the subcontinent. At Jwalapuram in Andhra it lies metres deep in places.
+A|😱 Old idea·humans almost died out|🔎 New evidence·tools above and below the ash|At several sites in India and Africa people seem to have carried on.
+B|🧬 👥 ❓|The bottleneck|Our genes hint that human numbers once shrank badly. Whether Toba was to blame is still argued.
+F|🏝️ In the lake: Samosir island, pushed up by the volcano, is home to the Batak people.
+W|It is a lesson in how science changes its mind when new evidence turns up.
+
+#thar-indira-canal|The river they built in the desert|1958|GE|Bikaner, Rajasthan|28.0,73.3,12|🏜️|Himalayan water flows past sand dunes.
+B|📐 💡 👨|One engineer's idea|Kanwar Sain proposed in 1948 to bring water from Punjab's rivers to the Thar.
+N|650|kilometres of main canal|It starts at Harike in Punjab, where the Beas meets the Sutlej, and runs to near Jaisalmer.
+A|🐪 Before·one poor crop in a good year|🌾 After·wheat, mustard, cotton|Towns grew where people once walked miles for a pot.
+C|Too much watering>Water table rises>Salt comes up>Fields turn white|The price::Malaria and waterlogging also came with the water.
+F|🐫 Camels: Fewer are needed, and their numbers have crashed.;;🏷️ The name: It was renamed after Indira Gandhi in 1984.
+W|Water can make a desert bloom, and also ruin it if there is no drain.
+
+#cyclone-odisha|The state that learned to beat cyclones|1999|GE|Paradip, Odisha|20.32,86.61|🌀|Ten thousand dead in 1999. Sixty-four in 2019.
+B|🌀 🌊 😢|October 1999|A super cyclone hits with winds near 260 km an hour. The sea rushes over 20 km inland. Nearly 10,000 die.
+C|Shelters every few km>Volunteers in each village>Sirens and text messages>Evacuate early, every time|Zero casualty::The aim is to leave no one behind, even if the storm misses.
+N|1200000|people moved in 48 hours|Before Cyclone Fani in May 2019, one of the largest evacuations in history. The UN praised it.
+R|1999 deaths:9900;Phailin 2013:45;Fani 2019:64|Similar storms, different results::Rounded figures.
+F|👩 Trainers: Women's groups run many of the shelters.
+W|It is the best proof in India that preparation beats relief.
+
+#rain-shadow|Why there is a hole in the monsoon|1972|GE|Marathwada, Maharashtra|18.9,75.8,10|🌵|It rains heavily 150 km away. Here, nothing.
+C|Clouds climb the Western Ghats>Drop their rain on the coast>Cross over dry>Marathwada stays thirsty|Rain shadow::It gets a fraction of what the Konkan does.
+B|🌾 💧 😟|A thirsty crop|Sugarcane covers a small part of Maharashtra's farmland but drinks most of its irrigation water.
+B|🚂 🚰 🏙️|Water by train, 2016|Jaldoot trains carried water over 300 km to the city of Latur.
+B|🏘️ 🌳 💰|Hiware Bazar|One village dug trenches, banned borewells for farming and water-hungry crops, and went from poverty to dozens of rupee millionaires.
+F|👷 1972: A terrible drought led Maharashtra to start guaranteed public work, the model for India's rural jobs law.
+W|Drought is made by weather, but water scarcity is made by choices.
+
+#great-barrier-reef|The animal you can see from space|1981|GE|Great Barrier Reef|-18.3,147.7,30|🪸|It is not a rock. It is alive.
+N|2300|kilometres long|Built by coral polyps, animals mostly smaller than a grain of rice.
+H|🪸 Coral·gives shelter|🟢 Algae·give food and colour|Partners::The algae live inside the coral and feed it with sunlight.
+C|Sea gets 1 degree too warm>Coral throws out its algae>Turns white>Starves if heat lasts|Bleaching::Mass bleaching has hit the reef again and again since 1998.
+B|🇮🇳 🏝️ 🐠|India's reefs|Lakshadweep, the Andamans, the Gulf of Mannar and the Gulf of Kutch have reefs too, and they are bleaching as well.
+F|🌕 One night: After a full moon each spring, corals across the reef release their eggs together.;;🐟 A quarter: Reefs cover under one per cent of the sea floor and support about a quarter of sea life.
+W|Reefs feed and protect hundreds of millions of people, and are first to suffer as seas warm.
+
+#cheetah-return|The cat that came back by plane|2022|GE|Kuno, Madhya Pradesh|25.75,77.2|🐆|India lost its cheetahs, then flew in new ones.
+B|🐆 👑 🔫|The last three|The Maharaja of Koriya is believed to have shot India's last three cheetahs in 1947. The animal was declared extinct here in 1952.
+M|~-22.56,17.08,Namibia;26.22,78.18,Gwalior;25.75,77.2,Kuno|17 September 2022::Eight cheetahs flew in from Namibia, the first large meat-eater ever moved between continents to live wild.
+B|😢 🐾 👶|Deaths and births|Several adults and cubs died of infection, heat and fights. Cubs have also been born and grown up here.
+V|👍 For·saves grasslands as well|👎 Against·too little space, wrong subspecies|Scientists remain split.
+F|📜 A Sanskrit name: Cheetah comes from chitraka, the spotted one.;;👑 Akbar's pets: He is said to have kept a thousand for hunting.
+W|It is a bold experiment in putting back what people destroyed.
+
+#project-tiger|From 1,800 tigers back to 3,600|1973|GE|Corbett, Uttarakhand|29.53,78.77|🐅|A census in 1972 shocked the country.
+R|1972:1827;2006:1411;2014:2226;2022:3682|Counting stripes::Methods changed over time, so early numbers are rough.
+C|Hunting banned, 1972>Nine reserves, 1973>Poachers empty Sariska, 2004>Camera traps and stricter law|Two rescues::Every tiger in Sariska had been killed before officials admitted it.
+B|📸 🔢 🐅|Like fingerprints|No two tigers share a pattern of stripes, so software identifies each from photographs.
+B|🏘️ 🌳 😔|The human side|Villages were moved out of the forest, not always fairly or willingly.
+F|🌍 Share: India holds about three-quarters of the world's wild tigers.;;📖 Jim Corbett: India's oldest national park is named after the hunter who became a protector.
+W|Protecting one animal at the top protects forests and rivers beneath it.
+
+#coastline-longer|Why India's coast grew overnight|2024|GE|Indian coast|15,80,34|🏖️|Nothing moved, but it got 48 per cent longer.
+R|Old figure, km:7516;New figure, km:11098|Measured again::Officials recalculated using much more detailed maps.
+B|📏 〰️ 🤔|The ruler problem|A long ruler skips small bays. A short one follows every curve. The shorter the ruler, the longer the coast.
+B|♾️ ❄️ 🧮|Endless|Benoit Mandelbrot asked in 1967 how long the coast of Britain is. His answer, that it depends, led to fractals.
+C|More detail>More bays and creeks counted>Longer coast|Same land::West Bengal's figure jumped most, because of its many creeks.
+F|🗺️ Neighbours too: Land borders between countries are often reported with different lengths by each side.
+W|Even simple facts depend on how you choose to measure.
+
+#universal-franchise|Votes for women, from day one|1950|PO|New Delhi|28.61,77.21|🗳️|Indian women could vote before Swiss women.
+L|1893:New Zealand;1928:Britain, on equal terms;1950:India, from day one;1971:Switzerland|When women could vote nationally::France waited until 1944.
+B|📜 👩 💬|It was demanded|Sarojini Naidu and other women had pressed for it since 1917. The Constituent Assembly agreed to a vote for every adult.
+B|😟 📚 🤔|The doubters|Critics said a country with under 20 per cent literacy was not ready. Rajendra Prasad trusted the good sense of ordinary people.
+A|👵 1962·47 in 100 women voted|👩 2019·women matched men|By 2019 women's turnout was slightly higher than men's.
+F|🔢 Age: It was 21 until 1989, when it became 18.
+W|India did in one stroke what took older democracies a century or more.
+
+#shah-bano|A divorced woman's 180 rupees|1985|PO|Indore, Madhya Pradesh|22.72,75.86|⚖️|One monthly payment shook Indian politics for forty years.
+B|👵 ⚖️ 💔|Shah Bano|A mother of five was divorced after 43 years by her lawyer husband. At 62 she asked for upkeep.
+C|Supreme Court rules for her, 1985>Clerics object>Parliament passes a new law, 1986>Limits what she can claim|Won and lost::The government feared losing Muslim votes.
+B|🔓 🛕 📺|A balancing act|Around the same time the locks of the disputed site at Ayodhya were opened. Many historians link the two.
+A|📜 2001·court reads the new law generously|🚫 2017·instant triple talaq struck down|Shayara Bano's case ended the practice.
+F|🇮🇳 Common code: The Constitution asks the state to try for a uniform civil code. It remains hotly debated.
+W|It sits where gender, faith and votes collide.
+
+#mandal|The report that sat in a drawer|1990|PO|New Delhi|28.61,77.21|📂|It waited ten years, then changed Indian politics in a day.
+C|Commission set up, 1979>Report ready, 1980>Ignored for ten years>V. P. Singh acts, August 1990|27 per cent::Jobs in central government reserved for other backward classes.
+B|🔥 🎓 😢|The streets|Students protested across the north. Rajeev Goswami set himself on fire in Delhi and survived for some years.
+B|⚖️ 📏 5️⃣|Indra Sawhney, 1992|The Supreme Court upheld the quota, capped reservations at 50 per cent and left out the better-off, the creamy layer.
+C|Backward castes organise>New parties rise in UP and Bihar>Coalitions rule Delhi|What followed::Power moved to people who had rarely held it.
+F|🔢 The estimate: The commission used old census data and put these groups at 52 per cent of Indians.;;➕ 2019: A further 10 per cent was added for the poor of other groups.
+W|No single decision has done more to change who governs India.
+
+#president-kalam|The people's president|2002|PO|Rameswaram, Tamil Nadu|9.29,79.31|🚀|A boy who delivered newspapers ends up in the biggest house in India.
+B|📰 🚲 🌊|Rameswaram|The son of a boat owner, he collected newspaper bundles thrown from a moving train to help his family.
+B|🚀 😔 🎉|Failure first|His first satellite launch crashed into the sea in 1979. His boss took the blame before the press. When the next one worked, he let Kalam speak.
+A|🏰 340 rooms·Rashtrapati Bhavan|🧳 Two suitcases·what he arrived with|He is said to have paid for his relatives' stay himself.
+B|🎤 👩‍🎓 🕯️|27 July 2015|He collapsed while giving a lecture to students in Shillong. It was what he loved most.
+F|✍️ Sent back: He returned a bill on MPs holding paid posts, a rare act for a president.;;🏅 Bharat Ratna: Received in 1997, before he was president.
+W|He showed that a ceremonial office can inspire.
+
+#tn-seshan|The officer who made netas afraid|1990|PO|New Delhi|28.62,77.21|📋|He said he ate politicians for breakfast.
+A|📦 Before·booths captured, votes bought|📋 After·rules that were always there, enforced|T. N. Seshan became Chief Election Commissioner in December 1990.
+B|🚫 🎤 💸|What he stopped|Late-night loudspeakers, wall painting, campaigning with official cars, and spending far above the limit.
+C|Demands voter photo cards>Government stalls>He threatens: no cards, no elections>Cards arrive from 1993|The stand-off::He cancelled polls when he smelled fraud.
+B|👥 ⚖️ ✂️|Cut to size|The government added two more commissioners in 1993. The Supreme Court agreed he must share power.
+F|🏅 A prize: He won the Magsaysay Award in 1996.;;🗳️ Defeated: He ran for president in 1997 and lost badly.
+W|An institution is only as strong as the person willing to use it.
+
+#nota-voter|None of the above|2013|PO|New Delhi|28.62,77.24|🙅|India gives voters a button for nobody.
+B|⚖️ 🤫 🗳️|A secret refusal|Earlier, refusing to vote meant telling the officer. In 2013 the Supreme Court said a no should be as secret as a yes.
+A|🤔 What people think·NOTA can win|📋 What happens·the top candidate still wins|Even if it gets the most votes, the next candidate is elected.
+N|60|lakh votes in 2014, roughly|About one per cent of the total. In some seats it has been larger than the winning margin.
+B|🪳 😂 🐄|Older protests|Voters around the world have backed cockroaches, rhinos and film characters to make the same point.
+F|✏️ The symbol: A ballot paper with a black cross.
+W|It gives anger a voice, though not yet a consequence.
+
+#right-to-education|Every child in school, by law|2010|PO|New Delhi|28.61,77.2|🎒|It was promised within ten years. It took sixty.
+L|1911:Gokhale's bill fails;1950:a goal, not a right;1993:court calls it a right;2002:Constitution amended;2010:law in force|A long wait::Gokhale's proposal was voted down in the colonial council.
+B|🎒 6️⃣ 📚|What it says|Free schooling from age 6 to 14, no fees, no tests for entry, and a quarter of private school seats for poorer children.
+A|✅ Won·nearly all children enrolled|❌ Not won·many cannot read well|Surveys find about half of class 5 children struggling with a class 2 text.
+B|🍛 🏫 📈|The meal that filled classrooms|Free school lunches, which began on a large scale in Tamil Nadu, did as much for attendance as any law.
+F|👧 Girls: Bicycles given to schoolgirls in Bihar raised enrolment sharply.
+W|A right on paper starts the work. It does not finish it.
+
+#vishaka|One woman's case protects millions|1997|PO|Bhateri, Rajasthan|26.8,76.0|👩‍⚖️|She stopped a child marriage and paid a terrible price.
+B|👶 💍 ✋|Bhanwari Devi|A village worker in Rajasthan's women's programme, she reported the wedding of a baby girl in 1992. Men from that family gang-raped her in revenge.
+B|⚖️ 😡 📣|Acquitted|In 1995 a court let the accused off, reasoning in part that upper-caste men would not touch her. There was outrage across India.
+C|Women's groups go to Supreme Court>Vishaka guidelines, 1997>Law against workplace harassment, 2013|From one village to every office::Every workplace with ten or more staff must have a complaints committee.
+B|🕯️ ⏳ 👩|Still waiting|Her own appeal has hardly been heard in all these years.
+F|🏅 Honoured: She received a national bravery award in 1994.
+W|The safety of working women in India rests on the courage of a potter's wife.
+
+#anti-defection|Aaya Ram, Gaya Ram|1967|PO|Hassanpur, Haryana|27.97,77.49|🔄|One man switched parties three times in a fortnight.
+B|🔄 😂 🏛️|Gaya Lal|In 1967 this Haryana MLA moved between parties three times within two weeks. A leader joked that Gaya Ram was now Aaya Ram.
+C|Hundreds switch in the late 1960s>State governments keep falling>Law passed, 1985>Switch and lose your seat|The Tenth Schedule::It was the 52nd Amendment.
+A|🚪 One leaves·loses the seat|👥 Two-thirds leave·allowed as a merger|Critics say it stops retail and permits wholesale.
+B|🏨 🚌 📵|Resort politics|Before a crucial vote, parties still lock their MLAs in hotels and take away their phones.
+F|🗣️ A side effect: Members must obey the party whip and rarely vote by conscience.
+W|A law can block one trick and invite a cleverer one.
+
+#telangana-state|How India gets a new state|2014|PO|Hyderabad, Telangana|17.38,78.47|🗺️|Sixty years of protest and one very noisy vote.
+C|Hyderabad joined with Andhra, 1956>Promises on jobs and water broken>Students killed, 1969>New movement, 2001|A forced marriage::A 1955 commission had advised waiting.
+B|🍽️ 🌙 📢|9 December 2009|After K. Chandrashekar Rao's fast, the Centre says at midnight that a state will be formed, then hesitates for years.
+B|🌶️ 🏛️ 😷|Pepper spray, 2014|An MP opposed to the split lets off pepper spray in the Lok Sabha. Live television goes off as the bill passes.
+B|📜 🏛️ ✍️|What the rules say|Article 3 lets Parliament form a state by ordinary majority. The state assembly is asked, but its opinion does not bind.
+F|🏙️ Capital trouble: Andhra lost Hyderabad and is building Amaravati.
+W|It shows how flexible, and how contested, India's map still is.
+
+#section-377|The law from 1861 that fell in 2018|2018|PO|New Delhi|28.62,77.24|🏳️‍🌈|An English law outlived the empire that wrote it.
+B|📜 👑 🚫|Victorian leftovers|Section 377 punished sex against the order of nature. Britain dropped its own version in 1967. India kept it.
+L|2009:Delhi High Court strikes it down;2013:Supreme Court restores it;2017:privacy is a right;2018:struck down for good|Back and forth::The five judges in 2018 were unanimous.
+Q|History owes an apology to the members of this community.|Justice Indu Malhotra, 2018|The petitioners included a dancer, a chef and a journalist.
+A|✅ Legal·same-sex relationships|❌ Not yet·same-sex marriage|In 2023 the court left marriage for Parliament to decide.
+F|🛕 Older India: Texts and temple carvings show same-sex love centuries before the British law.
+W|It shows how courts can protect a minority when elections do not.
+
+#cowrie-money|When shells were money|1700:Until the 1800s|EC|Bengal and the Maldives|15,82,44|🐚|A shell from the Maldives could buy rice in Bengal and people in Africa.
+H|🐚 Maldives·grows the shells|🌾 Bengal·sends rice in return|A strange trade::Cowries were hard to fake, easy to count and nearly indestructible.
+N|5120|cowries to a rupee|Around the 18th century. Taxes were paid in boatloads of them.
+M|~4.17,73.5,Maldives;20.5,87.0,Balasore;51.51,-0.13,London;6.36,2.09,Ouidah|To Africa::Europeans bought cowries in Bengal and used them to buy enslaved people.
+C|British demand silver>Cowrie loses its value>Poor lose their small change|The end::The change hurt Odisha's peasants before the Paika revolt.
+F|🗣️ In our speech: The Hindi phrase phooti kaudi means not even a broken cowrie.
+W|Money is whatever people agree to trust.
+
+#tulip-mania|The flower that cost a house|1637|EC|Haarlem, Netherlands|52.38,4.64,20|🌷|The first famous bubble was planted in a garden.
+C|Tulips arrive from Turkey>Rare striped ones are prized>People trade paper promises>Prices leave reality|Winter 1636::Bulbs were in the ground, so contracts changed hands in taverns.
+N|10|years of a craftsman's wage|About the price of one top bulb at the peak.
+B|📉 🙅 🍺|3 February 1637|At a routine auction in Haarlem nobody bids. Within days the market is gone.
+B|🔎 📚 🤔|Smaller than the legend|Later research found few bankruptcies. Much of the drama came from moral pamphlets.
+F|🦠 A sick flower: The stripes were caused by a virus.
+W|When people buy only because prices are rising, the end is already on the way.
+
+#east-india-company-shares|The company that owned a country|1600|EC|London|51.51,-0.08,60|🏢|It began in a five-window office and ended up with a bigger army than Britain.
+B|📜 👑 🚢|31 December 1600|Queen Elizabeth gives a group of London merchants a monopoly on eastern trade.
+N|260000|soldiers in 1803|A private army::About twice the size of Britain's own army, and mostly Indian sepoys.
+C|Bengal famine, 1770>Company nearly bankrupt>Too big to fail, bailed out>Tea sold cheap in America|The first mega bailout, 1773::That tea ended up in Boston harbour.
+B|🗣️ 💰 📖|Loot|The Hindi word lut entered English in these years.
+F|🏚️ Its end: Dissolved in 1874. An Indian businessman, Sanjiv Mehta, later bought the name and sells tea and biscuits.
+W|It is the original warning about companies that grow stronger than governments.
+
+#hawala|The bank with no building|1:For centuries|EC|Old Delhi, Delhi|28.65,77.23|🤝|Crores cross the world on a phone call and a torn note.
+C|You pay a broker in Dubai>He calls a broker in Kerala>Your family is paid within hours>Brokers settle later|How hawala works::No money actually crosses a border.
+B|💵 ✂️ 🔑|The password|Often the receiver shows a currency note whose serial number was sent in advance.
+A|📜 Old hundi·honest traders' credit|🚫 Modern hawala·illegal in India|Hundis let merchants travel without gold. Today the same method hides black money.
+B|📓 🏛️ 😮|The Jain diaries, 1991|A raid found a list of payments to top politicians by initials. The courts said a diary alone was not proof.
+F|🤝 Why it lasts: It is cheap, quick and works where banks do not.
+W|Trust can move money better than technology, for good and bad ends.
+
+#harshad-mehta|The Big Bull|1992|EC|Dalal Street, Maharashtra|18.93,72.83|🐂|A salesman finds a hole in the banks and pushes the market through it.
+B|🚗 🐂 💰|The rise|Harshad Mehta rose from small jobs to a sea-facing penthouse and a Lexus that made headlines.
+C|Banks lend to each other via brokers>He uses fake receipts>Bank money enters shares>Prices soar|The trick::ACC's share went from about 200 to nearly 9,000 rupees.
+B|📰 👩 💥|23 April 1992|Journalist Sucheta Dalal breaks the story in the Times of India. The market collapses.
+C|SEBI gets real power, 1992>Electronic exchange, 1994>Shares go digital, 1996|What it fixed::Paper and shouting gave way to screens.
+F|🧳 The suitcase: He claimed to have given the Prime Minister one crore in a bag. It was never proved.;;🕯️ The end: He died in custody in 2001.
+W|Every rule in a stock market is the ghost of a scandal.
+
+#demonetisation|The night 86 per cent of cash died|2016|EC|New Delhi|28.61,77.2|💵|At 8 pm the Prime Minister spoke. By midnight your notes were paper.
+B|📺 🌙 💵|8 November 2016|All 500 and 1,000 rupee notes stop being legal. The stated aims are black money, fakes and terror funding.
+N|86|per cent of cash by value|New notes were a different size, so two lakh cash machines had to be adjusted.
+B|🏧 👵 😣|The queues|People stood for hours. Daily wage workers and small traders suffered most, and dozens of deaths were reported.
+A|🤔 Hoped·crores of black cash would vanish|🏦 Result·over 99 per cent came back|The Reserve Bank's own count. Digital payments did rise.
+F|🔁 Not the first: High-value notes were also cancelled in 1946 and 1978.;;⚖️ In court: The Supreme Court upheld it 4 to 1 in 2023.
+W|It is the largest currency experiment of our time, and economists still argue over it.
+
+#microfinance-grameen|Twenty-seven dollars|1976|EC|Jobra, Bangladesh|22.5,91.8|🤲|An economics professor learns that his textbooks are wrong.
+B|🪑 🎋 😢|The stool maker|Sufia Begum makes bamboo stools but must borrow from a trader who fixes the price. She earns two cents a day.
+N|27|dollars|What 42 villagers owed in all. Muhammad Yunus paid it from his pocket and set them free.
+C|Small loan, no security>Group of five women>Each vouches for the others>Repaid weekly|Grameen Bank, 1983::Repayment was above 95 per cent. In 2006 it won the Nobel Peace Prize.
+A|👍 Promise·credit as a right|👎 Problem·some lenders chased profit|In Andhra Pradesh in 2010 harsh recovery was linked to suicides.
+F|🇧🇩 Later: Yunus led Bangladesh's interim government from August 2024.;;🇮🇳 In India: SEWA had started a women's bank in 1974.
+W|The poor are not bad borrowers. They are badly served ones.
+
+#kerala-gulf|The money that built Kerala|1973|EC|Kerala and the Gulf|17,64,40|✈️|One in five households has someone across the sea.
+C|Oil prices jump>Gulf states build cities>Need workers>Keralites go|From the 1970s::Nurses, masons, clerks and drivers.
+N|2|lakh crore rupees a year, roughly|Sent home by Keralites abroad, by a 2023 survey. It is larger than the state's own tax income.
+B|🏠 👵 📞|Big houses, empty rooms|Villages are full of large homes where only grandparents live.
+B|⛓️ 🛂 😔|The kafala system|A worker's visa is tied to the employer, who may keep the passport. Reforms are recent and partial.
+F|✈️ The airlift: In 1990 India flew over 1.7 lakh people out of Kuwait.;;🌍 National picture: India receives more remittances than any country, about 130 billion dollars a year.
+W|A state with few factories lives well because its people travel.
+
+#ipl-economics|How cricket learned to sell itself|2008|EC|Bengaluru, Karnataka|12.98,77.6|🏏|Players are auctioned like paintings.
+C|Zee starts a rebel league, 2007>India wins T20 World Cup>Board launches its own>Eight cities auctioned|The birth::Lalit Modi borrowed from American sports leagues.
+N|158|runs by one man on night one|Brendon McCullum's not out innings on 18 April 2008 told the world what was coming.
+B|📺 💰 🧮|Where the money is|Media rights for 2023 to 2027 sold for over 48,000 crore rupees. Per match it ranks among the richest leagues in sport.
+B|🤝 ⚖️ 💸|Built-in balance|Every team has the same spending limit, so the richest owner cannot simply buy the title.
+F|🚨 Scandal: Two teams were suspended for two years over betting.;;👩 The women: Their league began in 2023 and sold for more than anyone expected.
+W|It is India's biggest home-grown entertainment product, and an economics lesson in auctions.
+
+#big-mac-rupee|Can a burger price the rupee?|1986|EC|World|25,40,110|🍔|A magazine joke became a real economic tool.
+B|🍔 😂 📰|A joke in 1986|The Economist asked: if the same burger costs different amounts, are currencies wrong?
+C|Burger costs 5.8 dollars in the US>Costs about 2.6 dollars in India>So rupees buy more at home>Rupee looks undervalued|How it works::Rough 2024 prices, with chicken in place of beef in India.
+B|💇 🏠 🧑‍🍳|The catch|Haircuts and rent are cheaper in poorer countries because wages are lower.
+A|💱 By market rate·about the 5th largest economy|🛒 By buying power·3rd largest|Two honest answers to one question.
+F|☕ Copies: There are also indexes based on lattes, iPhones and tomato ketchup.
+W|A country can look poor in dollars and still live better than the number suggests.
+
+#cooperative-sewa|The women who formed a union with no boss|1972|EC|Ahmedabad, Gujarat|23.03,72.58|👩‍🌾|Officials asked: who will you strike against?
+B|🧺 👩 ✊|Ela Bhatt|A young lawyer saw head-loaders, vegetable sellers and rag pickers working all day with no contract, no pay slip and no rights.
+B|📋 🤔 ✅|Registered at last|The labour office said a union needs an employer. She argued that a union is for the workers. SEWA was registered in 1972.
+B|🏦 💰 📸|Their own bank, 1974|Four thousand women put in ten rupees each. As many could not write, the bank used photographs in place of signatures.
+N|3|million members today, roughly|Across many Indian states, with their own insurance, childcare and training.
+F|⚖️ The hawkers' law: SEWA's campaigns helped bring a national law for street vendors in 2014.
+W|Around nine in ten Indian workers have no formal job. SEWA made them visible.

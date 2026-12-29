@@ -512,7 +512,7 @@ const CATS = {
 // a shelf is a category, a hand-picked list, or the stories of one state
 const SHELVES = [
   { k: 'roots', n: 'Know your roots', sub: "India's past, from the Indus cities to 1947", cat: 'IN' },
-  { k: 'culture', n: 'Know your culture', sub: 'Faith, food, music, craft and stone', hue: 'WO', ids: ['kumbh-mela', 'varanasi', 'bismillah-khan', 'kabir-maghar', 'lathmar-holi', 'tunday-kababi', 'kannauj-attar', 'bara-imambara', 'up-crafts', 'buddha-bodh-gaya', 'nalanda', 'kailasa-ellora', 'brihadeeswara', 'taj-mahal', 'khalsa', 'vijayanagara', 'savitribai-phule', 'zero'] },
+  { k: 'culture', n: 'Know your culture', sub: 'Faith, food, music, craft and stone', hue: 'WO', ids: ['kumbh-mela', 'varanasi', 'bismillah-khan', 'kabir-maghar', 'lathmar-holi', 'tunday-kababi', 'kannauj-attar', 'bara-imambara', 'up-crafts', 'buddha-bodh-gaya', 'nalanda', 'kailasa-ellora', 'brihadeeswara', 'taj-mahal', 'khalsa', 'vijayanagara', 'savitribai-phule', 'ajanta-rediscovered', 'warli', 'rani-ki-vav', 'patola', 'mahabalipuram', 'jallikattu', 'hoysala', 'mysuru-dasara', 'konark', 'jagannath-puri', 'durga-puja-kolkata', 'santiniketan', 'madhubani', 'chhath', 'golden-temple', 'lohri-dulla-bhatti', 'nagaland-hornbill', 'bastar-dhokra', 'bhimbetka', 'khajuraho', 'ramappa', 'tirupati-laddu', 'sangam-age', 'chess-chaturanga', 'irani-cafe', 'udupi-hotels', 'zero'] },
   { k: 'states', n: 'State by state', sub: 'Stories that belong to one place', hue: 'SS', states: true },
   { k: 'world', n: 'Know your world', sub: 'Moments that changed everything', cat: 'WO' },
   { k: 'headlines', n: 'Behind the headlines', sub: 'Why countries quarrel, and how they make up', cat: 'IR' },
@@ -872,7 +872,7 @@ function mapDraw(st, spec) {
 }
 function duo(kind, mark) {
   return (st, d) => ({
-    type: 'duo', cap: d[3],
+    type: 'duo', cap: d[3], h: Math.max((d[1][1] + d[1][2]).length, (d[2][1] + d[2][2]).length) > 42 ? 330 : 0,
     draw(v) {
       const box = el('div', 'duo duo-' + kind);
       const mk = (a, cls) => { const s = el('div', 'side ' + cls); s.append(emo('span', '', a[0]), el('b', null, a[1])); if (a[2]) s.append(el('i', null, a[2])); return s; };
@@ -1097,7 +1097,8 @@ function clearReel() {
   P.recs = new Map(); reel.replaceChildren();
 }
 function homeList(st) {
-  if (st.c === 'SS' && st.st) return S.states[st.st] || [st];
+  // a state with a single story hands over to the other states
+  if (st.c === 'SS' && st.st) return (S.states[st.st] || []).length > 1 ? S.states[st.st] : S.stories.filter((x) => x.c === 'SS');
   const sh = SHELVES.find((x) => x.cat === st.c); return sh ? sh.list : [st];
 }
 function openStory(id, opener, list) {
@@ -1106,8 +1107,8 @@ function openStory(id, opener, list) {
   P.open = true; if (opener) P.opener = opener;
   // stay on the shelf the reader came from; search results and shorts fall back to the story's own shelf
   const shelf = SHELVES.find((x) => list && x.list === list && list.includes(st));
-  P.list = shelf ? list : homeList(st); P.cur = st;
-  P.name = shelf ? shelf.n : st.c === 'SS' ? st.st : CATS[st.c].n;
+  P.list = shelf && list.length > 1 ? list : homeList(st); P.cur = st;
+  P.name = shelf ? shelf.n : st.c === 'SS' && P.list === S.states[st.st] ? st.st : CATS[st.c].n;
   $('#player').hidden = false; document.documentElement.classList.add('lock');
   $('#pTag').textContent = st.t;
   $('#pSave').setAttribute('aria-pressed', String(S.saved.has(st.id))); $('#pSave').textContent = S.saved.has(st.id) ? 'Saved' : 'Save';

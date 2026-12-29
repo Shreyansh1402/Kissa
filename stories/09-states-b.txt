@@ -1,0 +1,241 @@
+// State by state, part 2
+
+#golden-temple|The kitchen that never closes|1604|SS|Amritsar, Punjab|31.62,74.88|🍲|One temple feeds tens of thousands of strangers every single day, free.
+B|🚪 🌊 🧭|Four doors|The Harmandir Sahib has an entrance on each side to say that everyone is welcome. You step down to enter it, a lesson in humility.
+N|50000|meals a day, at least|On holidays it can cross one lakh. Volunteers roll the dough, stir the dal and wash the plates.
+B|👑 🍽️ 🧎|Even the emperor|Tradition says Akbar sat on the floor with everyone else to eat in Guru Amar Das's langar before meeting him.
+C|1604: holy book installed>1762: Afghans blow it up>Rebuilt within years>1800s: Ranjit Singh covers it in gold|Built again and again::It has been destroyed and restored several times.
+F|📖 First scripture: Guru Arjan compiled the Adi Granth and placed it here.;;🤝 A foundation: Tradition says the Muslim saint Mian Mir laid the first stone.
+W|Langar turns equality from an idea into a daily habit: same floor, same food, same row.
+
+#ranjit-singh|The one-eyed Lion of Punjab|1801|SS|Amritsar, Punjab|31.63,74.87|🦁|He took Lahore at 18 and kept the British out for forty years.
+B|👁️ 🗡️ 👑|A boy chief|Smallpox took his left eye as a child. At 18 he seized Lahore, and in 1801 he was proclaimed Maharaja.
+C|Twelve quarrelling misls>One kingdom>European-trained army>Rule up to the Khyber Pass|Building a state::Officers who had served Napoleon drilled his troops.
+B|🤝 🕌 🛕|A mixed court|His ministers were Sikh, Hindu and Muslim. The story goes that he said God wanted him to see all faiths with one eye.
+A|🦁 1839·Ranjit Singh dies|🎩 1849·British annex Punjab|Palace murders and two wars destroyed in ten years what he had built in forty.
+F|💎 The Koh-i-Noor: He wore it on his arm. His young son was made to hand it to Queen Victoria.;;⚖️ Mercy: He is said to have almost never ordered an execution.
+W|His kingdom was the last major Indian state to fall to the British.
+
+#lohri-dulla-bhatti|The bandit in the Lohri song|1580:c. 1580|SS|Punjab plains, Punjab|31.2,75.3|🔥|Every January, Punjab sings to a rebel who defied Akbar.
+B|🗡️ 🌾 😤|Dulla Bhatti|A landlord's son whose father and grandfather were executed for refusing Akbar's land tax. He robbed the rich and shared the loot.
+B|👧 👰 🍚|Sundri and Mundri|He is said to have saved two girls from being carried off, arranged their weddings and, having nothing else, gave them a handful of sugar.
+B|🔥 🥜 🎶|The bonfire|On a January night people circle a fire, toss in sesame, jaggery and peanuts, and sing his name after every line.
+C|Captured by trickery>Hanged at Lahore>Remembered in song for 400 years|The rebel's victory::Few remember the tax officers.
+F|🌾 Season: Lohri marks the end of the coldest days and the winter crop.;;👶 New arrivals: The first Lohri of a new bride or baby is specially big.
+W|A festival song can keep a tax revolt alive longer than any history book.
+
+#mahabharata-kurukshetra|The battlefield town|1:By tradition|SS|Kurukshetra, Haryana|29.97,76.88|🏹|Eighteen days of war, and one conversation that outlived it.
+B|🏹 🐎 😔|A warrior stops|Between two armies, Arjuna sees teachers and cousins on the other side and puts down his bow.
+B|🗣️ 📖 ☀️|The Gita|His charioteer Krishna answers him in 700 verses: do your duty without clinging to the result.
+N|18|days, armies and chapters|The number runs through the epic. The war lasts 18 days, with 18 army divisions, and the Gita has 18 chapters.
+B|🔎 🏺 ❓|Did it happen?|Digs show settlements from about 1000 BCE at places named in the epic, but nothing proves the war itself.
+F|📚 Size: At about one lakh verses the Mahabharata is among the longest poems in the world.;;🌑 Eclipse baths: Lakhs still gather at the sacred tank here during solar eclipses.
+W|Its questions about duty, family and war are why the Gita was read by Gandhi, Tilak and Oppenheimer alike.
+
+#haryana-wrestlers|The village that wrestles for medals|2000:Since 2000|SS|Balali, Haryana|28.6,76.2|🤼|A father trains his daughters in a pit and faces down a village.
+B|🤼 👧 💪|Mahavir Phogat|A former wrestler in Balali starts training his daughters and nieces with the boys, because there were no girls to fight.
+B|😠 🏘️ 🙉|The gossip|Neighbours object to girls in shorts with cropped hair. He is warned nobody will marry them.
+B|🥇 🇮🇳 🎉|Delhi, 2010|Geeta Phogat wins India's first women's wrestling gold at the Commonwealth Games.
+C|Village pit>State academy>National camp>World podium|A ladder::Haryana, with about two per cent of India's people, supplies a large share of its Olympic medallists.
+F|🎬 Dangal: The 2016 film about the family became a giant hit in China as well.;;🥉 First medal: Sakshi Malik of Rohtak won India's first Olympic medal in women's wrestling in 2016.
+W|In a state known for a skewed sex ratio, sport changed how many families saw daughters.
+
+#kufri-shimla|The hill village that ran an empire|1864|SS|Shimla, Himachal Pradesh|31.1,77.17|🏔️|For half of every year, a fifth of humanity was ruled from a ridge with no flat ground.
+C|British cannot stand the heat>Move files and clerks uphill>Shimla named summer capital, 1864>Whole government climbs each April|The great migration::Porters and carts carried an empire's paperwork.
+B|🚂 🌉 🕳️|The mountain line, 1903|The railway from Kalka climbs through more than 100 tunnels and over 800 bridges in 96 km.
+B|👨‍🦯 📐 🚇|Bhalku|Legend says a local shepherd, Bhalku, tapped the rock with his stick and showed engineers where to dig after one British officer's tunnel failed.
+B|🤝 📝 🏛️|Big decisions|The 1945 leaders' conference and the 1972 agreement with Pakistan both happened here.
+F|🏅 World Heritage: The railway was listed in 2008.;;🐒 True rulers: Monkeys run the Jakhu hill temple.
+W|Hill stations were built to keep rulers apart from the ruled. Now they belong to everyone.
+
+#malana|The village with its own parliament|1:Ancient|SS|Malana, Himachal Pradesh|32.06,77.26|🏘️|Outsiders may visit, but must not touch the walls.
+B|⛰️ 🗣️ 🏛️|A lower and an upper house|Malana's council has two chambers and speaks through its god, Jamlu, whose oracle has the final word.
+B|🚫 ✋ 🧱|Do not touch|Visitors must stay on the path and place money on the ground. A touch can mean a fine to pay for purification.
+B|🗡️ 🇬🇷 🧬|Alexander's children?|Villagers are often called descendants of Alexander's soldiers. Genetic and language evidence does not support it.
+B|🗣️ 🤫 🔤|A language of one village|Kanashi is spoken by under two thousand people and is unlike its neighbours' speech.
+F|🔥 The fire: Much of the old wooden village burned down in 2008.;;🐐 Old justice: Disputes were once settled by seeing which of two poisoned lambs died first.
+W|It is a rare living example of very local self-rule, now meeting roads, dams and tourism.
+
+#tawang|The second-largest monastery of its kind|1680|SS|Tawang, Arunachal Pradesh|27.59,91.86|🏯|A lost horse is said to have chosen the spot.
+B|🐎 🏔️ 🙏|Chosen by a horse|Merag Lama was praying for a site when his horse wandered off. He found it standing on this ridge. Ta means horse and wang means chosen.
+N|3000|metres above the sea|The fortress-like monastery holds hundreds of monks and is second in size only to Lhasa's Drepung among Tibetan ones.
+B|👶 📿 💘|A poet Dalai Lama|The sixth Dalai Lama was born near here in 1683. He is loved for his love songs.
+B|🚶 🏔️ 🇮🇳|First stop, 1959|When the 14th Dalai Lama fled Tibet, this was the first major place he rested in India.
+F|📚 Treasure: Its library holds scriptures written in gold.;;🏔️ The pass: Sela, on the old road, is over 4,000 metres high. A tunnel now runs under it.
+W|Tawang matters to faith, to history and to a border that China still disputes.
+
+#apatani|The valley that farms fish and rice together|1:For centuries|SS|Ziro, Arunachal Pradesh|27.55,93.83|🌾|One field, two harvests, no machines and no animals.
+B|🌾 🐟 💧|Fish between the rice|The Apatani people raise carp in the flooded paddies. The fish eat pests and fertilise the crop.
+C|Stream leaves the hill>Feeds the top field>Bamboo pipes pass it down>Returns clean to the river|Shared water::Village rules decide who gets how much and who repairs what.
+B|👵 👃 🎭|Nose plugs|Older women wear large wooden nose plugs. The common story is that they began as a way to look unattractive to raiders. The practice stopped in the 1970s.
+B|🎵 🏞️ 🎸|A new sound|Every September the valley hosts one of India's best-known outdoor music festivals.
+F|🌲 Sacred groves: Forest patches around the valley may not be cut.;;🏅 In the queue: The valley is on India's tentative World Heritage list.
+W|Experts now study it as sustainable farming that never needed the word.
+
+#nagaland-hornbill|The tribe that signed its history in tattoos|1963|SS|Kohima, Nagaland|25.67,94.11|🪶|The last headhunters are now grandfathers.
+B|🗡️ 💀 🏘️|Why heads|For some Naga tribes a head taken in war brought strength to the village. A face tattoo showed a man had earned it. The practice was banned in 1960.
+B|⚔️ 🎾 🪦|Kohima, 1944|Japan's march into India was stopped here in brutal fighting, part of it across the Deputy Commissioner's tennis court.
+Q|When you go home, tell them of us and say, for your tomorrow, we gave our today.|Epitaph at the Kohima war cemetery|British historians later voted Imphal and Kohima Britain's greatest battle.
+B|🪶 🥁 🎪|Hornbill Festival|Since 2000 every tribe gathers each December to dance, cook and compete.
+F|🗺️ Sixteenth state: Nagaland was created in 1963.;;🌶️ Fiery: The Naga king chilli was once rated the hottest in the world.
+W|It packs war, colonial history and cultural revival into one small hill state.
+
+#manipur-polo|The field where polo was born|1859|SS|Imphal, Manipur|24.81,93.94|🏇|The sport of kings began as a village game on ponies.
+B|🐎 🏑 👑|Sagol Kangjei|Manipuris played it seven a side with cane sticks, without goalposts. Tradition takes it back to the first century.
+C|British tea planters watch, 1850s>Silchar club formed, 1859>Rules written in Calcutta>England plays by the 1870s|How it spread::Two officers, Sherer and Stewart, asked to join in.
+B|🏟️ 🥇 🌍|Mapal Kangjeibung|Imphal's old ground is the oldest living polo field in the world.
+B|🐎 📉 😟|The pony in danger|Only about a thousand Manipuri ponies remain, as their wetlands are built over.
+F|👩 Women play: Imphal hosts international women's polo.;;🛕 A god of the game: Marjing is worshipped with offerings of polo ponies.
+W|A game played by royalty in London was a gift from a small hill kingdom.
+
+#ima-keithel|The market run only by mothers|1533:16th century|SS|Imphal, Manipur|24.808,93.936|👩|Five thousand traders. Not one of them is a man.
+B|👩 🧺 🏪|Mothers' market|Only married women may hold a stall in Ima Keithel. They sell fish, cloth, vegetables and gossip.
+C|Men called away for royal labour>Women farm and trade>Market becomes theirs>Stalls pass to daughters-in-law|Why women::An old labour system, lallup, emptied villages of men.
+B|✊ 🌾 😤|The women's war, 1939|When rice was exported during a shortage, market women surrounded officials until it stopped. It is called Nupi Lan.
+B|🌍 💪 🏗️|Knocked down, back again|The 2016 earthquake cracked the buildings. The traders moved to the street and kept selling.
+F|💰 Own bank: Women run a credit union that lends to stallholders.;;🏷️ Size: It is often called the largest all-women market in Asia.
+W|It is economic power held by ordinary women for some five hundred years.
+
+#mizoram-bamboo-famine|The flower that brings famine|1959|SS|Aizawl, Mizoram|23.73,92.72|🎋|Every 48 years the bamboo blooms, and everyone fears it.
+C|Bamboo flowers all at once>Rats feast on the seeds>Rat numbers explode>They eat the rice fields|Mautam, bamboo death::It happened around 1911, 1959 and 2007.
+B|🐀 📢 🙉|The warning ignored, 1958|Elders told officials what was coming. The Assam government treated it as superstition. Famine followed.
+A|🍚 1960·famine relief group|🚩 1966·armed revolt|Laldenga's Mizo National Famine Front dropped one word and became the Mizo National Front.
+H|🕊️ Laldenga·lays down arms|🇮🇳 India·grants statehood|The Mizo Accord of 1986 is India's most successful peace deal. Laldenga became chief minister.
+F|✈️ Bombed: In March 1966 the air force struck Aizawl, the only time India has bombed its own territory.;;💰 Rat bounty: In 2006 the state paid for every rat tail.
+W|A plant's life cycle set off a rebellion, because people in power did not listen.
+
+#tripura-unakoti|One short of a crore|700:c. 700|SS|Unakoti, Tripura|24.32,92.07|🗿|A jungle hillside covered in giant stone faces.
+B|🗿 🌿 😲|A god's head, 9 metres high|The central face of Shiva has a headdress alone about three metres tall. Waterfalls run beside it.
+N|9999999|gods asleep|Legend says Shiva stopped here with a crore of gods. Told to rise before dawn, only he woke, and he cursed the rest to stone.
+B|🔨 👨 🌅|The other version|A sculptor named Kallu was promised a place in heaven if he carved a crore figures in one night. He finished one short.
+B|🔎 🏺 ❓|Who really made it|Nobody knows. Scholars date most of it to between the 7th and 9th centuries.
+F|🏷️ The name: Unakoti means one less than a crore.;;🎪 Fair: Pilgrims gather here each April for Ashokastami.
+W|It is among the largest rock-relief sites in India, and few Indians have heard of it.
+
+#sikkim-organic|The first fully organic state|2016|SS|Gangtok, Sikkim|27.33,88.61|🥬|A whole state gives up chemical farming.
+C|2003: idea announced>Chemical subsidy cut each year>Sales banned by law>2016: whole state certified|Thirteen years::Using banned chemicals can now bring a fine or jail.
+B|🌸 🐝 🫚|What grows|Large cardamom, ginger, turmeric, buckwheat and orchids on steep terraces.
+B|📉 🧑‍🌾 😟|Not all sweet|Harvests fell for some farmers, and organic prices were slow to arrive.
+A|👑 Before 1975·a Himalayan kingdom|🇮🇳 1975·India's 22nd state|A referendum voted to end the monarchy and join India.
+F|🏅 A prize: Sikkim won a UN-backed award for food policy in 2018.;;🏔️ The guardian: Kanchenjunga, the world's third highest peak, is sacred. Climbers stop short of the top.
+W|It is a real-world test of whether a whole region can farm without chemicals.
+
+#majuli|The island that is melting away|1750|SS|Majuli, Assam|26.95,94.17|🏝️|A river made it. The same river is taking it back.
+C|Earthquakes and floods about 1750>Brahmaputra changes course>Land cut off by two channels>Majuli becomes an island|Birth of an island::It is among the largest river islands in the world.
+R|About 1900, sq km:1250;Today, sq km:480|Shrinking::Rough figures. Erosion worsened after the great 1950 earthquake.
+B|🎭 🙏 👺|The satras|Monasteries founded by followers of the saint Sankardev keep alive masks, dance and drama that tell Krishna's story.
+B|🌳 🧔 🐘|The forest man|On a nearby sandbar, Jadav Payeng planted trees for over thirty years. His forest is larger than New York's Central Park and elephants visit it.
+F|🎋 On stilts: Mising families live in houses raised above the flood.;;🗳️ District: In 2016 it became India's first river-island district.
+W|It shows culture and climate risk on the same piece of land.
+
+#kaziranga|The vicereine who asked to see a rhino|1905|SS|Kaziranga, Assam|26.58,93.17|🦏|She saw only footprints, and that was enough.
+B|👒 🦏 👣|A disappointing trip|In 1904 Mary Curzon, wife of the viceroy, visited to see the famous rhinos and found only three-toed prints. She pressed her husband to act.
+R|Early 1900s:12;1966:366;2022:2613|From a dozen to thousands::Two-thirds of the world's greater one-horned rhinos live here.
+B|🌊 🏞️ ⚖️|The flood that kills and feeds|Each year the Brahmaputra drowns part of the park. It also renews the grass and lakes that animals need.
+B|🔫 🛡️ 🔥|Guarding the horn|Rhino horn is only keratin, like fingernails. In 2021 Assam burned almost 2,500 stored horns to say so.
+F|🐅 Tigers too: It has one of the densest tiger populations anywhere.;;🏅 World Heritage: Listed in 1985.
+W|One of the greatest rescues in conservation, still defended by armed guards every night.
+
+#assam-tea|The leaf the Singpho already drank|1823|SS|Sibsagar, Assam|26.98,94.63|🍵|Britain searched China for tea while it grew wild in Assam.
+B|🍵 🤝 🌿|A chief's cup|In 1823 the trader Robert Bruce is shown a wild tea bush by the Singpho chief Bessa Gam, whose people had long drunk it.
+C|Company loses China monopoly, 1833>Needs its own tea>Assam leaf sold in London, 1839>Gardens spread|A new industry::The first eight chests fetched high prices.
+B|⛓️ 😷 😢|The people who picked it|Workers brought from central India under contract could be arrested for leaving. Thousands died of disease on the way.
+B|✊ 🌱 🇮🇳|Maniram Dewan|The first Indian to plant tea commercially was hanged in 1858 for plotting against the British.
+F|🕐 Garden time: Tea estates set clocks an hour ahead to use the daylight.;;☕ A new habit: Indians became mass tea drinkers only after big advertising drives in the 20th century.
+W|India's everyday drink carries a history of science, empire and forced labour.
+
+#bastar-dhokra|The metal that is poured into a memory|-2500:4,500 years old|SS|Bastar, Chhattisgarh|19.6,81.67|🔥|Make it in wax, lose the wax, keep the shape.
+C|Clay core>Wax threads wound over it>Clay jacket and fire>Wax runs out, metal runs in|Lost-wax casting::The mould is broken each time, so no two pieces are the same.
+B|💃 🏺 🔗|An unbroken line|The Dancing Girl of Mohenjo-daro was made the same way about 4,500 years ago.
+B|🐘 🐎 🌾|What they make|Horses, elephants, grain measures and tribal gods, with a surface like coiled thread.
+B|👨‍🎨 🏅 🌏|Jaidev Baghel|He took the craft from Kondagaon village to galleries around the world.
+F|🏷️ Protected: Bastar Dhokra has a Geographical Indication tag.;;🥁 The long Dussehra: Bastar's festival lasts about 75 days and honours the goddess Danteshwari.
+W|It may be India's oldest craft still practised in the same way.
+
+#bhimbetka|The gallery that is 10,000 years old|1957|SS|Bhimbetka, Madhya Pradesh|22.94,77.61|🖐️|A man looks out of a train window and finds prehistoric India.
+B|🚂 👀 ⛰️|The window seat, 1957|Archaeologist V. S. Wakankar sees odd rock shapes like ones he had seen in France and Spain. He gets off to look.
+N|700|rock shelters|Several hundred have paintings, layered from the Stone Age to medieval times.
+B|🦬 🏹 💃|What they show|Bison and tigers, hunters with bows, people dancing in a line and, later, horsemen with swords.
+B|🟥 🪨 🌿|Why they lasted|Paint from red ochre and white lime soaked into rock under overhangs that kept off the rain.
+F|🏅 World Heritage: Listed in 2003.;;🏷️ The name: It means the seat of Bhima, from the Mahabharata.
+W|It is the oldest art gallery in India and a record of daily life before writing.
+
+#khajuraho|The temples the jungle kept|950:c. 950|SS|Khajuraho, Madhya Pradesh|24.85,79.93|🛕|Famous for its erotic art, which is about a tenth of what is there.
+N|85|temples once, about 25 now|Built by the Chandela kings, mostly between 950 and 1050.
+B|🌿 🎩 🗺️|1838|Guided by villagers, the British officer T. S. Burt reaches the overgrown temples and is shocked and impressed in equal measure.
+B|💃 ✍️ 🥁|Everything else|Most carvings show musicians, soldiers, women writing letters, and one pulling a thorn from her foot.
+B|🤔 🕉️ 💑|Why the couples?|Ideas include tantric belief, luck, and desire as one of life's four aims. No one knows for certain.
+F|⛰️ Like a mountain: The towers rise in steps to copy the Himalaya.;;🛕 Two faiths: Hindu and Jain temples stand close together.
+W|It shows how openly medieval India could treat the body as part of the sacred.
+
+#bhopal-gas|The night Bhopal could not breathe|1984|SS|Bhopal, Madhya Pradesh|23.28,77.41|🕯️|The world's worst industrial disaster began with water in a tank.
+C|Water enters a tank of MIC>Runaway reaction>Safety systems off or too small>Gas escapes over the city|2 to 3 December::The pesticide plant of Union Carbide stood beside crowded homes.
+R|Official immediate deaths:2259;Government count, later:5295;Activists' estimate:15000|Numbers still argued over::Over five lakh people were exposed.
+B|🚂 🚨 🕯️|The stationmaster|Ghulam Dastagir sent a packed train out early and warned others away. He saved hundreds and ruined his own lungs.
+A|⚖️ Demanded·3.3 billion dollars|💵 Settled, 1989·470 million dollars|The company's chairman was arrested, given bail, left India and never stood trial.
+F|☣️ Still there: Toxic waste sat at the site for forty years. It was moved out in 2025.;;📜 New laws: India's Environment Protection Act followed in 1986.
+W|It is the reason India has environmental and industrial safety laws, and a lasting question about corporate responsibility.
+
+#charminar|The city built for a cure|1591|SS|Hyderabad, Telangana|17.36,78.47|🕌|Four towers may mark the end of a plague.
+B|😷 🙏 🏗️|The popular story|Muhammad Quli Qutb Shah is said to have prayed for an epidemic to end and built the Charminar where he prayed.
+B|💃 💘 🏙️|Bhagmati|Legend says he named the city Bhagyanagar for a dancer he loved, and Hyderabad after her new title. Historians doubt it.
+B|📐 4️⃣ 🛣️|A planned centre|Four arches, each about 11 metres wide, open on to four main roads.
+B|💎 🏰 🌍|Diamonds next door|Golconda's market sold the world's finest diamonds, including, it is said, the Koh-i-Noor and the Hope.
+F|👏 Clap alarm: A clap at Golconda fort's gate can be heard at the top of the hill.;;✍️ Poet king: Quli Qutb Shah wrote thousands of verses in Urdu and Telugu.
+W|Hyderabad's founders mixed Persian planning with Deccan life, and the blend still shows in its food and speech.
+
+#ramappa|The temple named after its sculptor|1213|SS|Palampet, Telangana|18.26,79.94|🧱|Its bricks can float on water.
+B|✍️ 🛕 👏|Ramappa's temple|Temples are named after gods or kings. This one carries the name of the craftsman who worked on it for some forty years.
+B|🧱 💧 🪶|Floating bricks|The tower is built of clay bricks mixed with sawdust that burned away, leaving holes. They weigh a fraction of normal bricks.
+B|🏖️ 🌍 🛡️|A sandbox base|The foundation pit was filled with sand mixture that soaks up earthquake shocks.
+B|💃 🪨 🔔|Dancers in black stone|Basalt figures lean out from the brackets in poses that inspired the revived Perini dance.
+F|🏅 World Heritage: Listed in 2021.;;🗣️ High praise: A traveller is said to have called it the brightest star among the temples of the Deccan.
+W|It shows medieval Kakatiya builders solving weight and earthquake problems in clever ways.
+
+#tirupati-laddu|The richest temple and its sweetest gift|1715|SS|Tirumala, Andhra Pradesh|13.68,79.35|🛕|A god in debt, and devotees who help him pay the interest.
+B|💍 💰 😅|The loan|Legend says Lord Venkateswara borrowed a fortune from Kubera for his wedding. Devotees' offerings pay the interest to this day.
+N|300000|laddus a day|Approximately, cooked in one giant kitchen. The laddu became a temple offering around 1715 and has its own GI tag.
+B|💇 🙏 🌍|Hair for the god|Thousands shave their heads daily. The hair is auctioned and ends up in wigs around the world, earning crores.
+B|👥 ⏳ 🚶|The queue|Some 60,000 to 80,000 people come on an ordinary day. Many climb over 3,500 steps on foot.
+F|👑 A royal patron: Krishnadevaraya gave gold and jewels here, and his statue stands inside.;;🏥 Where money goes: The trust runs hospitals, schools and free meals.
+W|It is faith at an industrial scale, and a case study in managing crowds.
+
+#goa-liberation|Thirty-six hours to end 451 years|1961|SS|Panaji, Goa|15.5,73.83|🚩|The first European colony in India was also the last.
+L|1510:Albuquerque takes Goa;1947:India free, Goa is not;1955:unarmed marchers shot;1961:Operation Vijay|Portugal refused to leave::It called Goa a province, not a colony.
+V|🇮🇳 India·45,000 troops, air and sea|🇵🇹 Portugal·about 3,300 men|On 18 December 1961 Indian forces moved in. It was over by the next evening.
+B|📡 🙅 🏳️|Ordered to die|Dictator Salazar told his governor to fight to the last man. Governor Vassalo e Silva surrendered and was punished for it at home.
+B|🗳️ 🗺️ 🏖️|To merge or not|In 1967 Goans voted to stay separate from Maharashtra. Full statehood came in 1987.
+F|⚖️ Common code: Goa kept a common family law from Portuguese times.;;🥔 On the plate: Vindaloo comes from a Portuguese dish of meat in wine and garlic.
+W|It completed India's independence, and showed the limits of waiting for a dictator to negotiate.
+
+#cellular-jail|The jail built for silence|1906|SS|Port Blair, Andaman|11.67,92.75|⛓️|693 cells, and no prisoner could see another.
+B|🐙 👁️ 🧱|Seven arms|Wings spread from a central tower. Each wing faced the back of the next, so nobody could signal or speak.
+B|🌊 😰 🛢️|Kala Pani|Crossing the black water also meant losing caste. Inside, men were yoked to oil mills like bullocks.
+C|Hunger strike, 1933>Mahavir Singh and others die in force-feeding>Second strike, 1937>Prisoners sent home by 1938|The strikers win::Their protest was backed by leaders on the mainland.
+B|🇯🇵 🚩 🏴|Under Japan|Japan held the islands from 1942 to 1945. Bose raised the flag here in December 1943, while many islanders were being tortured.
+F|🏗️ Now: Three of the seven wings survive as a national memorial.;;👥 Inmates: They included Batukeshwar Dutt and V. D. Savarkar.
+W|It is the starkest memorial to what the freedom struggle cost.
+
+#ice-stupa|The engineer who builds ice towers|2014|SS|Leh, Ladakh|34.15,77.58|🧊|How do you store water in a cold desert? Freeze it standing up.
+C|Glaciers shrink>Streams run dry in April>Farmers need water just then>Winter water goes to waste|The problem::Ladakh gets about 10 cm of rain and snow a year.
+B|🧊 ⛲ 🌙|The idea|Sonam Wangchuk pipes stream water downhill in winter. It sprays up without a pump, freezes in the night air and forms a cone.
+B|☀️ 📐 💧|Why a cone|A tall cone shows little surface to the Sun, so it melts slowly and feeds fields into early summer.
+A|🧑‍🌾 1987·Chewang Norphel's flat artificial glaciers|🧊 2014·Wangchuk's ice stupas|He built on the work of a retired engineer known as the Ice Man.
+F|🏫 Another school: Wangchuk's SECMOL campus teaches students who failed exams, in solar-heated mud buildings.;;🌍 Copies: Ice stupas have been tried in Switzerland and Chile.
+W|A cheap local answer to climate change, built with pipes and gravity.
+
+#kashmir-houseboats|Why Kashmir has floating hotels|1880:1880s|SS|Srinagar, Jammu and Kashmir|34.11,74.86|🛶|The British could not buy land, so they lived on the lake.
+C|Maharaja bars outsiders from owning land>British visitors want summer homes>They build on water|A loophole::A shopkeeper named Naraindas is often credited with the first modern houseboat.
+B|🪵 🌹 🛏️|Floating palaces|Built of cedar with carved walnut inside, they carry names such as Buckingham Palace.
+B|🥬 🛶 🌅|The dawn market|On Dal Lake farmers trade vegetables from boat to boat. Many are grown on floating gardens of weed and mud.
+B|📉 🏚️ 😟|A fading fleet|Repairs were restricted for years to protect the lake, and hundreds of boats have been lost.
+F|🌷 Saffron: Pampore nearby grows India's best. It takes some 150 flowers for one gram.;;🍵 Noon chai: Kashmir's tea is pink and salted.
+W|It is a whole way of life created by one property law.
+
+#valley-of-flowers|The climbers who got lost in a garden|1931|SS|Chamoli valley, Uttarakhand|30.73,79.6|🌸|Three mountaineers take a wrong turn in the fog.
+B|🧗 🌫️ 🌸|1931|Frank Smythe and his team, coming down from Mount Kamet, stumble into a valley carpeted with blossoms.
+N|500|kinds of flowers|Blue poppies, cobra lilies, orchids. The valley changes colour every couple of weeks from June to September.
+B|🕯️ 👩 🌼|Joan Legge|A botanist from London's Kew Gardens came to study it in 1939 and slipped to her death. Her grave lies among the flowers.
+B|🧚 🚫 🏔️|The locals knew|Villagers had always known the place and avoided it, saying fairies carried off anyone who stayed.
+F|🏅 World Heritage: Listed with Nanda Devi national park.;;🐑 A puzzle: After grazing was banned, a tall weed spread and crowded out smaller flowers.
+W|It shows that protecting nature sometimes needs more thought than simply shutting the gate.

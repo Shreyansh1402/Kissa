@@ -1,0 +1,289 @@
+// Bright ideas and ventures
+
+#sushruta|The surgeon who rebuilt noses|-600:c. 600 BCE|ST|Varanasi, Uttar Pradesh|25.31,83.01|👃|Plastic surgery began in ancient India, because noses were being cut off.
+B|👃 🔪 🌿|A flap of skin|Cutting off the nose was a punishment. The Sushruta Samhita describes measuring a leaf, cutting skin from the cheek to that shape and stitching it on.
+N|120|surgical instruments, roughly|Many were named after animals whose jaws they copied, such as the lion and the crocodile.
+B|🍉 🎓 🩹|Learn on a melon|Students practised cuts on gourds, stitches on cloth and leather, and vein work on lotus stems.
+C|British doctors watch in Pune, 1793>Report printed in London, 1794>Surgeons in Europe copy it>Modern rhinoplasty|How it travelled::A bullock driver named Cowasjee was the famous patient.
+F|📅 Dating: The text grew over centuries, so exact dates are uncertain.
+W|It is one of the foundations of surgery, and its method is still called the Indian flap.
+
+#madhava-kerala-school|Calculus before Newton|1400:c. 1400|ST|Sangamagrama, Kerala|10.35,76.2|♾️|A village by a river found infinity 250 years early.
+B|♾️ 🧮 🌴|Madhava|He found that pi can be written as an endless sum: four, minus four-thirds, plus four-fifths, and so on for ever.
+N|11|decimal places of pi|He worked out a correction that reached this accuracy by hand.
+B|📖 🗣️ 👨‍🏫|Teacher to pupil|A chain of students carried his work on for about two centuries. One, Jyesthadeva, wrote out the proofs in Malayalam.
+A|🔭 1670s·Gregory and Leibniz publish the series|📜 1835·Charles Whish reports it from Kerala|Europe paid little attention to his paper for over a century.
+F|🌙 The purpose: They needed exact sines to predict the Moon and fix festival dates.
+W|Great discoveries can be made twice, and the first finder may stay unknown.
+
+#jc-bose|The man who refused a patent|1895|ST|Kolkata, West Bengal|22.57,88.36|📡|He rang a bell through walls using invisible waves.
+B|🔔 📡 💥|1895|In Calcutta's Town Hall, Jagadish Chandra Bose sends radio waves through walls, and by one account through the body of the governor, to ring a bell and set off gunpowder.
+B|📜 🙅 🆓|No thanks|Offered money for his radio detector, he preferred to publish it freely. Friends pushed him into one American patent, and he let it lapse.
+C|Marconi's signal crosses the Atlantic, 1901>Uses a detector like Bose's>Wins the Nobel, 1909|Credit::In 1997 engineers recognised Bose's detector as the likely source.
+B|🌿 📈 😲|Do plants feel?|He built a device that magnified plant movements ten million times and showed they respond to heat, light and poison.
+F|💰 Equal pay: Paid less than British professors, he worked without salary for three years until they gave in.;;📱 Ahead: He used the very short waves now used in 5G.
+W|He showed that science could be a gift, not a business.
+
+#sn-bose|The letter that named half the universe|1924|ST|Dhaka|23.73,90.4|✉️|A rejected paper went to Einstein, who translated it himself.
+B|🧮 😲 💡|A lucky mistake|Teaching in Dhaka, Satyendra Nath Bose counted light particles in a way that seemed wrong, and got exactly the right answer.
+C|Journal does not take it>He writes to Einstein, 1924>Einstein translates it into German>Published|The letter::Bose asked for help as a complete stranger.
+A|👥 Fermions·refuse to share a seat|🎉 Bosons·pile up together|Every particle is one or the other. Paul Dirac named bosons after Bose.
+B|🧊 🔬 🏅|Proved in 1995|Atoms cooled to near absolute zero merged into a single wave, just as predicted. The makers won a Nobel. Bose never did.
+F|🎻 Other loves: He played the esraj and wrote science in Bengali.;;⚛️ Higgs boson: The famous particle carries his name.
+W|Some of the deepest ideas come from someone willing to trust an odd result.
+
+#homi-bhabha|A letter that began atomic India|1944|ST|Mumbai, Maharashtra|19.0,72.92|⚛️|Before India was free, one man was planning its reactors.
+B|🚢 💥 🇮🇳|Stuck at home|Homi Bhabha was on holiday in India when war broke out in 1939. He never went back to Cambridge.
+Q|India will not have to look abroad for its experts but will find them ready at hand.|Bhabha to the Tata trust, 1944|He asked for money to start an institute. It became TIFR.
+C|Stage 1: natural uranium>Stage 2: plutonium in fast breeders>Stage 3: thorium|The long plan::India has little uranium and a lot of thorium on its southern beaches.
+B|🎨 🎶 🌳|Also an artist|He painted, loved opera, collected modern art and moved a building to save a tree.
+F|✈️ His death: He died in a plane crash on Mont Blanc in 1966. Theories of sabotage have never been proved.;;⚛️ Apsara: Asia's first reactor started in Trombay in 1956.
+W|A single scientist with a plan and a prime minister's trust shaped an entire field.
+
+#visvesvaraya|The engineer who heard a broken rail|1861|ST|Krishnarajasagara, Karnataka|12.42,76.57|🌉|His birthday is Engineers' Day.
+B|🚂 👂 🛑|The chain|The story goes that he pulled a train's emergency chain because the sound had changed. A rail was found broken ahead.
+B|🚪 💧 📈|Automatic gates|In 1903 he designed dam gates near Pune that opened by themselves when water rose too high.
+B|🌊 🏙️ 🛡️|Saving Hyderabad|After the 1908 flood killed thousands, he planned the reservoirs that protect the city.
+C|Chief engineer>Dewan of Mysore, 1912>Steel, soap, bank, university>Bharat Ratna, 1955|Building a state::He invited his family to dinner before taking the Dewan's post and made them promise never to ask for favours.
+F|🕯️ Two candles: He used the government's candle for official work and his own for private reading, it is said.;;💯 A long life: He lived to 101.
+W|He believed a country should industrialise or perish.
+
+#salim-ali|The sparrow with a yellow throat|1908|ST|Mumbai, Maharashtra|18.93,72.83|🐦|A boy shoots a bird and becomes its protector.
+B|🔫 🐦 ❓|One odd sparrow|At about twelve, Salim Ali shot a sparrow with an air gun and saw a yellow patch on its throat. His uncle sent him to a museum to ask.
+B|🗄️ 😲 💡|The drawer|The museum's W. S. Millard opened cabinet after cabinet of stuffed birds. He was hooked for life.
+B|🏠 🧵 🐣|The weaver's secret|Watching from a ladder, he worked out that the male baya weaver builds a half-finished nest, wins a mate, finishes it and starts another.
+C|Surveys birds state by state>Writes the field guide, 1941>Helps save Bharatpur and Silent Valley|A life outdoors::His book taught millions to look up.
+F|📖 His memoir: The Fall of a Sparrow.;;💰 Prize money: He gave most of a big conservation award to the Bombay Natural History Society.
+W|Curiosity, properly answered by one adult, can make a scientist.
+
+#ayurveda-turmeric-patent|The war over haldi|1995|ST|New Delhi|28.63,77.17|🟡|America gave out a patent on your grandmother's remedy.
+B|🟡 🩹 📜|1995|Two researchers at a US university get a patent on using turmeric to heal wounds.
+B|📚 🔎 ⚖️|India fights back|R. A. Mashelkar's science council digs out 32 references, some in Sanskrit and Urdu, showing it was old knowledge. The patent is cancelled in 1997.
+C|Neem patent in Europe, cancelled>Basmati patent in the US, cut down>Library of old remedies built|More battles::The digital library translates lakhs of formulas so that patent offices can check.
+B|🛡️ 💻 🌍|Prevention is cheaper|Hundreds of wrong claims have been dropped or changed once the library was consulted.
+F|📏 The rule: A patent needs something new. Written proof matters, not just what everybody knows.
+W|Traditional knowledge needs records as well as respect.
+
+#orsaline|The simplest cure of the century|1971|ST|Bangaon, West Bengal|23.05,88.83|💧|Salt, sugar and water saved more lives than most medicines.
+B|⛺ 🦠 😢|A camp in 1971|Cholera tore through refugee camps during the Bangladesh war. Dr Dilip Mahalanabis ran out of saline drips.
+C|Gut loses water in cholera>Sugar helps it absorb salt>Salt pulls in water>Patient recovers by drinking|The trick::Scientists knew this. Few believed it would work outside a hospital.
+A|💉 Drips only·3 in 10 died|🥤 Drink mix·about 3 in 100|Mothers and volunteers gave it out from drums.
+N|50|million lives saved or more|By common estimate. The Lancet called it potentially the most important medical advance of the century.
+F|🥄 At home: Clean water with six level teaspoons of sugar and half a teaspoon of salt per litre is the WHO's emergency recipe. Packets are safer.;;🏅 Late honour: He received the Padma Vibhushan after his death.
+W|The best invention is often the one anyone can make.
+
+#penicillin|The mould on a dirty dish|1928|ST|London|51.52,-0.17|🧫|A holiday and an untidy desk changed medicine.
+B|🏖️ 🧫 😲|September 1928|Alexander Fleming comes back from holiday to a forgotten dish. Around a spot of mould, the bacteria have died.
+C|Fleming cannot purify it>Work stops for ten years>Oxford team revives it, 1939>Mass production in the US|From accident to drug::Howard Florey, Ernst Chain and Norman Heatley did the hard part.
+B|👮 💉 😢|The first patient|In 1941 policeman Albert Alexander began to recover from a terrible infection. The supply ran out and he died.
+B|🍈 🛒 🏭|A rotten melon|A mouldy cantaloupe from a market in Illinois gave a strain that made far more penicillin.
+F|⚠️ His warning: In his Nobel speech Fleming said misuse would breed resistant germs.;;🇮🇳 In India: A public factory at Pimpri began making it in the 1950s.
+W|Antibiotics added years to human life. Overuse is now taking them back.
+
+#dna|The photograph that was borrowed|1953|ST|Cambridge, England|52.2,0.12|🧬|Three men won the prize. A woman took the picture.
+B|📸 🧬 👩‍🔬|Photo 51|Rosalind Franklin's team in London took an X-ray image of DNA showing a clear cross, the sign of a spiral.
+B|🤫 👀 💡|Shown without asking|Her colleague Maurice Wilkins showed it to James Watson without her knowledge. He and Francis Crick soon built the right model.
+A|🏅 1962·Nobel for Crick, Watson, Wilkins|🕯️ 1958·Franklin had died, at 37|The prize is not given after death, and the others said little about her part.
+C|Two strands unzip>Each copies itself>Cells pass on the code|Why the shape matters::The structure explained how life copies itself.
+F|📏 Length: The DNA in one human cell stretches to about two metres.;;🇮🇳 Har Gobind Khorana: The Punjab-born scientist helped crack the code and won a Nobel in 1968.
+W|It opened modern medicine and forensics, and a debate on who gets credit.
+
+#galileo|The man who saw moons move|1610|ST|Padua, Italy|45.41,11.88,30|🔭|Four dots beside Jupiter broke the old universe.
+B|🔭 🪐 ✨|January 1610|Galileo points a home-made telescope at Jupiter and sees four small stars that change place every night. They are moons.
+A|🌍 Old belief·everything circles the Earth|☀️ New proof·some things do not|If Jupiter had moons, the Earth was not the centre of everything.
+C|Writes in everyday Italian>Mocks the Pope's argument>Tried in 1633>House arrest for life|The clash::He was made to kneel and deny that the Earth moves.
+B|🤫 🌍 ⛪|And yet it moves|He almost certainly never muttered this at the trial. The Church admitted its error in 1992.
+F|🇮🇳 In India: Nilakantha of Kerala had proposed around 1500 that the planets go round the Sun.
+W|Evidence can be silenced for a while, not for good.
+
+#haffkine|The forgotten vaccine maker of Bombay|1897|ST|Mumbai, Maharashtra|19.0,72.84|💉|He injected himself first.
+B|🦠 💉 😬|His own arm|Waldemar Haffkine, a Jewish scientist from Odesa, tested his cholera vaccine on himself in 1892, then came to India to try it for real.
+B|🐀 🏙️ ⏱️|Plague, 1896|Bombay is emptying in fear. In a corridor of Grant Medical College he makes a plague vaccine in three months and again takes the first dose.
+C|19 villagers die of tetanus, 1902>He is blamed and suspended>An assistant had dropped a stopper>Cleared in 1907|Punjab, Mulkowal::It took five years and a campaign by scientists to clear his name.
+N|26|million doses in India by 1925|Sent out from the Bombay laboratory that now carries his name.
+F|✉️ Lister's praise: Joseph Lister called him a saviour of humanity.
+W|He made India the place where mass vaccination was proved.
+
+#janaki-ammal|The woman who sweetened Indian sugar|1934|ST|Coimbatore, Tamil Nadu|11.0,76.93|🎋|India's cane was not sweet enough. A botanist fixed it.
+B|👩‍🔬 🎓 🌿|Janaki Ammal|Born in Thalassery in 1897, she chose a scholarship over an arranged marriage and earned a doctorate in America in 1931.
+C|Imported sweet cane fails in India>Local cane is tough but thin>She studies their chromosomes>Better crosses|The sugar problem::Her work at Coimbatore helped breed canes suited to India.
+B|🌸 🇬🇧 💣|Through the Blitz|In wartime London she dived under the bed during bombing and swept up the glass next morning. A magnolia there is named after her.
+B|🌳 🐒 ✊|Silent Valley|In her eighties she joined the fight to save the forest, mapping its plants.
+F|📖 A classic: She co-wrote an atlas of the chromosomes of cultivated plants.;;🇮🇳 Called home: Nehru invited her back to reorganise the Botanical Survey.
+W|She faced bias for caste, colour and sex, and let her work answer.
+
+#computer-ada|The first programmer had no computer|1843|ST|London|51.51,-0.14|💻|She wrote a program a hundred years before the machine existed.
+B|👩 🧮 📖|Ada Lovelace|Daughter of the poet Byron, she was taught mathematics by a mother who feared she would turn out like her father.
+B|⚙️ 🏭 💡|A machine of brass|Charles Babbage designed an engine that could be told what to do with punched cards. It was never completed.
+B|✍️ 🔢 🎶|Notes longer than the paper|In 1843 she translated an article on it and added notes three times as long, with step-by-step instructions, and guessed that such machines might one day write music.
+C|Jacquard loom, 1804>Babbage's engine>Turing's idea, 1936>Computers|From cloth to code::Punched cards from weaving ended up in computing.
+F|💻 A language: The programming language Ada is named after her.
+W|She saw that a calculating machine could be much more than a calculator.
+
+#turing-enigma|The code that shortened a war|1941|ST|Bletchley Park, England|51.998,-0.74|🔐|He saved millions. His country punished him.
+N|159|quintillion settings|About 159 followed by 18 zeros. The German Enigma machine changed them every midnight.
+B|🇵🇱 🔓 🤝|Poland went first|Marian Rejewski and colleagues broke early versions in the 1930s and gave everything to Britain weeks before the war.
+C|Germans never encode a letter as itself>Send weather and stock phrases>Turing's machine tests guesses>Daily key found|The weak spot::Human habit beat machine perfection.
+B|⚖️ 💔 🍎|1952|Convicted for being gay, Alan Turing was given hormone treatment instead of prison. He died of cyanide poisoning in 1954. He was pardoned in 2013.
+F|💷 On money: His face is on Britain's fifty-pound note.;;🤖 His test: He asked whether a machine could pass for a human in conversation.
+W|The computer, and the study of artificial intelligence, both grew from his work.
+
+#world-wide-web|The man who gave the internet away|1989|ST|Geneva, Switzerland|46.23,6.05|🌐|His boss wrote on the proposal: vague but exciting.
+A|🛣️ Internet·the roads, from 1969|🚗 Web·the traffic of pages, 1989|They are not the same thing.
+B|📄 🔗 💡|A filing problem|At the physics lab CERN, Tim Berners-Lee was tired of information stuck on different computers. He proposed pages linked to each other.
+B|💻 ⚠️ 🖍️|Do not power down|The first web server had a handwritten sticker asking people not to switch it off.
+B|🆓 🌍 🎁|30 April 1993|CERN put the web in the public domain, for anyone, for ever, without a fee.
+F|🇮🇳 India online: Public internet began on 15 August 1995, slow and very expensive.;;📷 First photo: One of the earliest pictures on the web showed a comedy band of CERN staff.
+W|The most valuable invention of our age made its inventor no fortune, by choice.
+
+#covid-vaccine|A vaccine in eleven months|2020|ST|Hyderabad and Pune, India|18.0,76.0,14|💉|Usually it takes ten years.
+C|Virus code shared online, January 2020>Trials overlapped>Governments pay in advance>Doses made before approval|How it was so fast::Decades of earlier research did the heavy lifting.
+B|👩‍🔬 📉 🏅|Katalin Kariko|She had been demoted for sticking with mRNA. In 2023 the same work won her a Nobel.
+N|220|crore doses in India|Covishield, made by Serum Institute in Pune, and Covaxin, made by Bharat Biotech with ICMR.
+B|😢 🫁 ⚖️|The harder memory|In the wave of spring 2021 oxygen ran out in many cities. Official deaths are about 5.3 lakh. The WHO's estimate is several times higher, which India disputes.
+F|💊 Pharmacy of the world: India makes over half of the world's vaccines by volume.
+W|Science was quick. Sharing it fairly was not.
+
+#stethoscope|The rolled-up paper that listens|1816|ST|Paris|48.85,2.32|🩺|A shy doctor did not want to put his ear on a woman's chest.
+B|😳 📜 👂|1816|Rene Laennec remembered children tapping one end of a log and listening at the other. He rolled up paper into a tube and heard the heart more clearly than ever.
+C|Paper tube>Wooden cylinder>Rubber tubes for two ears, 1850s>Digital, with software|Two centuries of listening::His first book on it cost extra if you wanted the instrument too.
+B|💔 🫁 🕯️|Caught by his own subject|His nephew listened to his chest with it and heard tuberculosis. He died in 1826.
+B|🇮🇳 📦 🖨️|Low-cost versions|Printed stethoscopes now cost a few dollars, and phone-linked ones screen hearts in villages.
+F|🔤 The name: From Greek for chest and look.
+W|Awkwardness, not genius alone, can lead to a great invention.
+
+#antikythera|The computer from a shipwreck|-100:c. 100 BCE|ST|Antikythera, Greece|35.88,23.31|⚙️|Sponge divers pulled up a machine 1,400 years ahead of its time.
+B|🤿 🚢 🗿|1901|Divers sheltering from a storm find a Roman-era wreck full of statues, and one lump of green bronze.
+B|⚙️ 🔍 😮|Gears inside|X-rays revealed at least 30 interlocking bronze wheels with triangular teeth.
+C|Turn a handle>Sun and Moon move>Eclipses predicted>Games calendar shown|What it did::It was a hand-cranked model of the heavens.
+A|🏺 100 BCE·fine gears in Greece|🕰️ 1300s CE·clocks this complex in Europe|Nothing similar survives from the time between.
+F|🌙 A clever pin: A pin sliding in a slot copied the Moon's uneven speed.
+W|Knowledge can be lost for over a thousand years.
+
+#nirma|The detergent sold from a bicycle|1969|VE|Ahmedabad, Gujarat|23.03,72.58|🚲|A chemist in his back yard takes on the world's largest soap company.
+B|🧪 🏡 🚲|After office|Karsanbhai Patel, a government lab technician, mixed yellow powder at home and sold it door to door on his way to work.
+R|Surf, price per kg:13;Nirma, price per kg:3|The gap::Rupees, around 1970.
+B|💃 🎶 📺|The empty shelf|He pulled his stock from shops, ran the famous jingle for weeks, and then flooded the market once people were asking for it.
+C|Nirma overtakes Surf in the 1980s>Hindustan Lever is stunned>Launches cheap Wheel>India's poor become a market|Goliath learns::Business schools teach this one.
+F|👧 The girl: The brand is named after his daughter Nirupama, who died in an accident. She is the twirling girl in white.
+W|He proved that those with little money are still customers.
+
+#mdh-masala|The tonga driver who became the spice king|1948|VE|Karol Bagh, Delhi|28.65,77.19|🌶️|He reached Delhi with 1,500 rupees and a father's recipe.
+B|🚂 😢 🧳|Partition|Dharampal Gulati's family had a spice shop in Sialkot. In 1947 they fled with almost nothing.
+B|🐴 🛞 💰|The tonga|He bought a horse cart for 650 rupees and called out for passengers at New Delhi station. He soon sold it to go back to spices.
+C|Wooden stall in Karol Bagh, 1948>Newspaper adverts>Factory, 1959>Sold in many countries|One spoon at a time::MDH stands for Mahashian Di Hatti, the big man's shop.
+B|📺 👴 🧣|The grandfather on the packet|He starred in his own adverts into his nineties, in a red turban and pearls.
+F|📚 Schooling: He dropped out in class 5.;;🕯️ A long run: He died in 2020 at 97.
+W|Many of north India's great businesses were begun by refugees with nothing to lose.
+
+#haldiram|The bhujia that became an empire|1937|VE|Bikaner, Rajasthan|28.02,73.31|🥨|A small change in the dough changed a family's fate.
+B|👦 🥣 💡|A thinner noodle|Ganga Bishan Agarwal, called Haldiram, worked in the family shop from boyhood. He swapped in moth flour and made the strands finer and crisper.
+B|👑 🏷️ 😏|A royal name|He called it Dungar Sev after the Maharaja of Bikaner. The price went up and it sold even faster.
+C|Bikaner>Kolkata>Nagpur>Delhi, 1980s>The world|The family splits and spreads::Branches later fought in court over the name.
+B|📦 ✨ 🛒|Packaging|Bright, sealed packets kept snacks fresh and made namkeen something you could give as a present.
+F|🍔 Bigger: Its sales in India have been reported as larger than those of McDonald's and Domino's here put together.
+W|A local snack can beat global brands when quality and packaging catch up.
+
+#zoho-tenkasi|The software giant in a village|2011|VE|Mathalamparai, Tamil Nadu|8.9,77.35|🌾|Its founder rides a bicycle past paddy fields to work.
+B|🏡 💻 🐄|Leaving California|Sridhar Vembu ran a company used by millions. In 2019 he moved to a village near Tenkasi, where Zoho had opened an office in 2011.
+A|💸 Others·raise crores from investors|🌱 Zoho·never took outside money|Nobody can force it to grow faster or sell out.
+B|🎓 🚫 👩‍💻|No degree needed|Zoho's own school pays teenagers to learn coding. Many of its engineers never went to college.
+C|Jobs move to small towns>Young people stay>Shops and schools grow|The idea::He calls it rural revival.
+F|📱 2025: Its messaging app Arattai shot to the top of download charts for a while.
+W|Talent is spread evenly. Opportunity usually is not.
+
+#parle-g|The biscuit that fed a nation|1939|VE|Vile Parle, Mumbai|19.1,72.85|🍪|It is the world's best-selling biscuit, and hardly changed its price for 25 years.
+B|🇩🇪 🏭 🍬|A silk trader's bet|Mohanlal Dayal bought biscuit machines from Germany and opened a factory near Vile Parle in 1929. Biscuits followed ten years later.
+B|🍪 ✊ 🇮🇳|A swadeshi biscuit|British biscuits were for the rich. Parle's glucose biscuit was for everyone.
+A|💰 Same price·for decades|⚖️ Smaller pack·100 g slowly became 55 g|They raised the price without raising the price.
+N|40|crore biscuits a day|A figure often quoted for the company. In lockdown in 2020 migrants walking home lived on them, and sales hit a record.
+F|👶 The girl: She is a drawing from the 1960s by the artist Maganlal Daiya, not a real child.;;🔤 The G: It stood for glucose. Adverts later said genius.
+W|Winning by being the cheapest good thing in the shop is a strategy too.
+
+#titan-watches|The watch that beat smuggling|1984|VE|Hosur, Tamil Nadu|12.74,77.83|⌚|India's best watches came in through the back door.
+A|🏭 HMT·state-made, long queues|🧳 Smuggled·Swiss and Japanese, no guarantee|Those were the choices before Titan.
+H|🏢 Tata·trust and design|🏛️ Tamil Nadu government·land and a stake|A joint venture in 1984::Xerxes Desai led it.
+B|🎻 📺 🎁|Mozart sells watches|Its tune is from Mozart's 25th symphony. Adverts sold watches as gifts, not tools.
+C|Quartz watches, 1987>Jewellery as Tanishq, 1994>Early losses>Machine to test gold purity wins trust|A second act::Customers found that much of their old gold was less pure than promised.
+F|👩 Workers: It trained young people from villages and hired many with disabilities.
+W|A public and private partnership can build a world-class brand.
+
+#fevicol|The glue that became a verb|1959|VE|Mumbai, Maharashtra|19.12,72.85|🧴|A peon in a timber yard notices what carpenters hate.
+B|🪚 🔥 😖|Boiling animal fat|Balvantray Parekh, a law graduate working as an office helper, saw carpenters stinking of the glue they had to heat every time.
+B|🧴 🤍 🪑|White and ready|In 1959 he offered a synthetic glue that needed no heating. He sold it straight to carpenters, not to shops.
+B|🐘 🚌 😂|Two elephants, one bus|Funny adverts with crowded buses and unbreakable eggs made glue famous.
+C|Fevicol for carpenters>Fevikwik for homes>M-Seal for leaks|Sticking with it::The company, Pidilite, is now worth over a lakh crore rupees.
+F|🗣️ In speech: A strong friendship is called a Fevicol bond.
+W|Watch people work. Their annoyances are business ideas.
+
+#irctc|The website that ended the ticket queue|2002|VE|New Delhi|28.61,77.21|🎫|On day one it sold 27 tickets.
+A|⏳ Before·hours in line, touts, agents|💻 After·a login and a captcha|Online booking began in August 2002.
+N|27|tickets on the first day|It now sells well over ten lakh a day, more than four in five reserved tickets.
+B|⏰ 😤 🖱️|10 am, Tatkal|Lakhs of people press the same button in the same second. It is one of the toughest tests any website faces daily.
+C|Ticket fee>Food and water>Tours>Company listed, 2019|Making money::Shares doubled on the first day.
+F|🤖 The cat and mouse: Agents use software to grab seats, and millions of fake accounts have been shut.
+W|It taught a whole country to pay online, years before apps did.
+
+#serum-institute|The horse breeder who vaccinated the world|1966|VE|Pune, Maharashtra|18.5,73.94|🐎|Retired racehorses led to the world's largest vaccine maker.
+B|🐎 💉 🤔|Why sell them?|The Poonawalla family gave old racehorses to a government lab that made serum from their blood. Cyrus Poonawalla wondered why they did not make it themselves.
+C|Sells horses to raise money, 1966>Tetanus serum>Measles vaccine>Supplies the UN|Step by step::It now makes over a billion doses a year.
+R|Typical Western price, dollars:20;Serum's price for some vaccines:1|High volume, thin margin::Rough comparison.
+B|🌍 👶 ❤️|Two in three|The company says about two-thirds of the world's children have had at least one of its vaccines.
+F|🎲 A gamble: In 2020 it began making Covid doses before anyone knew they would work.
+W|It made life-saving vaccines cheap enough for poor countries.
+
+#royal-enfield|The motorcycle that outlived its makers|1955|VE|Chennai, Tamil Nadu|13.16,80.3|🏍️|The British company died. The Indian branch bought its name.
+C|Indian Army orders 800 Bullets, 1950s>Factory opens near Madras>British firm shuts, 1970>India keeps building|Role reversal::Bikes from Chennai are now sold in Britain.
+B|📉 🤔 👨|Nearly closed, 2000|It sold about 2,000 a month and lost money. Young Siddhartha Lal, a rider himself, asked his father for two years to fix it.
+B|🏔️ 🛣️ 👥|Selling a journey|Better engines helped, but so did the idea: long rides to Ladakh with friends.
+R|Bikes sold in 2005:25000;In 2024:900000|The return::Rounded figures.
+F|🔫 The motto: Made like a gun, because the parent firm made rifle parts.;;🛕 Bullet Baba: Near Jodhpur, a Bullet is worshipped at a roadside shrine.
+W|An old product can win if you love it enough to fix it.
+
+#menstrual-man|The man who wore a pad|1998|VE|Coimbatore, Tamil Nadu|11.02,76.96|🩸|His wife left, his village shunned him, and he kept going.
+B|💑 🧻 😮|A question to his wife|Newly married, Arunachalam Muruganantham saw his wife hiding old rags. She said pads would mean no milk for the family.
+B|🏈 🩸 🚴|His own test|With no volunteers, he strapped on a bladder of goat's blood and cycled around to test his design.
+B|🏘️ 😡 💔|Thrown out|People thought him mad or possessed. His wife went to her mother. She came back years later, after he succeeded.
+C|Finds out pads use wood fibre>Builds a simple machine>Sells it to women's groups, not firms>Thousands of small units|The machine::It cost a fraction of an imported plant.
+F|🎬 On film: Pad Man was inspired by him, and a documentary on Indian pad makers won an Oscar in 2019.
+W|A taboo can be broken by one stubborn person asking a simple question.
+
+#khadi|The spinning wheel that became a business|1957|VE|Sabarmati, Gujarat|23.06,72.58|🧵|Gandhi called it the livery of freedom.
+B|🧶 🔎 👩|Finding a wheel|In 1915 nobody at Gandhi's ashram knew how to spin. Gangabehn Majmudar found an old charkha in a village store.
+C|Buy foreign cloth>Money leaves India>Spin your own>Village earns|The argument::An economic weapon anyone could hold.
+A|👕 1920s·a badge of protest|🛍️ Now·over 1.5 lakh crore in yearly sales|The figure is for all khadi and village industry goods.
+B|🇮🇳 🧵 📏|The flag|For decades the national flag had to be khadi. The rule was changed in 2021 to allow machine-made cloth.
+F|🏭 One place: A cooperative at Bengeri in Hubballi has been the main licensed maker of the flag.
+W|Few fabrics anywhere have carried so much politics.
+
+#irani-cafe|The cafes that mixed Bombay|1930:1930s|VE|Mumbai, Maharashtra|18.93,72.83|☕|Marble tables, sweet chai and a wall full of rules.
+B|☕ 🪑 🥐|The Irani cafe|Zoroastrian migrants from Iran took corner shops that Hindu traders thought unlucky, and opened cafes with marble tables and bentwood chairs.
+B|📋 😂 🚫|The rules on the wall|No combing hair, no discussing gambling, no sitting long. The poet Nissim Ezekiel turned one such board into a poem.
+A|🏙️ 1950s·about 350 cafes|📉 Now·a couple of dozen|Rising rents and family splits closed them.
+B|👥 ☕ 🤝|Everyone's table|They were among the first places in Bombay where people of any caste or faith sat side by side.
+F|🥐 The order: Bun maska with sweet Irani chai, or mutton berry pulao at Britannia.
+W|A cup of tea can do quiet social reform.
+
+#indian-coffee-house|The cafe owned by its waiters|1957|VE|Thrissur, Kerala|10.52,76.21|☕|Sacked workers bought the business and kept the turbans.
+C|Coffee Board shuts its cafes, 1957>Workers lose jobs>A. K. Gopalan says: run them yourselves>Cooperatives formed|From sacked to owner::The first opened in Bangalore, and Thrissur followed in 1958.
+B|👳 ☕ 🥄|The white turban|Waiters still wear a starched fan on the head and serve beetroot cutlets.
+P|🎬 Satyajit Ray:Kolkata regular;📚 Amartya Sen:student days there;✊ Student leaders:met there in the Emergency|Talk is free::The College Street branch in Kolkata shaped generations.
+N|400|cafes, roughly, across India|Run by over a dozen cooperative societies.
+F|🏗️ A spiral: The one in Thiruvananthapuram, designed by Laurie Baker, is a single ramp winding upwards.
+W|It is one of the few chains where the waiter is also the boss.
+
+#udupi-hotels|The idli that conquered Indian cities|1924|VE|Udupi, Karnataka|13.34,74.75|🥞|Temple cooks invented India's first fast food.
+B|🛕 🍛 🍌|From the temple kitchen|Udupi's Krishna temple fed pilgrims daily. Its cooks took the recipes to the cities in the 1920s.
+C|Same menu everywhere>No onion or garlic at first>Cheap and clean>Served in minutes|Why it worked::Travellers of any region could trust it.
+A|🍚 Wartime·rice runs short|🥣 Rava idli·made with semolina|Restaurateurs like MTR of Bengaluru are credited with inventing it during the Second World War.
+B|🌍 🥞 🏪|Now|From Matunga to Manhattan, the word Udupi on a board means dosa, sambar and filter coffee.
+F|👨‍🍳 The start: K. Krishna Rao, who began by washing dishes in Madras, opened Woodlands and spread the style.
+W|It is a national food chain that nobody owns.
+
+#bisleri|Who would pay for water?|1965|VE|Thane, Maharashtra|19.2,72.97|💧|People laughed at the idea of selling something free.
+B|🇮🇹 💊 💧|An Italian name|Felice Bisleri sold a tonic in Italy. His company's doctor, Cesare Rossi, and Khushroo Suntook opened a plant in Thane in 1965.
+B|🏨 💰 🤝|A cheap buy, 1969|Ramesh Chauhan's family bought the brand for about four lakh rupees, mainly to sell soda.
+A|🥤 1993·sells Thums Up and Limca to Coca-Cola|💧 Then·puts everything into water|He kept the thing nobody wanted.
+C|Railways and buses>Fear of dirty water>Small sealed bottles>Name becomes the word|Growth::People ask for a Bisleri and get any brand.
+F|🏷️ Fakes: Copies such as Belsri and Bilseri are so common that adverts joke about them.;;♻️ The bill: Plastic bottles are now a serious waste problem.
+W|It succeeded partly because cities failed to provide safe tap water.
