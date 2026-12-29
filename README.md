@@ -60,3 +60,11 @@ Sections: `IN` Know your roots, `SS` State by state, `WO` Know your world, `IR` 
 For a state story use section `SS` and end the place with the state name, for example `Lucknow, Uttar Pradesh`. The state picker is built from those place names.
 
 Extra "More to know" cards can also be added to an existing story from any file with a line starting `+id|`.
+
+## Publishing
+
+`.github/workflows/deploy.yml` runs on every push to `main`. It builds `stories.json` from `stories/*.txt` and publishes the site to GitHub Pages. A malformed story fails the run, and the live site stays as it was. Pull requests are checked but not published.
+
+One-time setup: in the repository, open Settings, then Pages, and set Source to "GitHub Actions".
+
+To add stories, put a new `.txt` file in `stories/` and push it (or use Add file, then Upload files, on GitHub).
