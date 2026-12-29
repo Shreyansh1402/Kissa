@@ -33,6 +33,7 @@ button{cursor:pointer}
 </style>
 </head>
 <body>
+<div class="aurora" aria-hidden="true"><i></i><i></i><i></i></div>
 <div class="app" id="top">
 
 <style>
@@ -93,6 +94,7 @@ claude-header.top{display:flex;align-items:center;gap:14px;flex-wrap:wrap;paddin
 #q::placeholder{color:var(--mute)}
 </style>
 <div class="ticker" id="ticker" aria-hidden="true"><div class="ticker-in" id="tickerIn"></div></div>
+<div class="bigline" aria-hidden="true"><div id="bigIn"></div></div>
 
 <section class="controls" aria-label="Find stories">
   <div class="chips" id="chips"></div>
@@ -205,6 +207,40 @@ claude-header.top{display:flex;align-items:center;gap:14px;flex-wrap:wrap;paddin
 @keyframes tick{to{transform:translateX(-50%)}}
 .tick{display:inline-flex;align-items:center;gap:8px;white-space:nowrap;border:0;border-radius:999px;padding:9px 16px 9px 11px;background:var(--t);color:var(--ink);font:600 15px/1.2 var(--body)}
 .tick .emo{font-size:21px}
+/* clay: every surface you can press is a soft, chunky solid with a lit top edge and a shaded underside */
+:root{--clay:0 12px 22px -8px color-mix(in srgb,var(--c) 45%,transparent),inset 0 -5px 0 rgba(25,28,79,.1),inset 0 3px 0 rgba(255,255,255,.8);
+  --clayw:0 14px 28px -10px rgba(25,28,79,.22),inset 0 -5px 0 rgba(25,28,79,.06),inset 0 2px 0 #fff}
+.tile{position:relative;overflow:hidden;min-height:50px;padding:12px 18px 15px 13px;border-radius:18px;box-shadow:var(--clay)}
+.tile>*{position:relative}
+.tile:hover{box-shadow:0 18px 28px -8px color-mix(in srgb,var(--c) 55%,transparent),inset 0 -5px 0 rgba(25,28,79,.1),inset 0 3px 0 rgba(255,255,255,.8)}
+.tile.read{box-shadow:inset 0 0 0 2px var(--t),inset 0 -4px 0 rgba(25,28,79,.05)}
+.tick{box-shadow:var(--clay);padding:10px 17px 13px 12px}
+.chip{box-shadow:var(--clayw);padding:9px 16px 12px}
+.btn{padding:11px 22px 14px;box-shadow:inset 0 -4px 0 rgba(25,28,79,.1)}
+.btn.solid{border-color:var(--ink);box-shadow:0 12px 20px -8px rgba(25,28,79,.6),inset 0 -5px 0 rgba(0,0,0,.3),inset 0 2px 0 rgba(255,255,255,.25)}
+.p-btn{height:44px;min-width:44px;box-shadow:inset 0 -3px 0 rgba(25,28,79,.07)}
+.hero{box-shadow:0 30px 50px -24px color-mix(in srgb,var(--c) 50%,transparent),inset 0 -8px 0 rgba(25,28,79,.06),inset 0 3px 0 rgba(255,255,255,.7)}
+.vis{box-shadow:0 22px 36px -18px color-mix(in srgb,var(--c) 45%,transparent),inset 0 -6px 0 rgba(25,28,79,.05),inset 0 3px 0 rgba(255,255,255,.85)}
+.side,.fact,.why,.recap ol,.people li,.ms li,.chain li,.quote,.sh-pts li{box-shadow:var(--clayw)}
+.nextcard{box-shadow:0 18px 28px -12px rgba(25,28,79,.6),inset 0 -6px 0 rgba(0,0,0,.3),inset 0 2px 0 rgba(255,255,255,.2)}
+.btn:active,.chip:active,.tile:active,.tick:active,.nextcard:active{box-shadow:inset 0 3px 6px rgba(25,28,79,.22)}
+@media (hover:hover){
+  .tile{transform:perspective(600px) rotateX(calc(var(--ry,0)*1deg)) rotateY(calc(var(--rx,0)*1deg)) translateY(var(--lift,0px))}
+  .tile:hover{transform:perspective(600px) rotateX(calc(var(--ry,0)*1deg)) rotateY(calc(var(--rx,0)*1deg)) translateY(-4px)}
+  .tile::before{content:"";position:absolute;inset:0;border-radius:inherit;background:radial-gradient(130px circle at var(--mx,50%) var(--my,50%),rgba(255,255,255,.95),transparent 70%);opacity:0;transition:opacity .25s;pointer-events:none}
+  .tile:hover::before{opacity:1}
+}
+/* a slow wash of colour behind the whole page */
+.aurora{position:fixed;inset:-20%;z-index:-1;pointer-events:none;overflow:hidden}
+.aurora i{position:absolute;width:55vmax;aspect-ratio:1;border-radius:50%;opacity:.6;background:radial-gradient(circle,var(--k) 0,transparent 62%);animation:aur 26s ease-in-out infinite alternate}
+.aurora i:nth-child(1){--k:#ffe2a8;left:0;top:4%}
+.aurora i:nth-child(2){--k:#cfd8ff;right:0;top:26%;animation-duration:33s;animation-direction:alternate-reverse}
+.aurora i:nth-child(3){--k:#c2f1e6;left:24%;bottom:0;animation-duration:39s}
+@keyframes aur{to{transform:translate(14vw,10vh) scale(1.3) rotate(40deg)}}
+/* the shelf names in outline type, sliding the other way and speeding up with the scroll */
+.bigline{overflow:hidden;margin:10px -20px 0;-webkit-mask:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.bigline div{display:flex;gap:34px;width:max-content;white-space:nowrap;font:400 clamp(30px,6vw,56px)/1.15 var(--display);color:transparent;-webkit-text-stroke:1.3px color-mix(in srgb,var(--ink) 55%,transparent);animation:tick 70s linear infinite reverse}
+.bigline span:nth-child(even){-webkit-text-stroke:0;color:var(--ink);font-size:.5em;align-self:center}
 @view-transition{navigation:auto}
 ::view-transition-old(root){animation:vt-out .22s ease-in both}
 ::view-transition-new(root){animation:vt-in .45s var(--out) both}
@@ -740,6 +776,27 @@ function ticker() {
   const box = $('#tickerIn'), pick = S.mix.slice().sort(() => Math.random() - 0.5).slice(0, 14);
   const chip = (st) => { const b = el('button', 'tick'); b.type = 'button'; b.tabIndex = -1; paint(b, st); b.append(emo('span', '', st.e), st.t); b.addEventListener('click', () => vt(() => openStory(st.id, null))); return b; };
   box.replaceChildren(...pick.map(chip), ...pick.map(chip));
+  const big = $('#bigIn');
+  for (let n = 0; n < 2; n++) SHELVES.forEach((sh) => big.append(el('span', null, sh.n), el('span', null, '\u2726')));
+  if (!G || !window.ScrollTrigger) return;
+  // GSAP takes over both strips so that scrolling the page can spin them faster
+  box.style.animation = 'none'; big.style.animation = 'none';
+  const tws = [G.to(box, { xPercent: -50, ease: 'none', duration: 60, repeat: -1 }), G.fromTo(big, { xPercent: -50 }, { xPercent: 0, ease: 'none', duration: 70, repeat: -1 })];
+  let boost = 1, held = false;
+  $('#ticker').addEventListener('pointerenter', () => { held = true; }); $('#ticker').addEventListener('pointerleave', () => { held = false; });
+  window.ScrollTrigger.create({ onUpdate: (self) => { boost = Math.min(10, 1 + Math.abs(self.getVelocity()) / 160); } });
+  G.ticker.add(() => { boost += (1 - boost) * 0.04; const want = held ? 0 : boost; tws.forEach((t) => t.timeScale(t.timeScale() + (want - t.timeScale()) * 0.12)); });
+}
+if (window.matchMedia && matchMedia('(hover:hover)').matches && !REDUCED) {
+  let hot = null;
+  document.addEventListener('pointermove', (e) => {
+    const t = e.target.closest ? e.target.closest('.tile') : null;
+    if (hot && hot !== t) { hot.style.removeProperty('--rx'); hot.style.removeProperty('--ry'); }
+    hot = t; if (!t) return;
+    const r = t.getBoundingClientRect(), px = (e.clientX - r.left) / r.width, py = (e.clientY - r.top) / r.height;
+    t.style.setProperty('--mx', (px * 100).toFixed(1) + '%'); t.style.setProperty('--my', (py * 100).toFixed(1) + '%');
+    t.style.setProperty('--rx', ((px - 0.5) * 14).toFixed(2)); t.style.setProperty('--ry', ((0.5 - py) * 14).toFixed(2));
+  }, { passive: true });
 }
 function homeIn() {
   if (!G) return;
@@ -748,7 +805,7 @@ function homeIn() {
     tl.from('.brand', { y: -30, autoAlpha: 0, duration: 0.6 }).from('.stats span', { y: -20, autoAlpha: 0, stagger: 0.08, duration: 0.5 }, '<0.1').from('.hero', { y: 40, scale: 0.96, autoAlpha: 0, duration: 0.8 }, '<');
     if (SPLIT) { const sp = SPLIT.create('#heroTitle', { type: 'lines,words', mask: 'lines' }); tl.from(sp.words, { yPercent: 115, duration: 0.9, stagger: 0.05 }, '-=0.45'); }
     tl.from('#heroTag', { x: -20, autoAlpha: 0, duration: 0.5 }, '<').from('#heroHook', { y: 18, autoAlpha: 0, duration: 0.6 }, '-=0.5')
-      .from('.hero-act .btn', { scale: 0.5, autoAlpha: 0, stagger: 0.09, duration: 0.55, ease: 'back.out(2.2)' }, '-=0.35')
+      .fromTo('.hero-act .btn', { scale: 0.5, autoAlpha: 0 }, { scale: 1, autoAlpha: 1, stagger: 0.09, duration: 0.55, ease: 'back.out(2.2)', clearProps: 'transform,scale' }, '-=0.35')
       .from('.ticker', { autoAlpha: 0, x: 60, duration: 0.8 }, '-=0.3').from('#chips .chip', { y: 20, autoAlpha: 0, stagger: 0.04, duration: 0.45, ease: 'back.out(1.8)' }, '-=0.5');
     if (window.ScrollTrigger) {
       window.ScrollTrigger.batch('#clubs .tile', { start: 'top 96%', once: true, onEnter: (els) => G.from(els, { y: 30, scale: 0.8, autoAlpha: 0, stagger: 0.03, duration: 0.55, ease: 'back.out(1.7)', overwrite: true }) });
